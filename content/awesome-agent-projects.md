@@ -4,100 +4,70 @@ Daily refreshed open-source agent projects, grouped for builders.
 
 ## Popular
 
-- [Rea](https://github.com/morluto/rea) | repo: morluto/rea | icon: /icons/morluto-rea.png | category: Coding Agents | source: github-api | discovered: 2026-12-11 | stars: 496297 | updated: 2026-12-11 | tags: agent-skills, ai, android, claude-code
+- [Rea](https://github.com/morluto/rea) | repo: morluto/rea | icon: /icons/morluto-rea.png | category: Coding Agents | source: github-api | discovered: 2026-12-11 | stars: 497088 | updated: 2026-12-12 | tags: cli, mcp, agent-skills, dsh-plugin
   Reverse engineer anything with agents, from app behavior down to native binaries.
 
-- [OpenClaw](https://github.com/openclaw/openclaw) | repo: openclaw/openclaw | icon: /icons/openclaw-openclaw.png | category: AI Assistants | source: github-api | discovered: 2026-12-11 | stars: 396004 | updated: 2026-12-11 | tags: ai, assistant, crustacean, molty
+- [OpenClaw](https://github.com/openclaw/openclaw) | repo: openclaw/openclaw | icon: /icons/openclaw-openclaw.png | category: AI Assistants | source: github-api | discovered: 2026-12-11 | stars: 396038 | updated: 2026-12-12 | tags: ai, assistant, own-your-data, personal
   The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 
-- [Skills](https://github.com/mattpocock/skills) | repo: mattpocock/skills | icon: /icons/mattpocock-skills.png | category: Agent Infrastructure | source: github-search | discovered: 2026-07-19 | stars: 344809 | updated: 2026-12-11 | tags: agent-skills, coding, workflow
+- [Skills](https://github.com/mattpocock/skills) | repo: mattpocock/skills | icon: /icons/mattpocock-skills.png | category: Agent Infrastructure | source: github-search | discovered: 2026-07-19 | stars: 345380 | updated: 2026-12-12 | tags: agent-skills, coding, workflow
   Skills for Real Engineers. Straight from my .agents directory.
 
-- [Superpowers](https://github.com/obra/superpowers) | repo: obra/superpowers | icon: /icons/obra-superpowers.png | category: Agent Infrastructure | source: github-search | discovered: 2026-06-28 | stars: 336251 | updated: 2026-12-11 | tags: ai, brainstorming, coding, obra
+- [Superpowers](https://github.com/obra/superpowers) | repo: obra/superpowers | icon: /icons/obra-superpowers.png | category: Agent Infrastructure | source: github-search | discovered: 2026-06-28 | stars: 336687 | updated: 2026-12-12 | tags: ai, brainstorming, coding, obra
   An agentic skills framework & software development methodology that works.
 
-- [ECC](https://github.com/affaan-m/ECC) | repo: affaan-m/ECC | icon: /icons/affaan-m-ecc.png | category: DevTools & CLIs | source: github-search | discovered: 2026-06-28 | stars: 321129 | updated: 2026-12-11 | tags: ai-agents, anthropic, claude, claude-code
+- [ECC](https://github.com/affaan-m/ECC) | repo: affaan-m/ECC | icon: /icons/affaan-m-ecc.png | category: DevTools & CLIs | source: github-search | discovered: 2026-06-28 | stars: 321583 | updated: 2026-12-12 | tags: ai-agents, anthropic, claude, claude-code
   The agent harness performance optimization system.
 
-- [Deepseek Harness](https://github.com/deepseek-ai/deepseek-harness) | repo: deepseek-ai/deepseek-harness | icon: /icons/deepseek-ai-deepseek-harness.png | category: Agent Infrastructure | source: github-search | discovered: 2026-12-06 | stars: 293440 | updated: 2026-12-11 | tags: ai-agents, cordis, dsh, dsh-plugin
+- [Deepseek Harness](https://github.com/deepseek-ai/deepseek-harness) | repo: deepseek-ai/deepseek-harness | icon: /icons/deepseek-ai-deepseek-harness.png | category: Agent Infrastructure | source: github-search | discovered: 2026-12-06 | stars: 293794 | updated: 2026-12-12 | tags: cordis, dsh, dsh-plugin, ai-agents
   DeepSeek Harness: Everything is a Plugin.
 
-- [Hermes Agent](https://github.com/NousResearch/hermes-agent) | repo: NousResearch/hermes-agent | icon: /icons/nousresearch-hermes-agent.png | category: AI Assistants | source: github-search | discovered: 2026-06-28 | stars: 270578 | updated: 2026-12-11 | tags: ai, ai-agent, ai-agents, anthropic
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) | repo: NousResearch/hermes-agent | icon: /icons/nousresearch-hermes-agent.png | category: AI Assistants | source: github-search | discovered: 2026-06-28 | stars: 270866 | updated: 2026-12-12 | tags: ai, ai-agent, ai-agents, llm
   The agent that grows with you.
 
-- [OpenCode](https://github.com/anomalyco/opencode) | repo: anomalyco/opencode | icon: /icons/anomalyco-opencode.png | category: Coding Agents | source: github-search | discovered: 2026-06-28 | stars: 232437 | updated: 2026-12-11 | tags: coding-agent, workflow, agent-framework
+- [OpenCode](https://github.com/anomalyco/opencode) | repo: anomalyco/opencode | icon: /icons/anomalyco-opencode.png | category: Coding Agents | source: github-search | discovered: 2026-06-28 | stars: 232584 | updated: 2026-12-12 | tags: coding-agent, workflow, agent-framework
   The open source coding agent.
 
-- [Firecrawl](https://github.com/firecrawl/firecrawl) | repo: firecrawl/firecrawl | icon: /icons/firecrawl-firecrawl.png | category: Agent Infrastructure | source: github-search | discovered: 2026-06-28 | stars: 219289 | updated: 2026-12-11 | tags: ai, ai-agents, ai-crawler, ai-scraping
+- [Firecrawl](https://github.com/firecrawl/firecrawl) | repo: firecrawl/firecrawl | icon: /icons/firecrawl-firecrawl.png | category: Agent Infrastructure | source: github-search | discovered: 2026-06-28 | stars: 219632 | updated: 2026-12-12 | tags: ai, crawler, markdown, scraper
   Knowledge infrastructure to make agents smarter.
 
-- [Ponytail](https://github.com/DietrichGebert/ponytail) | repo: DietrichGebert/ponytail | icon: /icons/dietrichgebert-ponytail.png | category: Agent Infrastructure | source: github-trending | discovered: 2026-10-01 | stars: 208916 | updated: 2026-12-11 | tags: agent-skills, ai-agents, claude, claude-code
+- [Ponytail](https://github.com/DietrichGebert/ponytail) | repo: DietrichGebert/ponytail | icon: /icons/dietrichgebert-ponytail.png | category: Agent Infrastructure | source: github-trending | discovered: 2026-10-01 | stars: 210011 | updated: 2026-12-12 | tags: agent-skills, ai-agents, claude, claude-code
   Makes your AI agent think like the laziest senior dev in the room.
 
-- [Agent Skills](https://github.com/anthropics/skills) | repo: anthropics/skills | icon: /icons/anthropics-skills.png | category: Agent Infrastructure | source: github-search | discovered: 2026-06-28 | stars: 206982 | updated: 2026-12-11 | tags: agent-skills
+- [Agent Skills](https://github.com/anthropics/skills) | repo: anthropics/skills | icon: /icons/anthropics-skills.png | category: Agent Infrastructure | source: github-search | discovered: 2026-06-28 | stars: 207280 | updated: 2026-12-12 | tags: agent-skills
   Public repository for Agent Skills.
 
-- [Orca](https://github.com/stablyai/orca) | repo: stablyai/orca | icon: /icons/stablyai-orca.png | category: Multi-Agent Frameworks | source: github-search | discovered: 2026-12-06 | stars: 174921 | updated: 2026-12-11 | tags: agent-ide, ai-agents, automation, bot
+- [Orca](https://github.com/stablyai/orca) | repo: stablyai/orca | icon: /icons/stablyai-orca.png | category: Multi-Agent Frameworks | source: github-search | discovered: 2026-12-06 | stars: 176984 | updated: 2026-12-12 | tags: claude-code, codex, ghostty, terminal
   Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
-- [Agency Agents](https://github.com/msitarzewski/agency-agents) | repo: msitarzewski/agency-agents | icon: /icons/msitarzewski-agency-agents.png | category: AI Assistants | source: github-search | discovered: 2026-06-28 | stars: 174171 | updated: 2026-12-11 | tags: agent-framework, workflow, mcp
+- [Agency Agents](https://github.com/msitarzewski/agency-agents) | repo: msitarzewski/agency-agents | icon: /icons/msitarzewski-agency-agents.png | category: AI Assistants | source: github-search | discovered: 2026-06-28 | stars: 174324 | updated: 2026-12-12 | tags: agent-framework, workflow, mcp
   A complete AI agency with specialized agents and proven deliverables.
 
-- [Ui Ux Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | repo: nextlevelbuilder/ui-ux-pro-max-skill | icon: /icons/nextlevelbuilder-ui-ux-pro-max-skill.png | category: Agent Infrastructure | source: github-api | discovered: 2026-12-11 | stars: 162418 | updated: 2026-12-11 | tags: ai-skills, antigravity, claude, claude-code
+- [Ui Ux Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | repo: nextlevelbuilder/ui-ux-pro-max-skill | icon: /icons/nextlevelbuilder-ui-ux-pro-max-skill.png | category: Agent Infrastructure | source: github-api | discovered: 2026-12-11 | stars: 162823 | updated: 2026-12-12 | tags: ai-skills, antigravity, claude, claude-code
   An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
-- [CC Switch](https://github.com/farion1231/cc-switch) | repo: farion1231/cc-switch | icon: /icons/farion1231-cc-switch.png | category: DevTools & CLIs | source: github-api | discovered: 2026-12-11 | stars: 160517 | updated: 2026-12-11 | tags: ai-tools, claude-code, codex, deepseek-harness
+- [CC Switch](https://github.com/farion1231/cc-switch) | repo: farion1231/cc-switch | icon: /icons/farion1231-cc-switch.png | category: DevTools & CLIs | source: github-api | discovered: 2026-12-11 | stars: 160692 | updated: 2026-12-12 | tags: ai-tools, claude-code, desktop-app, open-source
   A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent. Only official website: ccswitch.io
 
-- [Graphify](https://github.com/Graphify-Labs/graphify) | repo: Graphify-Labs/graphify | icon: /icons/graphify-labs-graphify.png | category: Data Agents | source: github-search | discovered: 2026-12-06 | stars: 159745 | updated: 2026-12-11 | tags: ai-agents, antigravity, ast, claude-code
+- [Graphify](https://github.com/Graphify-Labs/graphify) | repo: Graphify-Labs/graphify | icon: /icons/graphify-labs-graphify.png | category: Data Agents | source: github-search | discovered: 2026-12-06 | stars: 160099 | updated: 2026-12-12 | tags: claude-code, graphrag, knowledge-graph, codex
   Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 
-- [Langflow](https://github.com/langflow-ai/langflow) | repo: langflow-ai/langflow | icon: /icons/langflow-ai-langflow.png | category: Workflow Automation | source: github-search | discovered: 2026-06-28 | stars: 157236 | updated: 2026-12-11 | tags: agents, chatgpt, generative-ai, large-language-models
+- [Langflow](https://github.com/langflow-ai/langflow) | repo: langflow-ai/langflow | icon: /icons/langflow-ai-langflow.png | category: Workflow Automation | source: github-search | discovered: 2026-06-28 | stars: 157239 | updated: 2026-12-12 | tags: react-flow, chatgpt, large-language-models, generative-ai
   Build and deploy AI-powered agents and workflows.
 
-- [Spec Kit](https://github.com/github/spec-kit) | repo: github/spec-kit | icon: /icons/github-spec-kit.png | category: Agent Infrastructure | source: github-api | discovered: 2026-12-11 | stars: 155088 | updated: 2026-12-11 | tags: ai, copilot, development, engineering
+- [Spec Kit](https://github.com/github/spec-kit) | repo: github/spec-kit | icon: /icons/github-spec-kit.png | category: Agent Infrastructure | source: github-api | discovered: 2026-12-11 | stars: 155286 | updated: 2026-12-12 | tags: ai, copilot, development, engineering
   💫 Toolkit to help you get started with Spec-Driven Development
 
-- [LangChain](https://github.com/langchain-ai/langchain) | repo: langchain-ai/langchain | icon: /icons/langchain-ai-langchain.png | category: Agent Infrastructure | source: github-api | discovered: 2026-12-11 | stars: 150650 | updated: 2026-12-11 | tags: agents, ai, ai-agents, anthropic
+- [LangChain](https://github.com/langchain-ai/langchain) | repo: langchain-ai/langchain | icon: /icons/langchain-ai-langchain.png | category: Agent Infrastructure | source: github-api | discovered: 2026-12-11 | stars: 150696 | updated: 2026-12-12 | tags: ai, anthropic, gemini, langchain
   The agent engineering platform.
 
-- [Gstack](https://github.com/garrytan/gstack) | repo: garrytan/gstack | icon: /icons/garrytan-gstack.png | category: Agent Infrastructure | source: github-api | discovered: 2026-12-11 | stars: 143528 | updated: 2026-12-11 | tags: agent-skills, ai-agents, claude-code, code-review
+- [Gstack](https://github.com/garrytan/gstack) | repo: garrytan/gstack | icon: /icons/garrytan-gstack.png | category: Agent Infrastructure | source: github-api | discovered: 2026-12-11 | stars: 143709 | updated: 2026-12-12 | tags: agent-skills, ai-agents, claude-code, code-review
   Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 
 ## New
 
-- [Rust Anything](https://github.com/erkamyaman/rust-anything) | repo: erkamyaman/rust-anything | icon: /icons/erkamyaman-rust-anything.png | category: Coding Agents | source: github-search | discovered: 2026-12-11 | stars: 16064 | updated: 2026-12-11 | tags: agent-skills, claude-code, cli, code-migration
-  A local CLI and coding-agent skill for porting applications to Rust with recorded behavior, replay checks, and per-function verification gates.
-
-- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | repo: DeadInternetStudios/100x-engineer-skill | icon: /icons/deadinternetstudios-100x-engineer-skill.png | category: Coding Agents | source: github-search | discovered: 2026-12-11 | stars: 6132 | updated: 2026-12-11 | tags: agent-skills, ai-agents, claude-code, codex
-  A coding-agent skill that splits development into small blocks, checks explicit invariants and state models, and coordinates implementation, review, and verification.
-
-- [Agy Powertools](https://github.com/WhiteBr1ck/agy-powertools) | repo: WhiteBr1ck/agy-powertools | icon: /icons/whitebr1ck-agy-powertools.png | category: DevTools & CLIs | source: github-search | discovered: 2026-12-11 | stars: 6045 | updated: 2026-12-11 | tags: antigravity, antigravity-plugin, codex, telemetry
-  A local Antigravity extension with context and usage monitoring, session controls, and MCP-based delegation to coding subagents.
-
-- [agy-fast](https://github.com/INK-Q/agy-fast) | repo: INK-Q/agy-fast | icon: /icons/ink-q-agy-fast.png | category: DevTools & CLIs | source: github-search | discovered: 2026-12-11 | stars: 5383 | updated: 2026-12-11 | tags: antigravity, coding-agent, mcp, context-optimization
-  An MCP accelerator plugin for Antigravity that batches tool work, manages tool output, and integrates with CLI, desktop, and IDE workflows.
-
-- [Zword](https://github.com/sai2fast/zword) | repo: sai2fast/zword | icon: /icons/sai2fast-zword.png | category: DevTools & CLIs | source: github-search | discovered: 2026-12-11 | stars: 2422 | updated: 2026-12-11 | tags: mcp, reverse-engineering, cli
-  A Rust reverse-engineering CLI and MCP server that lets AI agents inspect binaries, decompile functions, follow references, and retrieve evidence linked to the original bytes.
-
-- [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio) | repo: Misakago/langcore-live2d-studio | icon: /icons/misakago-langcore-live2d-studio.png | category: Vertical Agents | source: github-search | discovered: 2026-12-11 | stars: 2389 | updated: 2026-12-11 | tags: agent-skills, ai-agent, live2d, webgl2
-  A browser-based Live2D studio with a reusable agent skill for character decomposition, rigging, local face tracking, and deployment. Source code is AGPL-3.0; bundled artwork has a separate noncommercial license.
-
-- [Lumine 2](https://github.com/LumineResearch/Lumine2) | repo: LumineResearch/Lumine2 | icon: /icons/lumineresearch-lumine2.png | category: Vertical Agents | source: github-search | discovered: 2026-12-11 | stars: 2026 | updated: 2026-12-11 | tags: game-agent, vision-language-model, computer-use
-  An open-source generalist game agent with screen observations, keyboard and mouse actions, adaptive reasoning, and client/server software for local or remote inference.
-
-- [fastsh](https://github.com/QwinkleTee/fastsh) | repo: QwinkleTee/fastsh | icon: /icons/qwinkletee-fastsh.png | category: DevTools & CLIs | source: github-search | discovered: 2026-12-11 | stars: 1950 | updated: 2026-12-11 | tags: mcp, coding-agent, windows
-  A standalone Windows command runner and MCP server for coding agents, with persistent execution, built-in developer commands, and web content distillation.
-
-- [Meshmuse](https://github.com/liebridunin1973/meshmuse) | repo: liebridunin1973/meshmuse | icon: /icons/liebridunin1973-meshmuse.png | category: Vertical Agents | source: github-search | discovered: 2026-12-11 | stars: 1432 | updated: 2026-12-11 | tags: ai-assistant, blender, mcp, scene-generation
-  A Blender assistant and MCP bridge that lets local or cloud models inspect scenes and create objects, materials, and lights with checkpoints before changes.
-
-- [OpenAEO](https://github.com/wespreadjam/openaeo) | repo: wespreadjam/openaeo | icon: /icons/wespreadjam-openaeo.png | category: Vertical Agents | source: github-search | discovered: 2026-12-11 | stars: 1264 | updated: 2026-12-11 | tags: agent-skills, marketing, workflow
-  A coding-agent skill for auditing how AI answer engines recommend products, checking cited evidence and site accessibility, and producing a ranked list of improvements.
-
-- [Clara](https://github.com/sherwinvishesh/clara) | repo: sherwinvishesh/clara | icon: /icons/sherwinvishesh-clara.png | category: Workflow Automation | source: github-search | discovered: 2026-12-11 | stars: 1006 | updated: 2026-12-11 | tags: agile, ai-agents, claude-code, cli
-  A repository-local project board and linked wiki where coding agents claim Markdown tickets through MCP, work in Git worktrees, and hand changes to people for review.
+- [Taku OS](https://github.com/Taku-OS/taku-os) | repo: Taku-OS/taku-os | icon: /icons/taku-os-taku-os.png | category: AI Assistants | source: github-search | discovered: 2026-12-12 | stars: 1040 | updated: 2026-12-12 | tags: ai-agent, android, computer-use, mcp
+  An Android-based system with an on-device agent runtime, cross-app tools, background workspaces, and a plugin SDK; model inference connects to configured online providers.
 
 ## Categories
 
@@ -105,45 +75,45 @@ Daily refreshed open-source agent projects, grouped for builders.
 
 Description: Agents that help write, refactor and review code.
 
-- [Rea](https://github.com/morluto/rea) | repo: morluto/rea | icon: /icons/morluto-rea.png | stars: 496297 | updated: 2026-12-11 | tags: agent-skills, ai, android, claude-code
+- [Rea](https://github.com/morluto/rea) | repo: morluto/rea | icon: /icons/morluto-rea.png | stars: 497088 | updated: 2026-12-12 | tags: cli, mcp, agent-skills, dsh-plugin
   Reverse engineer anything with agents, from app behavior down to native binaries.
-- [OpenCode](https://github.com/anomalyco/opencode) | repo: anomalyco/opencode | icon: /icons/anomalyco-opencode.png | stars: 232437 | updated: 2026-12-11 | tags: coding-agent, workflow, agent-framework
+- [OpenCode](https://github.com/anomalyco/opencode) | repo: anomalyco/opencode | icon: /icons/anomalyco-opencode.png | stars: 232584 | updated: 2026-12-12 | tags: coding-agent, workflow, agent-framework
   The open source coding agent.
-- [Claw Code](https://github.com/ultraworkers/claw-code) | repo: ultraworkers/claw-code | icon: /icons/ultraworkers-claw-code.png | stars: 194631 | updated: 2026-12-11 | tags: coding-agent, workflow, agent-framework
+- [Claw Code](https://github.com/ultraworkers/claw-code) | repo: ultraworkers/claw-code | icon: /icons/ultraworkers-claw-code.png | stars: 194599 | updated: 2026-12-12 | tags: coding-agent, workflow, agent-framework
   An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
-- [Claude Code](https://github.com/anthropics/claude-code) | repo: anthropics/claude-code | icon: /icons/anthropics-claude-code.png | stars: 158968 | updated: 2026-12-11 | tags: coding-agent, workflow, agent-framework
+- [Claude Code](https://github.com/anthropics/claude-code) | repo: anthropics/claude-code | icon: /icons/anthropics-claude-code.png | stars: 159046 | updated: 2026-12-12 | tags: coding-agent, workflow, agent-framework
   Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-- [Awesome Design.md](https://github.com/VoltAgent/awesome-design-md) | repo: VoltAgent/awesome-design-md | icon: /icons/voltagent-awesome-design-md.png | stars: 138989 | updated: 2026-12-11 | tags: awesome-list, design-md, design-system, design-tokens
+- [Awesome Design.md](https://github.com/VoltAgent/awesome-design-md) | repo: VoltAgent/awesome-design-md | icon: /icons/voltagent-awesome-design-md.png | stars: 139430 | updated: 2026-12-12 | tags: awesome-list, design-md, design-system, landing-page
   A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-- [Codex](https://github.com/openai/codex) | repo: openai/codex | icon: /icons/openai-codex.png | stars: 137953 | updated: 2026-12-11 | tags: coding-agent, workflow, agent-framework
+- [Codex](https://github.com/openai/codex) | repo: openai/codex | icon: /icons/openai-codex.png | stars: 138049 | updated: 2026-12-12 | tags: coding-agent, workflow, agent-framework
   Lightweight coding agent that runs in your terminal
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli) | repo: google-gemini/gemini-cli | icon: /icons/google-gemini-gemini-cli.png | stars: 109901 | updated: 2026-12-11 | tags: ai, ai-agents, cli, gemini
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) | repo: google-gemini/gemini-cli | icon: /icons/google-gemini-gemini-cli.png | stars: 109914 | updated: 2026-12-12 | tags: gemini, gemini-api, ai, ai-agents
   An open-source AI agent that brings the power of Gemini directly into your terminal.
-- [OpenHands](https://github.com/OpenHands/OpenHands) | repo: OpenHands/OpenHands | icon: /icons/openhands-openhands.png | stars: 95345 | updated: 2026-12-11 | tags: agent, artificial-intelligence, chatgpt, claude-ai
+- [OpenHands](https://github.com/OpenHands/OpenHands) | repo: OpenHands/OpenHands | icon: /icons/openhands-openhands.png | stars: 95406 | updated: 2026-12-12 | tags: agent, artificial-intelligence, llm, chatgpt
   🙌 OpenHands: AI-Driven Development
-- [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) | repo: shareAI-lab/learn-claude-code | icon: /icons/shareai-lab-learn-claude-code.png | stars: 81582 | updated: 2026-12-11 | tags: agent, agent-development, ai-agent, claude
+- [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) | repo: shareAI-lab/learn-claude-code | icon: /icons/shareai-lab-learn-claude-code.png | stars: 81601 | updated: 2026-12-12 | tags: agent, claude-code, teaching, agent-development
   Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1
-- [Cline](https://github.com/cline/cline) | repo: cline/cline | icon: /icons/cline-cline.png | stars: 72180 | updated: 2026-12-11 | tags: coding-agent, workflow, agent-framework
+- [Cline](https://github.com/cline/cline) | repo: cline/cline | icon: /icons/cline-cline.png | stars: 72199 | updated: 2026-12-12 | tags: coding-agent, workflow, agent-framework
   Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
-- [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) | repo: code-yeongyu/oh-my-openagent | icon: /icons/code-yeongyu-oh-my-openagent.png | stars: 71474 | updated: 2026-12-11 | tags: ai, ai-agents, anthropic, chatgpt
+- [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) | repo: code-yeongyu/oh-my-openagent | icon: /icons/code-yeongyu-oh-my-openagent.png | stars: 71493 | updated: 2026-12-12 | tags: ai, ai-agents, anthropic, chatgpt
   omo/lazycodex: The coding agent for tokenmaxxers;the one and only agent harness for complex codebases. For your Codex, for your OpenCode
-- [Context7](https://github.com/upstash/context7) | repo: upstash/context7 | icon: /icons/upstash-context7.png | stars: 66248 | updated: 2026-12-11 | tags: llm, mcp, mcp-server, vibe-coding
+- [Context7](https://github.com/upstash/context7) | repo: upstash/context7 | icon: /icons/upstash-context7.png | stars: 66284 | updated: 2026-12-12 | tags: llm, mcp, mcp-server, vibe-coding
   Context7 Platform -- Up-to-date code documentation for LLMs and AI code editors
-- [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) | repo: hesreallyhim/awesome-claude-code | icon: /icons/hesreallyhim-awesome-claude-code.png | stars: 59825 | updated: 2026-12-11 | tags: agent-skills, agentic-code, agentic-coding, ai-workflow-optimization
+- [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) | repo: hesreallyhim/awesome-claude-code | icon: /icons/hesreallyhim-awesome-claude-code.png | stars: 59898 | updated: 2026-12-12 | tags: agent-skills, agentic-code, agentic-coding, ai-workflow-optimization
   A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC. A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
-- [Open Code Review](https://github.com/alibaba/open-code-review) | repo: alibaba/open-code-review | icon: /icons/alibaba-open-code-review.png | stars: 59236 | updated: 2026-12-11 | tags: agent, agent-skills, code-review, code-review-assistant
+- [Open Code Review](https://github.com/alibaba/open-code-review) | repo: alibaba/open-code-review | icon: /icons/alibaba-open-code-review.png | stars: 59289 | updated: 2026-12-12 | tags: agent, agent-skills, code-review, code-review-assistant
   Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-- [Goose](https://github.com/aaif-goose/goose) | repo: aaif-goose/goose | icon: /icons/aaif-goose-goose.png | stars: 57543 | updated: 2026-12-11 | tags: acp, ai, ai-agents, mcp
+- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) | repo: obsidianmd/obsidian-skills | icon: /icons/kepano-obsidian-skills.png | stars: 58276 | updated: 2026-12-12 | tags: claude, codex, obsidian, skills
+  Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas.
+- [Goose](https://github.com/aaif-goose/goose) | repo: aaif-goose/goose | icon: /icons/aaif-goose-goose.png | stars: 57562 | updated: 2026-12-12 | tags: acp, ai, ai-agents, mcp
   an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
 - [Free Claude Code](https://github.com/Alishahryar1/free-claude-code) | repo: Alishahryar1/free-claude-code | icon: /icons/alishahryar1-free-claude-code.png | stars: 56625 | updated: 2026-10-04 | tags: coding-agent, workflow, agent-framework
   Use Claude Code, Codex, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 - [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | repo: router-for-me/CLIProxyAPI | icon: /icons/router-for-me-cliproxyapi.png | stars: 54116 | updated: 2026-10-04 | tags: antigravity, claude-code, cluade, codex
   Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API
-- [Nanobot](https://github.com/HKUDS/nanobot) | repo: HKUDS/nanobot | icon: /icons/hkuds-nanobot.png | stars: 50693 | updated: 2026-12-11 | tags: agent-framework, ai-agent, ai-agents, chatbot
+- [Nanobot](https://github.com/HKUDS/nanobot) | repo: HKUDS/nanobot | icon: /icons/hkuds-nanobot.png | stars: 50711 | updated: 2026-12-12 | tags: agent-framework, ai-agent, ai-agents, chatbot
   Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP, multi-agent workflows, automation, and chat apps
-- [Obsidian Skills](https://github.com/kepano/obsidian-skills) | repo: kepano/obsidian-skills | icon: /icons/kepano-obsidian-skills.png | stars: 49144 | updated: 2026-10-04 | tags: agents, agentskills, bases, claude
-  Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas.
-- [Claude Howto](https://github.com/luongnv89/claude-howto) | repo: luongnv89/claude-howto | icon: /icons/luongnv89-claude-howto.png | stars: 47983 | updated: 2026-12-11 | tags: claude-code, guide, tutorial
+- [Claude Howto](https://github.com/luongnv89/claude-howto) | repo: luongnv89/claude-howto | icon: /icons/luongnv89-claude-howto.png | stars: 47988 | updated: 2026-12-12 | tags: claude-code, guide, tutorial
   A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
 - [Shannon](https://github.com/KeygraphHQ/shannon) | repo: KeygraphHQ/shannon | icon: /icons/keygraphhq-shannon.png | stars: 46872 | updated: 2026-08-17 | tags: ai-penetration-testing, ai-security, api-security, appsec
   Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
@@ -153,18 +123,18 @@ Description: Agents that help write, refactor and review code.
   Sub2API is an open-source relay platform that unifies Claude, OpenAI, Gemini, and Antigravity subscriptions into a single endpoint. It supports account sharing and cost-sharing, with seamless native tool compatibility.
 - [Codewhale](https://github.com/codewhale-hq/Codewhale) | repo: codewhale-hq/Codewhale | icon: /icons/codewhale-hq-codewhale.png | stars: 41079 | updated: 2026-10-09 | tags: agent-orchestration, ai-agent, cli, codewhale
   Open-source Rust agent engine and terminal client for Codewhale, with provider choice, tools, approvals and receipts.
+- [AI Website Cloner Template](https://github.com/JCodesMore/ai-website-cloner-template) | repo: JCodesMore/ai-website-cloner-template | icon: /icons/jcodesmore-ai-website-cloner-template.png | stars: 41042 | updated: 2026-12-12 | tags: ai, ai-agents, ai-tools, automation
+  Clone any website with one command using AI coding agents
 - [CodeWhale](https://github.com/Hmbown/Codewhale) | repo: Hmbown/Codewhale | icon: /icons/hmbown-codewhale.png | stars: 41038 | updated: 2026-10-04 | tags: agent-orchestration, ai-agent, cli, coding-agent
   Open-source coding agent for your terminal, built in Rust and on a journey of continuous community improvement. Issues and PRs welcome.
-- [AI Website Cloner Template](https://github.com/JCodesMore/ai-website-cloner-template) | repo: JCodesMore/ai-website-cloner-template | icon: /icons/jcodesmore-ai-website-cloner-template.png | stars: 41019 | updated: 2026-12-11 | tags: ai, ai-agents, ai-tools, automation
-  Clone any website with one command using AI coding agents
 - [Claude Code Router](https://github.com/musistudio/claude-code-router) | repo: musistudio/claude-code-router | icon: /icons/musistudio-claude-code-router.png | stars: 37542 | updated: 2026-10-04 | tags: coding-agent, workflow, agent-framework
   One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.
-- [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | repo: mukul975/Anthropic-Cybersecurity-Skills | icon: /icons/mukul975-anthropic-cybersecurity-skills.png | stars: 37413 | updated: 2026-12-11 | tags: ai-agents, claude-code, cloud-security, cybersecurity
+- [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | repo: mukul975/Anthropic-Cybersecurity-Skills | icon: /icons/mukul975-anthropic-cybersecurity-skills.png | stars: 37453 | updated: 2026-12-12 | tags: ai-agents, claude-code, cloud-security, cybersecurity
   817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0
+- [Context Mode](https://github.com/mksglu/context-mode) | repo: mksglu/context-mode | icon: /icons/mksglu-context-mode.png | stars: 37434 | updated: 2026-12-12 | tags: claude, claude-code, claude-code-plugins, mcp
+  Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.
 - [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) | repo: anthropics/claude-plugins-official | icon: /icons/anthropics-claude-plugins-official.png | stars: 37168 | updated: 2026-09-29 | tags: claude-code, mcp, skills
   Official, Anthropic-managed directory of high quality Claude Code Plugins.
-- [Context Mode](https://github.com/mksglu/context-mode) | repo: mksglu/context-mode | icon: /icons/mksglu-context-mode.png | stars: 36205 | updated: 2026-12-11 | tags: antigravity, claude, claude-code, claude-code-hooks
-  Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.
 - [Continue](https://github.com/continuedev/continue) | repo: continuedev/continue | icon: /icons/continuedev-continue.png | stars: 36111 | updated: 2026-10-04 | tags: agent, ai, cli, developer-tools
   open-source coding agent
 - [DeepSeek Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | repo: esengine/DeepSeek-Reasonix | icon: /icons/esengine-deepseek-reasonix.png | stars: 35739 | updated: 2026-10-04 | tags: agent, agent-framework, ai-agent, ai-coding
@@ -181,12 +151,14 @@ Description: Agents that help write, refactor and review code.
   OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.
 - [Invisible Dots](https://github.com/feder-cr/invisible_dots) | repo: feder-cr/invisible_dots | icon: /icons/feder-cr-invisible-dots.png | stars: 31897 | updated: 2026-10-09 | tags: agent-skills, agentic-ai, ai-agent, ai-agents
   Open-source, self-hosted alternative to OpenAI Dots, Grok Bot. Built to be undetectable by anti-bot systems.
-- [Nanoclaw](https://github.com/nanocoai/nanoclaw) | repo: nanocoai/nanoclaw | icon: /icons/nanocoai-nanoclaw.png | stars: 31256 | updated: 2026-12-11 | tags: ai-agents, ai-assistant, claude-code, claude-skills
+- [Nanoclaw](https://github.com/nanocoai/nanoclaw) | repo: nanocoai/nanoclaw | icon: /icons/nanocoai-nanoclaw.png | stars: 31262 | updated: 2026-12-12 | tags: ai-agents, ai-assistant, claude-code, claude-skills
   A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK
 - [Codex Plugin Cc](https://github.com/openai/codex-plugin-cc) | repo: openai/codex-plugin-cc | icon: /icons/openai-codex-plugin-cc.png | stars: 30503 | updated: 2026-07-30 | tags: coding-agent, workflow, agent-framework
   Use Codex from Claude Code to review code or delegate tasks.
 - [Serena](https://github.com/oraios/serena) | repo: oraios/serena | icon: /icons/oraios-serena.png | stars: 29983 | updated: 2026-10-04 | tags: agent, ai, ai-coding, claude
   A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent
+- [Baoyu Skills](https://github.com/JimLiu/baoyu-skills) | repo: JimLiu/baoyu-skills | icon: /icons/jimliu-baoyu-skills.png | stars: 28382 | updated: 2026-12-12 | tags: agent-skills, claude-skills, codex-skills, openclaw-skills
+  Open-source agent project.
 - [Crush](https://github.com/charmbracelet/crush) | repo: charmbracelet/crush | icon: /icons/charmbracelet-crush.png | stars: 28353 | updated: 2026-09-29 | tags: agentic-ai, llms
   Glamourous agentic coding for all 💘
 - [Qwen Code](https://github.com/QwenLM/qwen-code) | repo: QwenLM/qwen-code | icon: /icons/qwenlm-qwen-code.png | stars: 28305 | updated: 2026-10-04 | tags: agentic, ai, ai-agent, ai-coding
@@ -209,20 +181,18 @@ Description: Agents that help write, refactor and review code.
   SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
 - [Awesome Claude Code Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | repo: VoltAgent/awesome-claude-code-subagents | icon: /icons/voltagent-awesome-claude-code-subagents.png | stars: 27144 | updated: 2026-12-11 | tags: ai-agent-framework, ai-agent-tools, ai-agents, awesome
   A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases
-- [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | repo: google/elephant-goldfish-model | icon: /icons/google-elephant-goldfish-model.png | stars: 26715 | updated: 2026-12-11 | tags: agent-skills, ai-agents, antigravity, claude-code
+- [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | repo: google/elephant-goldfish-model | icon: /icons/google-elephant-goldfish-model.png | stars: 26884 | updated: 2026-12-12 | tags: agent-skills, ai-agents, antigravity, claude-code
   Open-source plugin for designing and reviewing software with agents.
 - [Compound Engineering Plugin](https://github.com/EveryInc/compound-engineering-plugin) | repo: EveryInc/compound-engineering-plugin | icon: /icons/everyinc-compound-engineering-plugin.png | stars: 25318 | updated: 2026-09-29 | tags: compound, engineering
   Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more
+- [Happy](https://github.com/slopus/happy) | repo: slopus/happy | icon: /icons/slopus-happy.png | stars: 25053 | updated: 2026-12-12 | tags: agent-orchestration, ai-agents, claude-code, claude-desktop
+  Mobile and Web client for Codex and Claude Code, with realtime voice, encryption and fully featured
+- [Openwork](https://github.com/different-ai/openwork) | repo: different-ai/openwork | icon: /icons/different-ai-openwork.png | stars: 24755 | updated: 2026-12-12 | tags: ai-agent, ai-agents, claude-cowork, claude-cowork-alternative
+  The open-source alternative to Claude Cowork (powered by opencode)
 - [Pm Skills](https://github.com/phuryn/pm-skills) | repo: phuryn/pm-skills | icon: /icons/phuryn-pm-skills.png | stars: 23520 | updated: 2026-07-12 | tags: agent-skill-repository, agent-skills, agentic-skills, claude-code-marketplace
   PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
-- [Happy](https://github.com/slopus/happy) | repo: slopus/happy | icon: /icons/slopus-happy.png | stars: 23440 | updated: 2026-08-21 | tags: claude-code, claude-desktop, claude-mobile, codex
-  Mobile and Web client for Codex and Claude Code, with realtime voice, encryption and fully featured
 - [Archon](https://github.com/coleam00/Archon) | repo: coleam00/Archon | icon: /icons/coleam00-archon.png | stars: 23196 | updated: 2026-08-15 | tags: ai, automation, bun, claude
   The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
-- [Baoyu Skills](https://github.com/JimLiu/baoyu-skills) | repo: JimLiu/baoyu-skills | icon: /icons/jimliu-baoyu-skills.png | stars: 22783 | updated: 2026-06-30 | tags: agent-skills, claude-skills, codex-skills, openclaw-skills
-  Open-source agent project.
-- [Openwork](https://github.com/different-ai/openwork) | repo: different-ai/openwork | icon: /icons/different-ai-openwork.png | stars: 22464 | updated: 2026-08-17 | tags: coding-agent, workflow, agent-framework
-  The open-source alternative to Claude Cowork (powered by opencode)
 - [Claude Code](https://github.com/claude-code-best/claude-code) | repo: claude-code-best/claude-code | icon: /icons/claude-code-best-claude-code.png | stars: 22152 | updated: 2026-08-21 | tags: coding-agent, workflow, agent-framework
   原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复
 - [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) | repo: PrimeIntellect-ai/prime-agent | icon: /icons/primeintellect-ai-prime-agent.png | stars: 21523 | updated: 2026-10-04 | tags: coding-agent, workflow, agent-framework
@@ -237,7 +207,7 @@ Description: Agents that help write, refactor and review code.
   Minimal web GUI for coding agents, currently supporting Codex, Claude Code, Cursor, and OpenCode runtimes.
 - [DeepCode](https://github.com/HKUDS/DeepCode) | repo: HKUDS/DeepCode | icon: /icons/hkuds-deepcode.png | stars: 16670 | updated: 2026-10-04 | tags: agentic-coding, harness-engineering, llm-agent
   "DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)"
-- [Rust Anything](https://github.com/erkamyaman/rust-anything) | repo: erkamyaman/rust-anything | icon: /icons/erkamyaman-rust-anything.png | stars: 16066 | updated: 2026-12-11 | tags: agent-skills, claude-code, cli, code-migration
+- [Rust Anything](https://github.com/erkamyaman/rust-anything) | repo: erkamyaman/rust-anything | icon: /icons/erkamyaman-rust-anything.png | stars: 16273 | updated: 2026-12-12 | tags: agent-skills, claude-code, codex, ffi
   A local CLI and coding-agent skill for porting applications to Rust with recorded behavior, replay checks, and per-function verification gates.
 - [Claudian](https://github.com/YishenTu/claudian) | repo: YishenTu/claudian | icon: /icons/yishentu-claudian.png | stars: 14893 | updated: 2026-08-21 | tags: claude-code, codex, ide, obsidian
   An Obsidian plugin that embeds Claude Code/Codex as an AI collaborator in your vault
@@ -267,10 +237,10 @@ Description: Agents that help write, refactor and review code.
   Claude Code skill collection for full-stack development workflows, reviews, testing, planning, and implementation support.
 - [Freebuff](https://github.com/CodebuffAI/freebuff) | repo: CodebuffAI/freebuff | icon: /icons/codebuffai-freebuff.png | stars: 10805 | updated: 2026-08-26 | tags: coding-agent, workflow, agent-framework
   The free coding agent
+- [Freehand](https://github.com/microsoft/FreeHand) | repo: microsoft/FreeHand | icon: /icons/microsoft-freehand.png | stars: 10754 | updated: 2026-12-12 | tags: agent-harness, agentopt, ai-agents, cli
+  Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.
 - [Open Swe](https://github.com/langchain-ai/open-swe) | repo: langchain-ai/open-swe | icon: /icons/langchain-ai-open-swe.png | stars: 10556 | updated: 2026-08-15 | tags: agent, agents, ai, anthropic
   An Open-Source Asynchronous Coding Agent
-- [Freehand](https://github.com/microsoft/FreeHand) | repo: microsoft/FreeHand | icon: /icons/microsoft-freehand.png | stars: 10227 | updated: 2026-12-11 | tags: agent-harness, agentopt, ai-agents, cli
-  Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.
 - [Claurst](https://github.com/Kuberwastaken/claurst) | repo: Kuberwastaken/claurst | icon: /icons/kuberwastaken-claurst.png | stars: 10142 | updated: 2026-07-27 | tags: claude, claude-code, claurst, cli
   Rust TUI coding agent for Claude, Codex, Gemini, and related tools.
 - [Codex Security](https://github.com/openai/codex-security) | repo: openai/codex-security | icon: /icons/openai-codex-security.png | stars: 10019 | updated: 2026-08-21 | tags: ai-security, application-security, cli, code-scanning
@@ -279,12 +249,16 @@ Description: Agents that help write, refactor and review code.
   Practical Claude Code guide with agentic workflow tips, status-line tooling, containers, and reusable developer skills.
 - [Oh My Opencode Slim](https://github.com/alvinunreal/oh-my-opencode-slim) | repo: alvinunreal/oh-my-opencode-slim | icon: /icons/alvinunreal-oh-my-opencode-slim.png | stars: 9269 | updated: 2026-10-04 | tags: agentic-ai, oh-my-opencode, opencode, orchestration
   Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks
+- [Thinkrail](https://github.com/JetBrains/thinkrail) | repo: JetBrains/thinkrail | icon: /icons/jetbrains-thinkrail.png | stars: 8586 | updated: 2026-12-12 | tags: agent, agent-skills, agentic-ai, agentic-workflow
+  Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need
 - [Agent Orchestrator](https://github.com/AgentWrapper/agent-orchestrator) | repo: AgentWrapper/agent-orchestrator | icon: /icons/agentwrapper-agent-orchestrator.png | stars: 8411 | updated: 2026-07-20 | tags: agent-fleet, agent-swarm, claude-code, codex-cli
   Agent IDE that enables you to manage fleets of coding agents. It comes with an agentic orchestrator that plans tasks, spawns agents, and autonomously handles CI fixes, merge conflicts, and code reviews.
 - [Hunk](https://github.com/modem-dev/hunk) | repo: modem-dev/hunk | icon: /icons/modem-dev-hunk.png | stars: 8377 | updated: 2026-08-15 | tags: agents, cli, code-review, diff
   Review-first terminal diff viewer for agentic coders
 - [Terax AI](https://github.com/crynta/terax-ai) | repo: crynta/terax-ai | icon: /icons/crynta-terax-ai.png | stars: 8082 | updated: 2026-07-04 | tags: agents, ai, code-editor, linux
   Lightweight (7MB) Terminal-first AI-native dev workspace
+- [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | repo: PurpleDoubleD/locally-uncensored | icon: /icons/purpledoubled-locally-uncensored.png | stars: 8076 | updated: 2026-12-12 | tags: ai-chat, image-generation, llm, local-ai
+  The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
 - [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | repo: microsoft/TokenEconomizer | icon: /icons/microsoft-tokeneconomizer.png | stars: 7938 | updated: 2026-11-22 | tags: agentic-ai, agentic-coding, ai-coding, ai-coding-assistant
   Experience-Driven Black-Box Cost Control for Coding Agents.
 - [ZCode](https://github.com/zai-org/ZCode) | repo: zai-org/ZCode | icon: /icons/zai-org-zcode.png | stars: 7345 | updated: 2026-09-29 | tags: coding-agent, agent-harness, cli, ai-agent
@@ -301,16 +275,14 @@ Description: Agents that help write, refactor and review code.
   Neovim AI coding assistant with Agent Client Protocol support.
 - [ANUS](https://github.com/anus-dev/ANUS) | repo: anus-dev/ANUS | icon: /icons/anus-dev-anus.png | stars: 6551 | updated: 2026-10-02 | tags: ai-agent, claude-code-alternative, cli, coding-agent
   A free coding agent in your terminal. It runs on the smartest free model that is up today.
+- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | repo: DeadInternetStudios/100x-engineer-skill | icon: /icons/deadinternetstudios-100x-engineer-skill.png | stars: 6325 | updated: 2026-12-12 | tags: formal-verification, agent-skill, agent-tools, agentic-engineering
+  A coding-agent skill that splits development into small blocks, checks explicit invariants and state models, and coordinates implementation, review, and verification.
 - [Mini SWE Agent](https://github.com/SWE-agent/mini-swe-agent) | repo: SWE-agent/mini-swe-agent | icon: /icons/swe-agent-mini-swe-agent.png | stars: 6190 | updated: 2026-08-03 | tags: agent, agentic-ai, agentic-ai-cli, ai
   The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!
-- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | repo: DeadInternetStudios/100x-engineer-skill | icon: /icons/deadinternetstudios-100x-engineer-skill.png | stars: 6134 | updated: 2026-12-11 | tags: agent-skills, ai-agents, claude-code, codex
-  A coding-agent skill that splits development into small blocks, checks explicit invariants and state models, and coordinates implementation, review, and verification.
 - [ZCF](https://github.com/UfoMiao/zcf) | repo: UfoMiao/zcf | icon: /icons/ufomiao-zcf.png | stars: 6077 | updated: 2026-08-21 | tags: agent, ai, ai-agent, bmad-method
   Zero-Config Code Flow for Claude code & Codex
 - [OpenCursor](https://github.com/PawanOsman/OpenCursor) | repo: PawanOsman/OpenCursor | icon: /icons/pawanosman-opencursor.png | stars: 5997 | updated: 2026-08-17 | tags: agent, ai, code, coder
   Open-source Cursor-like AI coding agent for VS Code — agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), semantic search, and MCP support
-- [Thinkrail](https://github.com/JetBrains/thinkrail) | repo: JetBrains/thinkrail | icon: /icons/jetbrains-thinkrail.png | stars: 5996 | updated: 2026-10-30 | tags: agent, agent-skills, agentic-ai, agentic-workflow
-  Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need
 - [DevOpsGPT](https://github.com/kuafuai/DevOpsGPT) | repo: kuafuai/DevOpsGPT | icon: /icons/kuafuai-devopsgpt.png | stars: 5967 | updated: 2026-08-30 | tags: coding-agent, multi-agent, workflow, devops
   Multi-agent system for AI-driven software development that combines LLMs with DevOps tools to convert natural-language requirements into working software across existing codebases.
 - [Autoresearch](https://github.com/uditgoenka/autoresearch) | repo: uditgoenka/autoresearch | icon: /icons/uditgoenka-autoresearch.png | stars: 5825 | updated: 2026-08-15 | tags: ai, autonomous-agent, autoresearch, claude
@@ -397,8 +369,6 @@ Description: Agents that help write, refactor and review code.
   Product Requirement Prompt collection for Claude Code and AI-assisted development workflows, focused on production-ready agentic engineering.
 - [DeepClaude](https://github.com/aattaran/deepclaude) | repo: aattaran/deepclaude | icon: /icons/aattaran-deepclaude.png | stars: 2229 | updated: 2026-08-01 | tags: coding-agent, workflow, agent-framework
   Use Claude Code's autonomous agent loop with DeepSeek V4 Pro, OpenRouter, or any Anthropic-compatible backend. Same UX, 17x cheaper.
-- [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | repo: PurpleDoubleD/locally-uncensored | icon: /icons/purpledoubled-locally-uncensored.png | stars: 2205 | updated: 2026-10-12 | tags: agent, ai-chat, ai-studio, all-in-one
-  The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
 - [Supacode](https://github.com/supabitapp/supacode) | repo: supabitapp/supacode | icon: /icons/supabitapp-supacode.png | stars: 2200 | updated: 2026-07-28 | tags: coding-agent, worktree, workflow
   Worktree command center for coordinating multiple coding-agent sessions around a codebase.
 - [Kimchi](https://github.com/getkimchi/kimchi) | repo: getkimchi/kimchi | icon: /icons/getkimchi-kimchi.png | stars: 2176 | updated: 2026-08-15 | tags: coding-agent, workflow, agent-framework
@@ -512,49 +482,49 @@ Description: Agents that help write, refactor and review code.
 - [Pi Harness](https://github.com/wangmiaozero/pi-harness) | repo: wangmiaozero/pi-harness | icon: /icons/wangmiaozero-pi-harness.png | stars: 188 | updated: 2026-10-29 | tags: agent-harness, agent-observability, agent-orchestration, ai-agent
   The operational superset of Pi Coding Agent — everything Pi, plus observability, governance, recovery, evaluation and multi-agent orchestration. Pi Coding Agent 的运维超集——完整继承 Pi 的核心能力，并进一步扩展可观测性、治理、故障恢复、评估和多 Agent 编排。
 
-### AI Assistants | 103 projects
+### AI Assistants | 105 projects
 
 Description: Conversational agents and assistant frameworks.
 
-- [OpenClaw](https://github.com/openclaw/openclaw) | repo: openclaw/openclaw | icon: /icons/openclaw-openclaw.png | stars: 396004 | updated: 2026-12-11 | tags: ai, assistant, crustacean, molty
+- [OpenClaw](https://github.com/openclaw/openclaw) | repo: openclaw/openclaw | icon: /icons/openclaw-openclaw.png | stars: 396038 | updated: 2026-12-12 | tags: ai, assistant, own-your-data, personal
   The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
-- [Hermes Agent](https://github.com/NousResearch/hermes-agent) | repo: NousResearch/hermes-agent | icon: /icons/nousresearch-hermes-agent.png | stars: 270578 | updated: 2026-12-11 | tags: ai, ai-agent, ai-agents, anthropic
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) | repo: NousResearch/hermes-agent | icon: /icons/nousresearch-hermes-agent.png | stars: 270866 | updated: 2026-12-12 | tags: ai, ai-agent, ai-agents, llm
   The agent that grows with you
-- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | repo: Significant-Gravitas/AutoGPT | icon: /icons/significant-gravitas-autogpt.png | stars: 188442 | updated: 2026-12-11 | tags: agentic-ai, agentic-workflow, agents, ai
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | repo: Significant-Gravitas/AutoGPT | icon: /icons/significant-gravitas-autogpt.png | stars: 188470 | updated: 2026-12-12 | tags: ai, openai, python, artificial-intelligence
   AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
-- [Agency Agents](https://github.com/msitarzewski/agency-agents) | repo: msitarzewski/agency-agents | icon: /icons/msitarzewski-agency-agents.png | stars: 174171 | updated: 2026-12-11 | tags: agent-framework, workflow, mcp
+- [Agency Agents](https://github.com/msitarzewski/agency-agents) | repo: msitarzewski/agency-agents | icon: /icons/msitarzewski-agency-agents.png | stars: 174324 | updated: 2026-12-12 | tags: agent-framework, workflow, mcp
   A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
-- [Open Webui](https://github.com/open-webui/open-webui) | repo: open-webui/open-webui | icon: /icons/open-webui-open-webui.png | stars: 160804 | updated: 2026-12-11 | tags: ai, llm, llm-ui, llm-webui
+- [Open Webui](https://github.com/open-webui/open-webui) | repo: open-webui/open-webui | icon: /icons/open-webui-open-webui.png | stars: 160882 | updated: 2026-12-12 | tags: ollama, ollama-webui, llm, webui
   User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
-- [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | repo: ChatGPTNextWeb/NextChat | icon: /icons/chatgptnextweb-nextchat.png | stars: 88342 | updated: 2026-06-30 | tags: calclaude, chatgpt, claude, cross-platform
-  ✨ Light and Fast AI Assistant. Support: Web - iOS - MacOS - Android - Linux - Windows
-- [LobeHub](https://github.com/lobehub/lobehub) | repo: lobehub/lobehub | icon: /icons/lobehub-lobehub.png | stars: 86600 | updated: 2026-12-11 | tags: agent, agent-collaboration, agent-harness, loop-engineering
-  🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, scheduling, and reporting on your entire AI team.
-- [Odysseus](https://github.com/odysseus-dev/odysseus) | repo: odysseus-dev/odysseus | icon: /icons/odysseus-dev-odysseus.png | stars: 85782 | updated: 2026-08-20 | tags: ai-assistant, agent-framework, mcp, workflow
-  Self-hosted AI workspace for chat, agents, research, documents, email, notes, calendar, MCP, skills, and local model workflows.
-- [Graphify](https://github.com/safishamsi/graphify) | repo: safishamsi/graphify | icon: /icons/safishamsi-graphify.png | stars: 74435 | updated: 2026-06-30 | tags: antigravity, claude-code, codex, gemini
+- [Graphify](https://github.com/safishamsi/graphify) | repo: safishamsi/graphify | icon: /icons/safishamsi-graphify.png | stars: 160099 | updated: 2026-12-12 | tags: claude-code, graphrag, knowledge-graph, codex
   AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph.
-- [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | repo: Mintplex-Labs/anything-llm | icon: /icons/mintplex-labs-anything-llm.png | stars: 69098 | updated: 2026-12-11 | tags: agent-computer, agent-harness, agent-orchestration, agentic-ai
+- [Odysseus](https://github.com/odysseus-dev/odysseus) | repo: odysseus-dev/odysseus | icon: /icons/odysseus-dev-odysseus.png | stars: 96378 | updated: 2026-12-12 | tags: ai-assistant, agent-framework, mcp, workflow
+  Self-hosted AI workspace for chat, agents, research, documents, email, notes, calendar, MCP, skills, and local model workflows.
+- [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | repo: ChatGPTNextWeb/NextChat | icon: /icons/chatgptnextweb-nextchat.png | stars: 88977 | updated: 2026-12-12 | tags: nextjs, vercel, webui, cross-platform
+  ✨ Light and Fast AI Assistant. Support: Web - iOS - MacOS - Android - Linux - Windows
+- [LobeHub](https://github.com/lobehub/lobehub) | repo: lobehub/lobehub | icon: /icons/lobehub-lobehub.png | stars: 86614 | updated: 2026-12-12 | tags: agent, mcp, agent-harness, agent-collaboration
+  🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, scheduling, and reporting on your entire AI team.
+- [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | repo: Mintplex-Labs/anything-llm | icon: /icons/mintplex-labs-anything-llm.png | stars: 69138 | updated: 2026-12-12 | tags: agent-computer, agent-harness, agent-orchestration, agentic-ai
   Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience
-- [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | repo: openinterpreter/openinterpreter | icon: /icons/openinterpreter-openinterpreter.png | stars: 69059 | updated: 2026-12-11 | tags: acp, coding-agent, deepseek, kimi
+- [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | repo: openinterpreter/openinterpreter | icon: /icons/openinterpreter-openinterpreter.png | stars: 69059 | updated: 2026-12-12 | tags: acp, coding-agent, deepseek, kimi
   A coding agent for open models like Kimi K3 and GLM 5.3
-- [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | repo: CherryHQ/cherry-studio | icon: /icons/cherryhq-cherry-studio.png | stars: 54338 | updated: 2026-12-11 | tags: agent-skills, agent-workspace, agentic-workspace, ai-agents
+- [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | repo: CherryHQ/cherry-studio | icon: /icons/cherryhq-cherry-studio.png | stars: 54361 | updated: 2026-12-12 | tags: agent-skills, agent-workspace, agentic-workspace, ai-agents
   AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LLMs
 - [AIRI](https://github.com/moeru-ai/airi) | repo: moeru-ai/airi | icon: /icons/moeru-ai-airi.png | stars: 50022 | updated: 2026-10-04 | tags: ai-companion, ai-vtuber, airi, digital-life
   💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.
-- [CowAgent](https://github.com/zhayujie/CowAgent) | repo: zhayujie/CowAgent | icon: /icons/zhayujie-cowagent.png | stars: 48311 | updated: 2026-12-11 | tags: ai, ai-agent, ai-agents, chatgpt-on-wechat
-  Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.
-- [AstrBot](https://github.com/AstrBotDevs/AstrBot) | repo: AstrBotDevs/AstrBot | icon: /icons/astrbotdevs-astrbot.png | stars: 48291 | updated: 2026-12-11 | tags: agent, ai, astrbot, chatbot
+- [AstrBot](https://github.com/AstrBotDevs/AstrBot) | repo: AstrBotDevs/AstrBot | icon: /icons/astrbotdevs-astrbot.png | stars: 48331 | updated: 2026-12-12 | tags: agent, ai, astrbot, chatbot
   AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
-- [LibreChat](https://github.com/LibreChat-AI/LibreChat) | repo: LibreChat-AI/LibreChat | icon: /icons/librechat-ai-librechat.png | stars: 48103 | updated: 2026-12-11 | tags: agentic-ai, ai, ai-agents, anthropic
+- [CowAgent](https://github.com/zhayujie/CowAgent) | repo: zhayujie/CowAgent | icon: /icons/zhayujie-cowagent.png | stars: 48316 | updated: 2026-12-12 | tags: ai, ai-agent, ai-agents, chatgpt-on-wechat
+  Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat) | repo: LibreChat-AI/LibreChat | icon: /icons/librechat-ai-librechat.png | stars: 48127 | updated: 2026-12-12 | tags: agentic-ai, ai, ai-agents, anthropic
   Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active
-- [SiYuan](https://github.com/siyuan-note/siyuan) | repo: siyuan-note/siyuan | icon: /icons/siyuan-note-siyuan.png | stars: 47650 | updated: 2026-12-11 | tags: agentic-ai, ai-agent, knowledge-base, local-first
+- [SiYuan](https://github.com/siyuan-note/siyuan) | repo: siyuan-note/siyuan | icon: /icons/siyuan-note-siyuan.png | stars: 47666 | updated: 2026-12-12 | tags: agentic-ai, ai-agent, knowledge-base, local-first
   An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
-- [Openhuman](https://github.com/tinyhumansai/openhuman) | repo: tinyhumansai/openhuman | icon: /icons/tinyhumansai-openhuman.png | stars: 43132 | updated: 2026-12-11 | tags: agent-orchestration, ai-agents, ai-assistant, desktop
+- [Openhuman](https://github.com/tinyhumansai/openhuman) | repo: tinyhumansai/openhuman | icon: /icons/tinyhumansai-openhuman.png | stars: 43142 | updated: 2026-12-12 | tags: agent-orchestration, ai-agents, ai-assistant, desktop
   OpenHuman is the fastest, cheapest, most efficient open-source agent harness. Written in Rust
 - [LibreChat](https://github.com/danny-avila/LibreChat) | repo: danny-avila/LibreChat | icon: /icons/danny-avila-librechat.png | stars: 42742 | updated: 2026-09-03 | tags: ai, anthropic, artifacts, aws
   Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active
-- [QwenPaw](https://github.com/agentscope-ai/QwenPaw) | repo: agentscope-ai/QwenPaw | icon: /icons/agentscope-ai-qwenpaw.png | stars: 38710 | updated: 2026-12-11 | tags: agent, agent-harness, agentscope, ai-agent
+- [QwenPaw](https://github.com/agentscope-ai/QwenPaw) | repo: agentscope-ai/QwenPaw | icon: /icons/agentscope-ai-qwenpaw.png | stars: 38741 | updated: 2026-12-12 | tags: agent, agent-harness, agentscope, ai-agent
   Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
 - [CopilotKit](https://github.com/CopilotKit/CopilotKit) | repo: CopilotKit/CopilotKit | icon: /icons/copilotkit-copilotkit.png | stars: 37590 | updated: 2026-09-29 | tags: agent, agent-native, agentic-ai, agents
   The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol
@@ -564,7 +534,7 @@ Description: Conversational agents and assistant frameworks.
   Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀
 - [AionUi](https://github.com/iOfficeAI/AionUi) | repo: iOfficeAI/AionUi | icon: /icons/iofficeai-aionui.png | stars: 32385 | updated: 2026-08-29 | tags: acp, agent-team, ai, ai-agent
   Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent / Customize your assistants / Team them up｜Star if you like it!
-- [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | repo: milind-soni/OpenMausBot | icon: /icons/milind-soni-openmausbot.png | stars: 31847 | updated: 2026-12-11 | tags: ai-agents, claude-code, codex, computer-use
+- [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | repo: milind-soni/OpenMausBot | icon: /icons/milind-soni-openmausbot.png | stars: 32027 | updated: 2026-12-12 | tags: ai-agents, claude-code, codex, computer-use
   Open-source Grok Bot alternative with a virtual machine that bots can use.
 - [Xiaozhi Esp32](https://github.com/78/xiaozhi-esp32) | repo: 78/xiaozhi-esp32 | icon: /icons/78-xiaozhi-esp32.png | stars: 27719 | updated: 2026-06-30 | tags: chatbot, esp32, mcp
   An MCP-based chatbot - 一个基于MCP的聊天机器人
@@ -572,6 +542,8 @@ Description: Conversational agents and assistant frameworks.
   Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.
 - [Nocobase](https://github.com/nocobase/nocobase) | repo: nocobase/nocobase | icon: /icons/nocobase-nocobase.png | stars: 23915 | updated: 2026-08-29 | tags: admin-dashboard, ai-agent, ai-agents, ai-assistant
   NocoBase is an open-source AI + no-code platform for building business systems fast. Instead of generating everything from scratch, AI works on top of production-proven infrastructure and a WYSIWYG no-code interface, so you get both speed and reliability.
+- [OpenWorker](https://github.com/andrewyng/openworker) | repo: andrewyng/openworker | icon: /icons/andrewyng-openworker.png | stars: 23273 | updated: 2026-12-12 | tags: ai-assistant, agent-framework, mcp, workflow
+  A desktop AI coworker and embeddable agent harness SDK with cloud or local models, tool integrations, durable sessions, approval controls, and optional command sandboxing.
 - [MaxKB](https://github.com/1Panel-dev/MaxKB) | repo: 1Panel-dev/MaxKB | icon: /icons/1panel-dev-maxkb.png | stars: 22145 | updated: 2026-07-20 | tags: agent, agentic-ai, chatbot, deepseek-r1
   🔥 MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。
 - [Suna](https://github.com/kortix-ai/suna) | repo: kortix-ai/suna | icon: /icons/kortix-ai-suna.png | stars: 19915 | updated: 2026-07-04 | tags: ai, ai-agents, llm
@@ -580,12 +552,12 @@ Description: Conversational agents and assistant frameworks.
   Agent Zero AI framework
 - [LifeOS](https://github.com/danielmiessler/LifeOS) | repo: danielmiessler/LifeOS | icon: /icons/danielmiessler-lifeos.png | stars: 18563 | updated: 2026-08-17 | tags: ai, ai-harness, augmentation, coding
   General-purpose AI harness that turns goals into iterative Life and Work improvement loops with personal productivity workflows.
+- [Magnitude](https://github.com/magnitudedev/magnitude) | repo: magnitudedev/magnitude | icon: /icons/magnitudedev-magnitude.png | stars: 18022 | updated: 2026-12-12 | tags: ai-assistant, local-models, agent-framework, workflow
+  Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 - [Leon](https://github.com/leon-ai/leon) | repo: leon-ai/leon | icon: /icons/leon-ai-leon.png | stars: 17469 | updated: 2026-08-28 | tags: ai, ai-agent, ai-assistant, artificial-intelligence
   🧠 Leon is your open-source personal assistant.
 - [Rowboat](https://github.com/rowboatlabs/rowboat) | repo: rowboatlabs/rowboat | icon: /icons/rowboatlabs-rowboat.png | stars: 17436 | updated: 2026-08-29 | tags: agents, agents-sdk, ai, ai-agents
   Open-source AI coworker, with memory
-- [Magnitude](https://github.com/magnitudedev/magnitude) | repo: magnitudedev/magnitude | icon: /icons/magnitudedev-magnitude.png | stars: 17207 | updated: 2026-12-11 | tags: ai-assistant, local-models, agent-framework, workflow
-  Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 - [Hermes WebUI](https://github.com/nesquena/hermes-webui) | repo: nesquena/hermes-webui | icon: /icons/nesquena-hermes-webui.png | stars: 15404 | updated: 2026-07-04 | tags: agent, ai-agents, hermes, hermes-agent
   Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!
 - [Cc Connect](https://github.com/chenhg5/cc-connect) | repo: chenhg5/cc-connect | icon: /icons/chenhg5-cc-connect.png | stars: 15076 | updated: 2026-08-21 | tags: coding-agent, agent-framework
@@ -608,6 +580,8 @@ Description: Conversational agents and assistant frameworks.
   Build local voice agents with open-source models
 - [Osaurus](https://github.com/osaurus-ai/osaurus) | repo: osaurus-ai/osaurus | icon: /icons/osaurus-ai-osaurus.png | stars: 8019 | updated: 2026-10-04 | tags: anthropic, apple-foundation-models, apple-intelligence, apple-neural-engine
   Own your AI. The native macOS harness for AI agents -- any model, persistent memory, autonomous execution, cryptographic identity. Built in Swift. Fully offline. Open source.
+- [iPolloWork](https://github.com/Devin-AXIS/iPolloWork) | repo: Devin-AXIS/iPolloWork | icon: /icons/devin-axis-ipollowork.png | stars: 7607 | updated: 2026-12-12 | tags: agent-collaboration, agent-skills, ai-agents, ai-work
+  Enterprise-grade, local-first Agent Workbench for people and agent teams. A unified multi-engine workspace for Codex Harness, DeepSeek Harness, and OpenCode, with unified plugins and Skills, multi-agent projects and tasks, and editable code, documents, presentations, design, and video.
 - [ClawX](https://github.com/ValueCell-ai/ClawX) | repo: ValueCell-ai/ClawX | icon: /icons/valuecell-ai-clawx.png | stars: 7476 | updated: 2026-07-03 | tags: agent, agentic-ai, agents, ai
   ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.
 - [Mika](https://github.com/wangzan101/Mika) | repo: wangzan101/Mika | icon: /icons/wangzan101-mika.png | stars: 7309 | updated: 2026-11-06 | tags: accessibility, ai-agent, android, automation
@@ -620,22 +594,20 @@ Description: Conversational agents and assistant frameworks.
   AI workspace with personas, AGI functions, multi-model chat, media tools, code execution, and on-prem deployment support.
 - [OpenSquilla](https://github.com/TokenRhythm/opensquilla) | repo: TokenRhythm/opensquilla | icon: /icons/tokenrhythm-opensquilla.png | stars: 7013 | updated: 2026-09-12 | tags: agent, ai, ai-agents, deep-learning
   OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density
+- [opengame](https://github.com/nexu-io/opengame) | repo: nexu-io/opengame | icon: /icons/nexu-io-opengame.png | stars: 6753 | updated: 2026-12-12 | tags: agent-skills, ai-agents, ai-game-generator, claude-code
+  A game-production agent for Unity and Unreal workflows.
 - [Octop](https://github.com/TencentCloud/Octop) | repo: TencentCloud/Octop | icon: /icons/tencentcloud-octop.png | stars: 6696 | updated: 2026-10-04 | tags: agent, agentic-ai, ai, ai-agent
   A smarter, self-hosted AI assistant — multi-user, multi-agent.
-- [opengame](https://github.com/nexu-io/opengame) | repo: nexu-io/opengame | icon: /icons/nexu-io-opengame.png | stars: 6684 | updated: 2026-12-11 | tags: claude-code, codex, deepseek, game-development
-  A game-production agent for Unity and Unreal workflows.
-- [iPolloWork](https://github.com/Devin-AXIS/iPolloWork) | repo: Devin-AXIS/iPolloWork | icon: /icons/devin-axis-ipollowork.png | stars: 6627 | updated: 2026-10-04 | tags: agent-collaboration, agent-skills, ai-agents, ai-work
-  Enterprise-grade, local-first Agent Workbench for people and agent teams. A unified multi-engine workspace for Codex Harness, DeepSeek Harness, and OpenCode, with unified plugins and Skills, multi-agent projects and tasks, and editable code, documents, presentations, design, and video.
 - [OpenSquilla](https://github.com/opensquilla/opensquilla) | repo: opensquilla/opensquilla | icon: /icons/opensquilla-opensquilla.png | stars: 6603 | updated: 2026-08-15 | tags: agent, ai, ai-agents, deep-learning
   Token-efficient AI agent focused on higher intelligence density for the same budget.
 - [CodePilot](https://github.com/op7418/CodePilot) | repo: op7418/CodePilot | icon: /icons/op7418-codepilot.png | stars: 6492 | updated: 2026-09-28 | tags: claude, claude-code
   A multi-model AI agent desktop client — connect any AI provider, extend with MCP & skills, control from your phone. Built with Electron + Next.js.
 - [OpenHanako](https://github.com/liliMozi/openhanako) | repo: liliMozi/openhanako | icon: /icons/lilimozi-openhanako.png | stars: 6457 | updated: 2026-09-01 | tags: ai-agent, memory, personal-agent, autonomous-agent
   Personal AI agent with memory, personality, and autonomous behavior.
+- [Deepchat](https://github.com/ThinkInAIXYZ/deepchat) | repo: ThinkInAIXYZ/deepchat | icon: /icons/thinkinaixyz-deepchat.png | stars: 6443 | updated: 2026-12-12 | tags: agent, agent-skills, ai, ai-assistant
+  🐬DeepChat - A smart assistant that connects powerful AI to your personal world
 - [Kun](https://github.com/KunAgent/Kun) | repo: KunAgent/Kun | icon: /icons/kunagent-kun.png | stars: 6266 | updated: 2026-08-29 | tags: agentic-workflow, ai-agent, ai-assistant, ai-design
   Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI.
-- [Deepchat](https://github.com/ThinkInAIXYZ/deepchat) | repo: ThinkInAIXYZ/deepchat | icon: /icons/thinkinaixyz-deepchat.png | stars: 6222 | updated: 2026-08-14 | tags: agent, agent-skills, ai, ai-assistant
-  🐬DeepChat - A smart assistant that connects powerful AI to your personal world
 - [Everywhere](https://github.com/Sylinko/Everywhere) | repo: Sylinko/Everywhere | icon: /icons/sylinko-everywhere.png | stars: 6140 | updated: 2026-07-04 | tags: ai, ai-agents, ai-assistant, avalonia
   On-screen aware AI assistant for your desktop. Uses current app context, multiple LLMs, and MCP tools to help you act across apps.
 - [LobsterAI](https://github.com/netease-youdao/LobsterAI) | repo: netease-youdao/LobsterAI | icon: /icons/netease-youdao-lobsterai.png | stars: 5890 | updated: 2026-08-15 | tags: agent, ai-agent, ai-assistant, automation
@@ -720,6 +692,8 @@ Description: Conversational agents and assistant frameworks.
   Personal digital persona for carrying models, AI accounts, skills, prompts, and working style across AI tools.
 - [Boop Agent](https://github.com/raroque/boop-agent) | repo: raroque/boop-agent | icon: /icons/raroque-boop-agent.png | stars: 1057 | updated: 2026-07-15 | tags: ai-agent, personal-agent, claude-code, codex
   iMessage personal agent: choose Claude Agent SDK (Claude Code) or Codex app-server runtime (Codex/ChatGPT), with memory, sub-agents, automations, integrations.
+- [Taku OS](https://github.com/Taku-OS/taku-os) | repo: Taku-OS/taku-os | icon: /icons/taku-os-taku-os.png | stars: 1040 | updated: 2026-12-12 | tags: ai-agent, android, computer-use, mcp
+  An Android-based system with an on-device agent runtime, cross-app tools, background workspaces, and a plugin SDK; model inference connects to configured online providers.
 - [Talorys](https://github.com/rociiu/talorys) | repo: rociiu/talorys | icon: /icons/rociiu-talorys.png | stars: 1008 | updated: 2026-10-15 | tags: ai-agent, cloudflare, personal-assistant, self-hosted
   Your personal AI agent in your own Cloudflare account, with chat, memory, tasks, notes and scheduled reminders.
 
@@ -727,19 +701,19 @@ Description: Conversational agents and assistant frameworks.
 
 Description: Agents for research, papers and scientific discovery.
 
-- [Autoresearch](https://github.com/karpathy/autoresearch) | repo: karpathy/autoresearch | icon: /icons/karpathy-autoresearch.png | stars: 101945 | updated: 2026-12-11 | tags: research-agent, rag, workflow
+- [Autoresearch](https://github.com/karpathy/autoresearch) | repo: karpathy/autoresearch | icon: /icons/karpathy-autoresearch.png | stars: 102072 | updated: 2026-12-12 | tags: research-agent, rag, workflow
   AI agents running research on single-GPU nanochat training automatically
-- [Last30days Skill](https://github.com/mvanhorn/last30days-skill) | repo: mvanhorn/last30days-skill | icon: /icons/mvanhorn-last30days-skill.png | stars: 83426 | updated: 2026-12-11 | tags: agent-skills, artificial-intelligence, automation, bot
+- [Last30days Skill](https://github.com/mvanhorn/last30days-skill) | repo: mvanhorn/last30days-skill | icon: /icons/mvanhorn-last30days-skill.png | stars: 83701 | updated: 2026-12-12 | tags: reddit, twitter, polymarket, youtube
   AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
-- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | repo: K-Dense-AI/scientific-agent-skills | icon: /icons/k-dense-ai-scientific-agent-skills.png | stars: 60258 | updated: 2026-12-11 | tags: agent-skills, ai-scientist, bioinformatics, chemoinformatics
+- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | repo: K-Dense-AI/scientific-agent-skills | icon: /icons/k-dense-ai-scientific-agent-skills.png | stars: 60336 | updated: 2026-12-12 | tags: agent-skills, ai-scientist, bioinformatics, chemoinformatics
   Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
 - [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | repo: Imbad0202/academic-research-skills | icon: /icons/imbad0202-academic-research-skills.png | stars: 50369 | updated: 2026-10-04 | tags: academic-pipeline, academic-writing, ai-research, claude
   Academic Research Skills for Claude Code: research → write → review → revise → finalize
-- [BettaFish](https://github.com/666ghj/BettaFish) | repo: 666ghj/BettaFish | icon: /icons/666ghj-bettafish.png | stars: 42166 | updated: 2026-09-07 | tags: agent-framework, data-analysis, deep-research, deep-search
+- [BettaFish](https://github.com/666ghj/BettaFish) | repo: 666ghj/BettaFish | icon: /icons/666ghj-bettafish.png | stars: 42906 | updated: 2026-12-12 | tags: agent-framework, data-analysis, deep-research, deep-search
   微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。
 - [Nature Skills](https://github.com/Yuan1z0825/nature-skills) | repo: Yuan1z0825/nature-skills | icon: /icons/yuan1z0825-nature-skills.png | stars: 40201 | updated: 2026-09-09 | tags: codex-skills, nature, nature-skills
   Nature-focused Codex skill for academic phrasing and research figures in paper-writing workflows.
-- [Vane](https://github.com/ItzCrazyKns/Vane) | repo: ItzCrazyKns/Vane | icon: /icons/itzcrazykns-vane.png | stars: 38488 | updated: 2026-12-11 | tags: ai-agents, ai-search-engine, answering-engine, artificial-intelligence
+- [Vane](https://github.com/ItzCrazyKns/Vane) | repo: ItzCrazyKns/Vane | icon: /icons/itzcrazykns-vane.png | stars: 38493 | updated: 2026-12-12 | tags: ai-agents, ai-search-engine, answering-engine, artificial-intelligence
   Self-hosted AI answering engine for search and RAG-style research workflows.
 - [Khoj](https://github.com/khoj-ai/khoj) | repo: khoj-ai/khoj | icon: /icons/khoj-ai-khoj.png | stars: 36608 | updated: 2026-08-21 | tags: agent, ai, assistant, chat
   Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.
@@ -862,15 +836,15 @@ Description: Agents for research, papers and scientific discovery.
 
 Description: Agents for data analysis, query and visualization.
 
-- [Graphify](https://github.com/Graphify-Labs/graphify) | repo: Graphify-Labs/graphify | icon: /icons/graphify-labs-graphify.png | stars: 159745 | updated: 2026-12-11 | tags: ai-agents, antigravity, ast, claude-code
+- [Graphify](https://github.com/Graphify-Labs/graphify) | repo: Graphify-Labs/graphify | icon: /icons/graphify-labs-graphify.png | stars: 160099 | updated: 2026-12-12 | tags: claude-code, graphrag, knowledge-graph, codex
   Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
-- [RAGFlow](https://github.com/infiniflow/ragflow) | repo: infiniflow/ragflow | icon: /icons/infiniflow-ragflow.png | stars: 95446 | updated: 2026-12-11 | tags: agent-harness, agent-native-database, agentic-ai, agentic-retrieval
-  RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs
-- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) | repo: Egonex-AI/Understand-Anything | icon: /icons/egonex-ai-understand-anything.png | stars: 85252 | updated: 2026-10-04 | tags: antigravity-skills, business-knowledge, claude-code, claude-skills
+- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) | repo: Egonex-AI/Understand-Anything | icon: /icons/egonex-ai-understand-anything.png | stars: 96245 | updated: 2026-12-12 | tags: claude-code, claude-skills, understandcode, codex
   Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
-- [Hindsight](https://github.com/hindsightai/hindsight) | repo: hindsightai/hindsight | icon: /icons/vectorize-io-hindsight.png | stars: 70333 | updated: 2026-12-11 | tags: agentic-ai, agents, ai-memory, memory
+- [RAGFlow](https://github.com/infiniflow/ragflow) | repo: infiniflow/ragflow | icon: /icons/infiniflow-ragflow.png | stars: 95475 | updated: 2026-12-12 | tags: ai, ai-agents, rag, retrieval-augmented-generation
+  RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs
+- [Hindsight](https://github.com/hindsightai/hindsight) | repo: hindsightai/hindsight | icon: /icons/vectorize-io-hindsight.png | stars: 71291 | updated: 2026-12-12 | tags: agentic-ai, agents, ai-memory, memory
   Hindsight: Agent Memory That Learns
-- [DeepTutor](https://github.com/HKUDS/DeepTutor) | repo: HKUDS/DeepTutor | icon: /icons/hkuds-deeptutor.png | stars: 66891 | updated: 2026-12-11 | tags: ai-agents, ai-tutor, clawbot, cli-tool
+- [DeepTutor](https://github.com/HKUDS/DeepTutor) | repo: HKUDS/DeepTutor | icon: /icons/hkuds-deeptutor.png | stars: 67019 | updated: 2026-12-12 | tags: ai-agents, ai-tutor, clawbot, cli-tool
   DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 - [TrendRadar](https://github.com/sansan0/TrendRadar) | repo: sansan0/TrendRadar | icon: /icons/sansan0-trendradar.png | stars: 60714 | updated: 2026-07-20 | tags: ai, bark, data-analysis, docker
   ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, and smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅，支持关键词精准筛选。AI 智能筛选新闻 + AI 翻译 + AI 分析简报直推手机，也支持接入 MCP 架构，赋能 AI 自然语言对话分析、情感洞察与趋势预测等。支持 Docker ，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/bark/slack 等渠道智能推送。
@@ -882,12 +856,12 @@ Description: Agents for data analysis, query and visualization.
   LlamaIndex is the leading document agent and OCR platform
 - [GitNexus](https://github.com/abhigyanpatwari/GitNexus) | repo: abhigyanpatwari/GitNexus | icon: /icons/abhigyanpatwari-gitnexus.png | stars: 46911 | updated: 2026-09-03 | tags: rag, data-agent, workflow
   GitNexus: The Zero-Server Code Intelligence Engine - GitNexus is a client-side knowledge graph creator that runs entirely in your browser. Drop in a git repository (Github, Gitlab, Azure, Local) or ZIP file, and get an interactive knowledge graph with a built in Graph RAG Agent. Perfect for code exploration
-- [PageIndex](https://github.com/VectifyAI/PageIndex) | repo: VectifyAI/PageIndex | icon: /icons/vectifyai-pageindex.png | stars: 40952 | updated: 2026-12-11 | tags: agentic-ai, agents, ai, ai-agents
+- [OpenViking](https://github.com/volcengine/OpenViking) | repo: volcengine/OpenViking | icon: /icons/volcengine-openviking.png | stars: 43576 | updated: 2026-12-12 | tags: agent-context, agent-memory, agent-plugins, agentic-rag
+  Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
+- [PageIndex](https://github.com/VectifyAI/PageIndex) | repo: VectifyAI/PageIndex | icon: /icons/vectifyai-pageindex.png | stars: 40959 | updated: 2026-12-12 | tags: agentic-ai, agents, ai, ai-agents
   📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
 - [Minds](https://github.com/mindsdb/minds) | repo: mindsdb/minds | icon: /icons/mindsdb-minds.png | stars: 39379 | updated: 2026-07-05 | tags: agents, ai, analytics, artificial-inteligence
   Delegate anything. It comes back done.
-- [OpenViking](https://github.com/volcengine/OpenViking) | repo: volcengine/OpenViking | icon: /icons/volcengine-openviking.png | stars: 38926 | updated: 2026-09-29 | tags: agent-memory, agent-plugins, agentic-rag
-  Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 - [WeKnora](https://github.com/Tencent/WeKnora) | repo: Tencent/WeKnora | icon: /icons/tencent-weknora.png | stars: 31987 | updated: 2026-10-04 | tags: agent, agentic, ai, chatbot
   Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 - [Graphiti](https://github.com/getzep/graphiti) | repo: getzep/graphiti | icon: /icons/getzep-graphiti.png | stars: 30386 | updated: 2026-08-29 | tags: agents, graph, llms, rag
@@ -896,9 +870,9 @@ Description: Agents for data analysis, query and visualization.
   FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.
 - [Supermemory](https://github.com/supermemoryai/supermemory) | repo: supermemoryai/supermemory | icon: /icons/supermemoryai-supermemory.png | stars: 27940 | updated: 2026-06-30 | tags: agent-memory, ai-memory, cloudflare-kv, cloudflare-pages
   Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.
-- [Haystack](https://github.com/deepset-ai/haystack) | repo: deepset-ai/haystack | icon: /icons/deepset-ai-haystack.png | stars: 27209 | updated: 2026-12-11 | tags: agent-framework, agentic-ai, agentic-rag, agents
+- [Haystack](https://github.com/deepset-ai/haystack) | repo: deepset-ai/haystack | icon: /icons/deepset-ai-haystack.png | stars: 27213 | updated: 2026-12-12 | tags: agent-framework, agentic-ai, agentic-rag, agents
   Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.
-- [Dolt](https://github.com/dolthub/dolt) | repo: dolthub/dolt | icon: /icons/dolthub-dolt.png | stars: 25105 | updated: 2026-12-11 | tags: agent-memory, agent-memory-server, ai-agents, ai-database
+- [Dolt](https://github.com/dolthub/dolt) | repo: dolthub/dolt | icon: /icons/dolthub-dolt.png | stars: 25112 | updated: 2026-12-12 | tags: agent-memory, agent-memory-server, ai-agents, ai-database
   Dolt – Git for Data
 - [Screenpipe](https://github.com/screenpipe/screenpipe) | repo: screenpipe/screenpipe | icon: /icons/screenpipe-screenpipe.png | stars: 21767 | updated: 2026-09-29 | tags: agents, hermes-agent, llm, mcp
   YC (S26) / Open Computer History / Record your screen continuously locally and provide context to your agents (Claude, Codex, Openclaw, Hermes, Runner...)
@@ -963,35 +937,37 @@ Description: Agents for data analysis, query and visualization.
 
 Description: Agents that operate browsers and the web.
 
-- [Browser Use](https://github.com/browser-use/browser-use) | repo: browser-use/browser-use | icon: /icons/browser-use-browser-use.png | stars: 123237 | updated: 2026-12-11 | tags: ai-agents, ai-tools, browser-agent, browser-automation
+- [Browser Use](https://github.com/browser-use/browser-use) | repo: browser-use/browser-use | icon: /icons/browser-use-browser-use.png | stars: 123290 | updated: 2026-12-12 | tags: llm, ai-agents, ai-tools, browser-automation
   Agents that use the browser.
-- [Scrapling](https://github.com/D4Vinci/Scrapling) | repo: D4Vinci/Scrapling | icon: /icons/d4vinci-scrapling.png | stars: 78799 | updated: 2026-09-07 | tags: ai, ai-scraping, automation, crawler
+- [Scrapling](https://github.com/D4Vinci/Scrapling) | repo: D4Vinci/Scrapling | icon: /icons/d4vinci-scrapling.png | stars: 109136 | updated: 2026-12-12 | tags: crawler, crawling, crawling-python, playwright
   🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl!
-- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | repo: ChromeDevTools/chrome-devtools-mcp | icon: /icons/chromedevtools-chrome-devtools-mcp.png | stars: 63352 | updated: 2026-12-11 | tags: browser, chrome, chrome-devtools, debugging
+- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | repo: ChromeDevTools/chrome-devtools-mcp | icon: /icons/chromedevtools-chrome-devtools-mcp.png | stars: 63459 | updated: 2026-12-12 | tags: browser, chrome, chrome-devtools, debugging
   Chrome DevTools for coding agents
-- [Agent Browser](https://github.com/vercel-labs/agent-browser) | repo: vercel-labs/agent-browser | icon: /icons/vercel-labs-agent-browser.png | stars: 56091 | updated: 2026-12-11 | tags: browser-agent, agent-framework, workflow
+- [Agent Browser](https://github.com/vercel-labs/agent-browser) | repo: vercel-labs/agent-browser | icon: /icons/vercel-labs-agent-browser.png | stars: 56154 | updated: 2026-12-12 | tags: browser-agent, agent-framework, workflow
   Browser automation CLI for AI agents
 - [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) | repo: bytedance/UI-TARS-desktop | icon: /icons/bytedance-ui-tars-desktop.png | stars: 39207 | updated: 2026-10-04 | tags: agent, agent-tars, browser-use, computer-use
   The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
 - [Lightpanda](https://github.com/lightpanda-io/browser) | repo: lightpanda-io/browser | icon: /icons/lightpanda-io-browser.png | stars: 38654 | updated: 2026-10-31 | tags: browser, browser-automation, cdp, headless
   Lightpanda: the headless browser designed for AI and automation.
-- [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | repo: CloakHQ/CloakBrowser | icon: /icons/cloakhq-cloakbrowser.png | stars: 35809 | updated: 2026-12-11 | tags: ai-agents, anti-detect, antidetect-browser, bot-detection
+- [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | repo: CloakHQ/CloakBrowser | icon: /icons/cloakhq-cloakbrowser.png | stars: 35817 | updated: 2026-12-12 | tags: ai-agents, anti-detect, antidetect-browser, bot-detection
   Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 30/30 tests passed.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) | repo: microsoft/playwright-mcp | icon: /icons/microsoft-playwright-mcp.png | stars: 34516 | updated: 2026-06-30 | tags: mcp, playwright
   Playwright MCP server
-- [OpenCLI](https://github.com/jackwener/OpenCLI) | repo: jackwener/OpenCLI | icon: /icons/jackwener-opencli.png | stars: 33119 | updated: 2026-12-11 | tags: ai-agent, ai-agents, ai-tools, cli
+- [OpenCLI](https://github.com/jackwener/OpenCLI) | repo: jackwener/OpenCLI | icon: /icons/jackwener-opencli.png | stars: 33222 | updated: 2026-12-12 | tags: agent-browser, ai-agent, ai-agents, ai-tools
   Make Any Website into CLI & Use your logged-in browser by AI agent.
 - [Invisible Playwright MCP](https://github.com/feder-cr/invisible_playwright_mcp) | repo: feder-cr/invisible_playwright_mcp | icon: /icons/feder-cr-invisible-playwright-mcp.png | stars: 31696 | updated: 2026-09-29 | tags: agentic-ai, ai-agent, ai-automation, autonomous-agents
   Playwright MCP server for stealth browser automation, web research, scraping, and computer-use style AI agents.
-- [Page Agent](https://github.com/alibaba/page-agent) | repo: alibaba/page-agent | icon: /icons/alibaba-page-agent.png | stars: 29808 | updated: 2026-12-11 | tags: agent, ai, ai-agents, browser-automation
+- [Page Agent](https://github.com/alibaba/page-agent) | repo: alibaba/page-agent | icon: /icons/alibaba-page-agent.png | stars: 29804 | updated: 2026-12-12 | tags: agent, ai, ai-agents, browser-automation
   JavaScript in-page GUI agent. Control web interfaces with natural language.
 - [Obscura](https://github.com/h4ckf0r0day/obscura) | repo: h4ckf0r0day/obscura | icon: /icons/h4ckf0r0day-obscura.png | stars: 28132 | updated: 2026-09-29 | tags: antidetect-browser, browser, browser-automation
   The headless browser for AI agents and web scraping
 - [Video Use](https://github.com/browser-use/video-use) | repo: browser-use/video-use | icon: /icons/browser-use-video-use.png | stars: 28026 | updated: 2026-10-04 | tags: browser-agent, automation, workflow
   Edit videos with coding agents
-- [Stagehand](https://github.com/browserbase/stagehand) | repo: browserbase/stagehand | icon: /icons/browserbase-stagehand.png | stars: 26299 | updated: 2026-12-11 | tags: agents, ai, ai-agents, browser-agent
+- [Ego Lite](https://github.com/citrolabs/ego-lite) | repo: citrolabs/ego-lite | icon: /icons/citrolabs-ego-lite.png | stars: 27555 | updated: 2026-12-12 | tags: agent-skills, ai-agent, automation, browser
+  The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+- [Stagehand](https://github.com/browserbase/stagehand) | repo: browserbase/stagehand | icon: /icons/browserbase-stagehand.png | stars: 26305 | updated: 2026-12-12 | tags: agents, ai, ai-agents, browser-agent
   The SDK For Browser Agents
-- [Moli](https://github.com/lexmount/moli) | repo: lexmount/moli | icon: /icons/lexmount-moli.png | stars: 25097 | updated: 2026-12-11 | tags: ai-agents, ai-tools, browser, browser-automation
+- [Moli](https://github.com/lexmount/moli) | repo: lexmount/moli | icon: /icons/lexmount-moli.png | stars: 25129 | updated: 2026-12-12 | tags: ai-agents, ai-tools, browser, browser-automation
   Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
 - [Jev Ultrafast](https://github.com/browser-use/jev-ultrafast) | repo: browser-use/jev-ultrafast | icon: /icons/browser-use-jev-ultrafast.png | stars: 22572 | updated: 2026-10-11 | tags: browser-agent, web-agent, workflow
   Fastest and cheapest web agent
@@ -1001,10 +977,10 @@ Description: Agents that operate browsers and the web.
   🔥 The open-source no-code platform for web scraping, crawling, search and AI data extraction • Turn websites into structured APIs in minutes 🔥
 - [Browser Harness](https://github.com/browser-use/browser-harness) | repo: browser-use/browser-harness | icon: /icons/browser-use-browser-harness.png | stars: 17215 | updated: 2026-08-28 | tags: ai-agent, browser-agent, browser-automation, browser-use
   Browser Harness / Self-healing harness that enables LLMs to complete any task.
-- [Ego Lite](https://github.com/citrolabs/ego-lite) | repo: citrolabs/ego-lite | icon: /icons/citrolabs-ego-lite.png | stars: 16651 | updated: 2026-09-29 | tags: agent-skills, ai-agent, automation, browser
-  The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
 - [Browser Use Web UI](https://github.com/browser-use/web-ui) | repo: browser-use/web-ui | icon: /icons/browser-use-web-ui.png | stars: 16603 | updated: 2026-09-28 | tags: ai-agent, browser-automation, browser-use-box, cloud-browser
   🖥️ Run AI Agent in your browser.
+- [OpenBot](https://github.com/CopilotKit/OpenBot) | repo: CopilotKit/OpenBot | icon: /icons/copilotkit-openbot.png | stars: 15341 | updated: 2026-12-12 | tags: ag-ui, agent-governance, ai-agents, browser-automation
+  Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
 - [GenericAgent](https://github.com/lsdefine/GenericAgent) | repo: lsdefine/GenericAgent | icon: /icons/lsdefine-genericagent.png | stars: 14071 | updated: 2026-08-28 | tags: ai-agent, automation, autonomous-agent, browser-automation
   Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption
 - [Nanobrowser](https://github.com/nanobrowser/nanobrowser) | repo: nanobrowser/nanobrowser | icon: /icons/nanobrowser-nanobrowser.png | stars: 13924 | updated: 2026-10-04 | tags: agent, ai, ai-agents, ai-tools
@@ -1029,8 +1005,6 @@ Description: Agents that operate browsers and the web.
   A simple SWE style browser+desktop agent framework that achieves SOTA results on long horizon web tasks.
 - [Webwright](https://github.com/microsoft/Webwright) | repo: microsoft/Webwright | icon: /icons/microsoft-webwright.png | stars: 5919 | updated: 2026-08-17 | tags: browser-agent, agent-framework, workflow
   SWE-style browser agent framework for long-horizon web tasks and browser-based automation benchmarks.
-- [OpenBot](https://github.com/CopilotKit/OpenBot) | repo: CopilotKit/OpenBot | icon: /icons/copilotkit-openbot.png | stars: 5694 | updated: 2026-09-29 | tags: agent-governance, ai-agents, browser-automation, mcp
-  Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
 - [Browser Act Skills](https://github.com/browser-act/skills) | repo: browser-act/skills | icon: /icons/browser-act-skills.png | stars: 5550 | updated: 2026-09-03 | tags: agent-infrastructure, ai-agents, automation, claude-cli
   Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.
 - [Playwriter](https://github.com/remorses/playwriter) | repo: remorses/playwriter | icon: /icons/remorses-playwriter.png | stars: 3931 | updated: 2026-09-29 | tags: mcp, playwright
@@ -1098,54 +1072,54 @@ Description: Agents that operate browsers and the web.
 
 Description: Automate tasks and processes with AI agents.
 
-- [n8n](https://github.com/n8n-io/n8n) | repo: n8n-io/n8n | icon: /icons/n8n-io-n8n.png | stars: 213830 | updated: 2026-12-11 | tags: ai, apis, automation, cli
+- [n8n](https://github.com/n8n-io/n8n) | repo: n8n-io/n8n | icon: /icons/n8n-io-n8n.png | stars: 213919 | updated: 2026-12-12 | tags: automation, ipaas, n8n, workflow
   Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-- [Dify](https://github.com/langgenius/dify) | repo: langgenius/dify | icon: /icons/langgenius-dify.png | stars: 162844 | updated: 2026-12-11 | tags: agent, agentic-ai, agentic-framework, agentic-workflow
+- [Dify](https://github.com/langgenius/dify) | repo: langgenius/dify | icon: /icons/langgenius-dify.png | stars: 162892 | updated: 2026-12-12 | tags: ai, gpt, llm, openai
   Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
-- [Langflow](https://github.com/langflow-ai/langflow) | repo: langflow-ai/langflow | icon: /icons/langflow-ai-langflow.png | stars: 157236 | updated: 2026-12-11 | tags: agents, chatgpt, generative-ai, large-language-models
+- [Langflow](https://github.com/langflow-ai/langflow) | repo: langflow-ai/langflow | icon: /icons/langflow-ai-langflow.png | stars: 157239 | updated: 2026-12-12 | tags: react-flow, chatgpt, large-language-models, generative-ai
   Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
-- [Career Ops](https://github.com/career-ops-hq/career-ops) | repo: career-ops-hq/career-ops | icon: /icons/career-ops-hq-career-ops.png | stars: 87914 | updated: 2026-12-11 | tags: agent-skills, ai-agent, ai-job-search, ats
+- [Career Ops](https://github.com/career-ops-hq/career-ops) | repo: career-ops-hq/career-ops | icon: /icons/career-ops-hq-career-ops.png | stars: 88059 | updated: 2026-12-12 | tags: ai-agent, career, claude-code, job-search
   Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and a job application tracker. It helps you fill in each application; you press Submit. Runs locally in your AI coding CLI (Claude Code, Codex, OpenCode and more).
-- [Deer Flow](https://github.com/bytedance/deer-flow) | repo: bytedance/deer-flow | icon: /icons/bytedance-deer-flow.png | stars: 86373 | updated: 2026-12-11 | tags: agent, agentic, agentic-framework, agentic-workflow
+- [Deer Flow](https://github.com/bytedance/deer-flow) | repo: bytedance/deer-flow | icon: /icons/bytedance-deer-flow.png | stars: 86383 | updated: 2026-12-12 | tags: agent, agentic, agentic-framework, agentic-workflow
   An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
 - [Strix](https://github.com/usestrix/strix) | repo: usestrix/strix | icon: /icons/usestrix-strix.png | stars: 61367 | updated: 2026-09-09 | tags: agents, ai-hacking, ai-penetration-testing, ai-pentesting
   Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 - [Flowise](https://github.com/FlowiseAI/Flowise) | repo: FlowiseAI/Flowise | icon: /icons/flowiseai-flowise.png | stars: 55396 | updated: 2026-08-27 | tags: agentic-ai, agentic-workflow, agents, artificial-intelligence
   Build AI Agents, Visually
-- [Huginn](https://github.com/huginn/huginn) | repo: huginn/huginn | icon: /icons/huginn-huginn.png | stars: 50757 | updated: 2026-12-11 | tags: agent, automation, feed, feedgenerator
+- [Huginn](https://github.com/huginn/huginn) | repo: huginn/huginn | icon: /icons/huginn-huginn.png | stars: 50760 | updated: 2026-12-12 | tags: agent, automation, feed, feedgenerator
   Create agents that monitor and act on your behalf. Your agents are standing by!
 - [JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | repo: jeecgboot/JeecgBoot | icon: /icons/jeecgboot-jeecgboot.png | stars: 48781 | updated: 2026-12-11 | tags: activiti, agent, ai, antd
   【低代码v2.0，一句话即可生成整个系统】企业级AI低代码平台，一键生成前后端代码甚至整个系统。 AI Skills 一句话画流程、设计表单、生成报表、大屏。内置 AI应用平台涵盖：AI聊天、知识库、流程编排、MCP插件等，兼容主流大模型。引领AI低代码「Skills 生成 → 在线配置 → 代码生成 → 手工合并->AI修改」开发模式，解决 Java 项目 90% 重复工作，提高效率又不失灵活。
-- [Postiz](https://github.com/gitroomhq/postiz-app) | repo: gitroomhq/postiz-app | icon: /icons/gitroomhq-postiz-app.png | stars: 43541 | updated: 2026-12-11 | tags: agents, ai-agents, cli, mcp
+- [Postiz](https://github.com/gitroomhq/postiz-app) | repo: gitroomhq/postiz-app | icon: /icons/gitroomhq-postiz-app.png | stars: 43613 | updated: 2026-12-12 | tags: agents, ai-agents, cli, mcp
   📨 The ultimate agentic social media scheduling tool 🤖
 - [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills) | repo: sickn33/antigravity-awesome-skills | icon: /icons/sickn33-antigravity-awesome-skills.png | stars: 42363 | updated: 2026-07-05 | tags: agent-skills, agentic-skills, ai-agent-skills, ai-agents
   Installable GitHub library of 1,800+ agentic skills for Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and more. Includes specialized plugins, installer CLI, bundles, workflows, and official/community skill collections.
-- [ToolJet](https://github.com/ToolJet/ToolJet) | repo: ToolJet/ToolJet | icon: /icons/tooljet-tooljet.png | stars: 41034 | updated: 2026-10-04 | tags: ai-app-builder, docker, internal-applications, internal-project
+- [ToolJet](https://github.com/ToolJet/ToolJet) | repo: ToolJet/ToolJet | icon: /icons/tooljet-tooljet.png | stars: 41383 | updated: 2026-12-12 | tags: ai-app-builder, docker, internal-applications, internal-project
   Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀
-- [Hypit](https://github.com/hypit-ai/hypit) | repo: hypit-ai/hypit | icon: /icons/hypit-ai-hypit.png | stars: 33192 | updated: 2026-12-11 | tags: agentic-ai, ai, ai-agents, ai-video
+- [Hypit](https://github.com/hypit-ai/hypit) | repo: hypit-ai/hypit | icon: /icons/hypit-ai-hypit.png | stars: 33111 | updated: 2026-12-12 | tags: agentic-ai, ai, ai-agents, ai-video
   Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
+- [Cli](https://github.com/googleworkspace/cli) | repo: googleworkspace/cli | icon: /icons/googleworkspace-cli.png | stars: 32742 | updated: 2026-12-12 | tags: agent-skills, ai-agent, automation, cli
+  Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.
 - [Conductor](https://github.com/conductor-oss/conductor) | repo: conductor-oss/conductor | icon: /icons/conductor-oss-conductor.png | stars: 32242 | updated: 2026-09-29 | tags: workflow-automation, workflow-engine, workflow-management, workflows
   Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents
-- [composio](https://github.com/ComposioHQ/composio) | repo: ComposioHQ/composio | icon: /icons/composiohq-composio.png | stars: 31549 | updated: 2026-12-11 | tags: agentic-ai, agents, ai, ai-agents
+- [composio](https://github.com/ComposioHQ/composio) | repo: ComposioHQ/composio | icon: /icons/composiohq-composio.png | stars: 31561 | updated: 2026-12-12 | tags: agentic-ai, agents, ai, ai-agents
   Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.
-- [Cli](https://github.com/googleworkspace/cli) | repo: googleworkspace/cli | icon: /icons/googleworkspace-cli.png | stars: 31242 | updated: 2026-10-04 | tags: agent-skills, ai-agent, automation, cli
-  Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.
-- [Kestra](https://github.com/kestra-io/kestra) | repo: kestra-io/kestra | icon: /icons/kestra-io-kestra.png | stars: 30505 | updated: 2026-12-11 | tags: ai-agents, automation, control-plane, data-engineering
+- [Kestra](https://github.com/kestra-io/kestra) | repo: kestra-io/kestra | icon: /icons/kestra-io-kestra.png | stars: 30492 | updated: 2026-12-12 | tags: ai-agents, automation, control-plane, data-engineering
   Event Driven Orchestration & Scheduling Platform for Mission Critical Applications
 - [Sim](https://github.com/simstudioai/sim) | repo: simstudioai/sim | icon: /icons/simstudioai-sim.png | stars: 29488 | updated: 2026-08-29 | tags: agent-workflow, agentic-workflow, agents, ai
   Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.
-- [Budibase](https://github.com/Budibase/budibase) | repo: Budibase/budibase | icon: /icons/budibase-budibase.png | stars: 28471 | updated: 2026-12-10 | tags: ai-agents, ai-agents-automation, ai-app-builder-free, ai-applications
+- [Budibase](https://github.com/Budibase/budibase) | repo: Budibase/budibase | icon: /icons/budibase-budibase.png | stars: 28469 | updated: 2026-12-12 | tags: ai-agents, ai-agents-automation, ai-app-builder-free, ai-applications
   AI agents, automations and apps that run your operations. Model agnostic.
 - [Awesome N8n Templates](https://github.com/enescingoz/awesome-n8n-templates) | repo: enescingoz/awesome-n8n-templates | icon: /icons/enescingoz-awesome-n8n-templates.png | stars: 26783 | updated: 2026-12-11 | tags: ai-agents, ai-automation, automation, automation-templates
   280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.
-- [Activepieces](https://github.com/activepieces/activepieces) | repo: activepieces/activepieces | icon: /icons/activepieces-activepieces.png | stars: 26022 | updated: 2026-12-11 | tags: ai-agent, ai-agent-tools, ai-agents, ai-agents-framework
+- [Activepieces](https://github.com/activepieces/activepieces) | repo: activepieces/activepieces | icon: /icons/activepieces-activepieces.png | stars: 26039 | updated: 2026-12-12 | tags: ai-agent, ai-agent-tools, ai-agents, ai-agents-framework
   AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
-- [LangBot](https://github.com/langbot-app/LangBot) | repo: langbot-app/LangBot | icon: /icons/langbot-app-langbot.png | stars: 22641 | updated: 2026-12-11 | tags: agent, coze, deepseek, dify
+- [Toonflow App](https://github.com/HBAI-Ltd/Toonflow-app) | repo: HBAI-Ltd/Toonflow-app | icon: /icons/hbai-ltd-toonflow-app.png | stars: 24265 | updated: 2026-12-12 | tags: ai-agents, ai-comic, ai-content-creation, ai-filmmaking
+  短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
+- [LangBot](https://github.com/langbot-app/LangBot) | repo: langbot-app/LangBot | icon: /icons/langbot-app-langbot.png | stars: 23565 | updated: 2026-12-12 | tags: qq, openai, agent, llm
   Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Moonshot, openclaw / hermes agent, deerflow
 - [Coze Studio](https://github.com/coze-dev/coze-studio) | repo: coze-dev/coze-studio | icon: /icons/coze-dev-coze-studio.png | stars: 21283 | updated: 2026-07-30 | tags: agent, agent-platform, ai-plugins, chatbot
   An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation.
-- [Toonflow App](https://github.com/HBAI-Ltd/Toonflow-app) | repo: HBAI-Ltd/Toonflow-app | icon: /icons/hbai-ltd-toonflow-app.png | stars: 17095 | updated: 2026-10-10 | tags: ai-agents, ai-comic, ai-content-creation, ai-filmmaking
-  短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
 - [Trigger.Dev](https://github.com/triggerdotdev/trigger.dev) | repo: triggerdotdev/trigger.dev | icon: /icons/triggerdotdev-trigger-dev.png | stars: 16153 | updated: 2026-08-28 | tags: ai, ai-agent-framework, ai-agents, automation
   Trigger.dev – build and deploy fully‑managed AI agents and workflows
 - [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) | repo: n8n-io/self-hosted-ai-starter-kit | icon: /icons/n8n-io-self-hosted-ai-starter-kit.png | stars: 15276 | updated: 2026-10-03 | tags: ai, ai-agents, low-code, self-hosted
@@ -1160,7 +1134,7 @@ Description: Automate tasks and processes with AI agents.
   Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.
 - [MobileAgent](https://github.com/X-PLUG/MobileAgent) | repo: X-PLUG/MobileAgent | icon: /icons/x-plug-mobileagent.png | stars: 9007 | updated: 2026-07-30 | tags: agent, android, app, automation
   Mobile-Agent: The Powerful GUI Agent Family
-- [Yao](https://github.com/YaoApp/yao) | repo: YaoApp/yao | icon: /icons/yaoapp-yao.png | stars: 8047 | updated: 2026-09-29 | tags: agent-harness, agent-orchestration, agent-skills, agent-workspaces
+- [Yao](https://github.com/YaoApp/yao) | repo: YaoApp/yao | icon: /icons/yaoapp-yao.png | stars: 8384 | updated: 2026-12-12 | tags: agent-harness, agent-orchestration, agent-skills, agent-workspaces
   ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.
 - [Hatchet](https://github.com/hatchet-dev/hatchet) | repo: hatchet-dev/hatchet | icon: /icons/hatchet-dev-hatchet.png | stars: 7722 | updated: 2026-08-14 | tags: concurrency, dag, distributed, distributed-systems
   An orchestration engine for background tasks, AI agents, and durable workflows
@@ -1228,7 +1202,7 @@ Description: Automate tasks and processes with AI agents.
   Build agentic systems. Run them with confidence. Orchestrate agents, automate business processes, inspect every execution, and keep humans in control. Deploy Heym on your own infrastructure.
 - [ByteChef](https://github.com/bytechefhq/bytechef) | repo: bytechefhq/bytechef | icon: /icons/bytechefhq-bytechef.png | stars: 1009 | updated: 2026-10-03 | tags: ai, ai-agents, api, automation
   Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier.
-- [Clara](https://github.com/sherwinvishesh/clara) | repo: sherwinvishesh/clara | icon: /icons/sherwinvishesh-clara.png | stars: 1006 | updated: 2026-12-11 | tags: agile, ai-agents, claude-code, cli
+- [Clara](https://github.com/sherwinvishesh/clara) | repo: sherwinvishesh/clara | icon: /icons/sherwinvishesh-clara.png | stars: 1004 | updated: 2026-12-12 | tags: agile, ai-agents, claude-code, cli
   A repository-local project board and linked wiki where coding agents claim Markdown tickets through MCP, work in Git worktrees, and hand changes to people for review.
 - [Jarvis](https://github.com/adewaskar/jarvis) | repo: adewaskar/jarvis | icon: /icons/adewaskar-jarvis.png | stars: 335 | updated: 2026-10-02 | tags: claude-code, workflow, automation, ai-assistant
   J.A.R.V.I.S for automating your daily tasks using Claude Code
@@ -1237,25 +1211,25 @@ Description: Automate tasks and processes with AI agents.
 
 Description: Frameworks for building multi-agent systems.
 
-- [Orca](https://github.com/stablyai/orca) | repo: stablyai/orca | icon: /icons/stablyai-orca.png | stars: 174921 | updated: 2026-12-11 | tags: agent-ide, ai-agents, automation, bot
+- [Orca](https://github.com/stablyai/orca) | repo: stablyai/orca | icon: /icons/stablyai-orca.png | stars: 176984 | updated: 2026-12-12 | tags: claude-code, codex, ghostty, terminal
   Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- [Ruflo](https://github.com/ruvnet/ruflo) | repo: ruvnet/ruflo | icon: /icons/ruvnet-ruflo.png | stars: 84090 | updated: 2026-12-11 | tags: agent-memory, agent-orchestration, agentic-ai, agentic-workflow
+- [Ruflo](https://github.com/ruvnet/ruflo) | repo: ruvnet/ruflo | icon: /icons/ruvnet-ruflo.png | stars: 84149 | updated: 2026-12-12 | tags: agent-memory, agent-orchestration, agentic-ai, agentic-workflow
   🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
 - [MiroFish](https://github.com/666ghj/MiroFish) | repo: 666ghj/MiroFish | icon: /icons/666ghj-mirofish.png | stars: 71993 | updated: 2026-09-07 | tags: agent-memory, financial-forecasting, future-prediction, knowledge-graph
   Multi-agent prediction engine that builds a simulated digital world from seed materials, then uses interacting agents to generate forecasting reports.
 - [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | repo: FoundationAgents/MetaGPT | icon: /icons/foundationagents-metagpt.png | stars: 71622 | updated: 2026-12-11 | tags: agent, gpt, llm, metagpt
   🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming
-- [CrewAI](https://github.com/crewAIInc/crewAI) | repo: crewAIInc/crewAI | icon: /icons/crewaiinc-crewai.png | stars: 61740 | updated: 2026-12-11 | tags: agents, ai, ai-agents, aiagentframework
+- [CrewAI](https://github.com/crewAIInc/crewAI) | repo: crewAIInc/crewAI | icon: /icons/crewaiinc-crewai.png | stars: 61778 | updated: 2026-12-12 | tags: agents, ai, ai-agents, aiagentframework
   Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
 - [AutoGen](https://github.com/microsoft/autogen) | repo: microsoft/autogen | icon: /icons/microsoft-autogen.png | stars: 59362 | updated: 2026-06-30 | tags: agentic, agentic-agi, agents, ai
   A programming framework for agentic AI
 - [OpenManus](https://github.com/FoundationAgents/OpenManus) | repo: FoundationAgents/OpenManus | icon: /icons/foundationagents-openmanus.png | stars: 58013 | updated: 2026-08-19 | tags: agent-framework, multi-agent, browser-agent, mcp
   Open-source framework for building general AI agents, with MCP/browser tooling plus single-agent, data-analysis, and multi-agent flow entry points.
-- [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | repo: THU-MAIC/OpenMAIC | icon: /icons/thu-maic-openmaic.png | stars: 46815 | updated: 2026-12-11 | tags: multi-agent, agent-framework, workflow
+- [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | repo: THU-MAIC/OpenMAIC | icon: /icons/thu-maic-openmaic.png | stars: 46988 | updated: 2026-12-12 | tags: multi-agent, agent-framework, workflow
   Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
-- [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) | repo: Yeachan-Heo/oh-my-claudecode | icon: /icons/yeachan-heo-oh-my-claudecode.png | stars: 41319 | updated: 2026-12-11 | tags: agentic-coding, ai-agents, automation, claude
+- [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) | repo: Yeachan-Heo/oh-my-claudecode | icon: /icons/yeachan-heo-oh-my-claudecode.png | stars: 41332 | updated: 2026-12-12 | tags: agentic-coding, ai-agents, automation, claude
   Teams-first Multi-agent orchestration for Claude Code
-- [Pentagi](https://github.com/vxcontrol/pentagi) | repo: vxcontrol/pentagi | icon: /icons/vxcontrol-pentagi.png | stars: 36051 | updated: 2026-12-11 | tags: ai-agents, ai-security-tool, anthropic, autonomous-agents
+- [Pentagi](https://github.com/vxcontrol/pentagi) | repo: vxcontrol/pentagi | icon: /icons/vxcontrol-pentagi.png | stars: 36102 | updated: 2026-12-12 | tags: ai-agents, ai-security-tool, anthropic, autonomous-agents
   Fully autonomous AI Agents system capable of performing complex penetration testing tasks
 - [Agentscope](https://github.com/agentscope-ai/agentscope) | repo: agentscope-ai/agentscope | icon: /icons/agentscope-ai-agentscope.png | stars: 32752 | updated: 2026-10-04 | tags: agent, chatbot, large-language-models, llm
   Build and run agents you can see, understand and trust.
@@ -1277,24 +1251,26 @@ Description: Frameworks for building multi-agent systems.
   🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org
 - [Edict](https://github.com/cft0808/edict) | repo: cft0808/edict | icon: /icons/cft0808-edict.png | stars: 16962 | updated: 2026-10-04 | tags: ai-agents, ai-orchestration, autonomous-agents, claude
   🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails
-- [Eigent](https://github.com/eigent-ai/eigent) | repo: eigent-ai/eigent | icon: /icons/eigent-ai-eigent.png | stars: 15058 | updated: 2026-08-21 | tags: agent-framework, agent-skills, agentic-ai, agentic-workflow
+- [Eigent](https://github.com/eigent-ai/eigent) | repo: eigent-ai/eigent | icon: /icons/eigent-ai-eigent.png | stars: 16005 | updated: 2026-12-12 | tags: agent-framework, agent-skills, agentic-ai, agentic-workflow
   Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity. Local and Free Alternative to Claude Cowork.
 - [LangChain4j](https://github.com/langchain4j/langchain4j) | repo: langchain4j/langchain4j | icon: /icons/langchain4j-langchain4j.png | stars: 12877 | updated: 2026-08-17 | tags: anthropic, chatgpt, chroma, embeddings
   LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.
+- [Hive](https://github.com/aden-hive/hive) | repo: aden-hive/hive | icon: /icons/aden-hive-hive.png | stars: 11218 | updated: 2026-12-11 | tags: agent, agent-framework, agent-skills, anthropic
+  Production multi-agent harness with agent skills, automation, human-in-the-loop coordination, and OpenAI/Anthropic integrations.
 - [TEN Framework](https://github.com/TEN-framework/ten-framework) | repo: TEN-framework/ten-framework | icon: /icons/ten-framework-ten-framework.png | stars: 11052 | updated: 2026-08-17 | tags: ai, multi-modal, real-time, video
   Open-source framework for conversational voice AI agents
 - [PocketFlow](https://github.com/The-Pocket/PocketFlow) | repo: The-Pocket/PocketFlow | icon: /icons/the-pocket-pocketflow.png | stars: 11051 | updated: 2026-07-28 | tags: agentic-ai, agentic-framework, agentic-workflow, agents
   Tiny LLM workflow framework for building agent pipelines, multi-agent systems, RAG flows, and tool-using applications with minimal code.
 - [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) | repo: alibaba/spring-ai-alibaba | icon: /icons/alibaba-spring-ai-alibaba.png | stars: 10940 | updated: 2026-09-29 | tags: agentic, multi-agent, reactagent, workflow
   Agentic AI Framework for Java Developers
-- [Hive](https://github.com/aden-hive/hive) | repo: aden-hive/hive | icon: /icons/aden-hive-hive.png | stars: 10917 | updated: 2026-08-17 | tags: agent, agent-framework, agent-skills, anthropic
-  Production multi-agent harness with agent skills, automation, human-in-the-loop coordination, and OpenAI/Anthropic integrations.
 - [Omnigent](https://github.com/omnigent-ai/omnigent) | repo: omnigent-ai/omnigent | icon: /icons/omnigent-ai-omnigent.png | stars: 10331 | updated: 2026-09-29 | tags: agent-framework, agent-governance, agent-orchestration, agents
   Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 - [Magentic-UI](https://github.com/microsoft/magentic-ui) | repo: microsoft/magentic-ui | icon: /icons/microsoft-magentic-ui.png | stars: 10088 | updated: 2026-09-28 | tags: agents, browser-use, computer-use-agent, magenticbrain
   MagenticLite is an experimental agent that works across the browser and local file system
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) | repo: MervinPraison/PraisonAI | icon: /icons/mervinpraison-praisonai.png | stars: 9945 | updated: 2026-12-11 | tags: agents, ai, ai-agent-framework, ai-agent-sdk
   PraisonAI 🦞 — Hire a 24/7 AI Workforce. Stop writing boilerplate and start shipping autonomous self-improving agents that research, plan, code, and execute tasks. Deployed in 5 lines of code with built-in memory, RAG, and support for 100+ LLMs.
+- [Openrig](https://github.com/mvschwarz/openrig) | repo: mvschwarz/openrig | icon: /icons/mvschwarz-openrig.png | stars: 9087 | updated: 2026-12-12 | tags: agent-harness, agent-orchestration, agent-skills, ai-coding
+  Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
 - [ADK Go](https://github.com/google/adk-go) | repo: google/adk-go | icon: /icons/google-adk-go.png | stars: 8657 | updated: 2026-08-14 | tags: a2a, agents, agents-sdk, ai
   Code-first Go toolkit for building, evaluating, and deploying AI agents.
 - [XAgent](https://github.com/OpenBMB/XAgent) | repo: OpenBMB/XAgent | icon: /icons/openbmb-xagent.png | stars: 8531 | updated: 2026-08-01 | tags: multi-agent, agent-framework, workflow
@@ -1313,8 +1289,6 @@ Description: Frameworks for building multi-agent systems.
   The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai
 - [Craft Agents Oss](https://github.com/craft-ai-agents/craft-agents-oss) | repo: craft-ai-agents/craft-agents-oss | icon: /icons/craft-ai-agents-craft-agents-oss.png | stars: 7068 | updated: 2026-08-15 | tags: agent-infrastructure, mcp, workflow
   Open-source Craft Agents framework for building and running AI agent workflows.
-- [Openrig](https://github.com/mvschwarz/openrig) | repo: mvschwarz/openrig | icon: /icons/mvschwarz-openrig.png | stars: 6990 | updated: 2026-10-12 | tags: agent-harness, agent-orchestration, agent-skills, ai-coding
-  Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
 - [Open Multi Agent](https://github.com/open-multi-agent/open-multi-agent) | repo: open-multi-agent/open-multi-agent | icon: /icons/open-multi-agent-open-multi-agent.png | stars: 6975 | updated: 2026-10-04 | tags: agent-framework, agent-orchestration, agentic-ai, ai-agents
   Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.
 - [SoduWork](https://github.com/mdiri-ai/SoduWork) | repo: mdiri-ai/SoduWork | icon: /icons/mdiri-ai-soduwork.png | stars: 6723 | updated: 2026-11-22 | tags: agent-harness, agent-orchestration, agent-workflows, ai-agents
@@ -1534,136 +1508,142 @@ Description: Frameworks for building multi-agent systems.
 - [Agent Framework Go](https://github.com/microsoft/agent-framework-go) | repo: microsoft/agent-framework-go | icon: /icons/microsoft-agent-framework-go.png | stars: 308 | updated: 2026-07-19 | tags: multi-agent, agent-framework, workflow
   A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Go.
 
-### Agent Infrastructure | 478 projects
+### Agent Infrastructure | 479 projects
 
 Description: Libraries and tools for agent infrastructure.
 
-- [Skills](https://github.com/mattpocock/skills) | repo: mattpocock/skills | icon: /icons/mattpocock-skills.png | stars: 344809 | updated: 2026-12-11 | tags: agent-skills, coding, workflow
+- [Skills](https://github.com/mattpocock/skills) | repo: mattpocock/skills | icon: /icons/mattpocock-skills.png | stars: 345380 | updated: 2026-12-12 | tags: agent-skills, coding, workflow
   Skills for Real Engineers. Straight from my .agents directory.
-- [Superpowers](https://github.com/obra/superpowers) | repo: obra/superpowers | icon: /icons/obra-superpowers.png | stars: 336251 | updated: 2026-12-11 | tags: ai, brainstorming, coding, obra
+- [Superpowers](https://github.com/obra/superpowers) | repo: obra/superpowers | icon: /icons/obra-superpowers.png | stars: 336687 | updated: 2026-12-12 | tags: ai, brainstorming, coding, obra
   An agentic skills framework & software development methodology that works.
-- [Deepseek Harness](https://github.com/deepseek-ai/deepseek-harness) | repo: deepseek-ai/deepseek-harness | icon: /icons/deepseek-ai-deepseek-harness.png | stars: 293440 | updated: 2026-12-11 | tags: ai-agents, cordis, dsh, dsh-plugin
+- [Deepseek Harness](https://github.com/deepseek-ai/deepseek-harness) | repo: deepseek-ai/deepseek-harness | icon: /icons/deepseek-ai-deepseek-harness.png | stars: 293794 | updated: 2026-12-12 | tags: cordis, dsh, dsh-plugin, ai-agents
   DeepSeek Harness: Everything is a Plugin.
-- [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) | repo: multica-ai/andrej-karpathy-skills | icon: /icons/multica-ai-andrej-karpathy-skills.png | stars: 240025 | updated: 2026-12-11 | tags: agent-skills, coding, workflow
+- [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) | repo: multica-ai/andrej-karpathy-skills | icon: /icons/multica-ai-andrej-karpathy-skills.png | stars: 240360 | updated: 2026-12-12 | tags: agent-skills, coding, workflow
   A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
-- [Firecrawl](https://github.com/firecrawl/firecrawl) | repo: firecrawl/firecrawl | icon: /icons/firecrawl-firecrawl.png | stars: 219289 | updated: 2026-12-11 | tags: ai, ai-agents, ai-crawler, ai-scraping
+- [Firecrawl](https://github.com/firecrawl/firecrawl) | repo: firecrawl/firecrawl | icon: /icons/firecrawl-firecrawl.png | stars: 219632 | updated: 2026-12-12 | tags: ai, crawler, markdown, scraper
   Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [Ponytail](https://github.com/DietrichGebert/ponytail) | repo: DietrichGebert/ponytail | icon: /icons/dietrichgebert-ponytail.png | stars: 208916 | updated: 2026-12-11 | tags: agent-skills, ai-agents, claude, claude-code
+- [Ponytail](https://github.com/DietrichGebert/ponytail) | repo: DietrichGebert/ponytail | icon: /icons/dietrichgebert-ponytail.png | stars: 210011 | updated: 2026-12-12 | tags: agent-skills, ai-agents, claude, claude-code
   Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [Agent Skills](https://github.com/anthropics/skills) | repo: anthropics/skills | icon: /icons/anthropics-skills.png | stars: 206982 | updated: 2026-12-11 | tags: agent-skills
+- [Agent Skills](https://github.com/anthropics/skills) | repo: anthropics/skills | icon: /icons/anthropics-skills.png | stars: 207280 | updated: 2026-12-12 | tags: agent-skills
   Public repository for Agent Skills
-- [Ui Ux Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | repo: nextlevelbuilder/ui-ux-pro-max-skill | icon: /icons/nextlevelbuilder-ui-ux-pro-max-skill.png | stars: 162418 | updated: 2026-12-11 | tags: ai-skills, antigravity, claude, claude-code
+- [Ui Ux Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | repo: nextlevelbuilder/ui-ux-pro-max-skill | icon: /icons/nextlevelbuilder-ui-ux-pro-max-skill.png | stars: 162823 | updated: 2026-12-12 | tags: ai-skills, antigravity, claude, claude-code
   An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-- [Spec Kit](https://github.com/github/spec-kit) | repo: github/spec-kit | icon: /icons/github-spec-kit.png | stars: 155088 | updated: 2026-12-11 | tags: ai, copilot, development, engineering
+- [Spec Kit](https://github.com/github/spec-kit) | repo: github/spec-kit | icon: /icons/github-spec-kit.png | stars: 155286 | updated: 2026-12-12 | tags: ai, copilot, development, engineering
   💫 Toolkit to help you get started with Spec-Driven Development
-- [LangChain](https://github.com/langchain-ai/langchain) | repo: langchain-ai/langchain | icon: /icons/langchain-ai-langchain.png | stars: 150650 | updated: 2026-12-11 | tags: agents, ai, ai-agents, anthropic
+- [LangChain](https://github.com/langchain-ai/langchain) | repo: langchain-ai/langchain | icon: /icons/langchain-ai-langchain.png | stars: 150696 | updated: 2026-12-12 | tags: ai, anthropic, gemini, langchain
   The agent engineering platform.
-- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | repo: Shubhamsaboo/awesome-llm-apps | icon: /icons/shubhamsaboo-awesome-llm-apps.png | stars: 147625 | updated: 2026-12-11 | tags: agents, llms, python, rag
+- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | repo: Shubhamsaboo/awesome-llm-apps | icon: /icons/shubhamsaboo-awesome-llm-apps.png | stars: 147707 | updated: 2026-12-12 | tags: llms, rag, python, agents
   100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-- [Gstack](https://github.com/garrytan/gstack) | repo: garrytan/gstack | icon: /icons/garrytan-gstack.png | stars: 143528 | updated: 2026-12-11 | tags: agent-skills, ai-agents, claude-code, code-review
+- [Gstack](https://github.com/garrytan/gstack) | repo: garrytan/gstack | icon: /icons/garrytan-gstack.png | stars: 143709 | updated: 2026-12-12 | tags: agent-skills, ai-agents, claude-code, code-review
   Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
-- [Taste Skill](https://github.com/Leonxlnx/taste-skill) | repo: Leonxlnx/taste-skill | icon: /icons/leonxlnx-taste-skill.png | stars: 128186 | updated: 2026-12-11 | tags: agent-skills, ai-agents, anti-slop, claude-code
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) | repo: Leonxlnx/taste-skill | icon: /icons/leonxlnx-taste-skill.png | stars: 128554 | updated: 2026-12-12 | tags: claude-code, codex, frontend, agent-skills
   Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-- [Pi](https://github.com/earendil-works/pi) | repo: earendil-works/pi | icon: /icons/earendil-works-pi.png | stars: 126729 | updated: 2026-12-11 | tags: agent-infrastructure, workflow, agent-framework
+- [Pi](https://github.com/earendil-works/pi) | repo: earendil-works/pi | icon: /icons/earendil-works-pi.png | stars: 126874 | updated: 2026-12-12 | tags: agent-infrastructure, workflow, agent-framework
   AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- [Caveman](https://github.com/JuliusBrussee/caveman) | repo: JuliusBrussee/caveman | icon: /icons/juliusbrussee-caveman.png | stars: 126149 | updated: 2026-12-11 | tags: ai, anthropic, caveman, claude
+- [Caveman](https://github.com/JuliusBrussee/caveman) | repo: JuliusBrussee/caveman | icon: /icons/juliusbrussee-caveman.png | stars: 126304 | updated: 2026-12-12 | tags: ai, anthropic, caveman, claude
   🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.
-- [Impeccable](https://github.com/pbakaus/impeccable) | repo: pbakaus/impeccable | icon: /icons/pbakaus-impeccable.png | stars: 125261 | updated: 2026-12-11 | tags: agent-skills, ai, anti-slop, design
+- [Impeccable](https://github.com/pbakaus/impeccable) | repo: pbakaus/impeccable | icon: /icons/pbakaus-impeccable.png | stars: 125643 | updated: 2026-12-12 | tags: agent-skills, ai, anti-slop, design
   The design language that makes your AI harness better at design.
-- [Agent Skills](https://github.com/addyosmani/agent-skills) | repo: addyosmani/agent-skills | icon: /icons/addyosmani-agent-skills.png | stars: 124130 | updated: 2026-12-11 | tags: agent-skills, antigravity, claude-code, codex
+- [Agent Skills](https://github.com/addyosmani/agent-skills) | repo: addyosmani/agent-skills | icon: /icons/addyosmani-agent-skills.png | stars: 124298 | updated: 2026-12-12 | tags: agent-skills, antigravity, claude-code, cursor
   Production-grade engineering skills for AI coding agents.
-- [Claude Mem](https://github.com/thedotmack/claude-mem) | repo: thedotmack/claude-mem | icon: /icons/thedotmack-claude-mem.png | stars: 122565 | updated: 2026-12-11 | tags: ai, ai-agents, ai-memory, anthropic
+- [Claude Mem](https://github.com/thedotmack/claude-mem) | repo: thedotmack/claude-mem | icon: /icons/thedotmack-claude-mem.png | stars: 122662 | updated: 2026-12-12 | tags: ai, ai-agents, ai-memory, anthropic
   Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- [Paperclip](https://github.com/paperclipai/paperclip) | repo: paperclipai/paperclip | icon: /icons/paperclipai-paperclip.png | stars: 121069 | updated: 2026-12-11 | tags: acpx, agent-orchestration, agent-skills, agentic-ai
+- [Paperclip](https://github.com/paperclipai/paperclip) | repo: paperclipai/paperclip | icon: /icons/paperclipai-paperclip.png | stars: 121249 | updated: 2026-12-12 | tags: agent-orchestration, agentic-ai, ai-agents, autonomous-agents
   The open-source app everyone uses to manage agents at work
-- [Agent Reach](https://github.com/Panniantong/Agent-Reach) | repo: Panniantong/Agent-Reach | icon: /icons/panniantong-agent-reach.png | stars: 119521 | updated: 2026-12-11 | tags: agent-infrastructure, ai-agent, ai-search, automation
+- [Agent Reach](https://github.com/Panniantong/Agent-Reach) | repo: Panniantong/Agent-Reach | icon: /icons/panniantong-agent-reach.png | stars: 119758 | updated: 2026-12-12 | tags: agent-infrastructure, ai-agent, ai-search, automation
   Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- [Archify](https://github.com/tt-a1i/archify) | repo: tt-a1i/archify | icon: /icons/tt-a1i-archify.png | stars: 107742 | updated: 2026-12-11 | tags: agent-skills, ai-agents, architecture-diagram, claude-code
+- [Archify](https://github.com/tt-a1i/archify) | repo: tt-a1i/archify | icon: /icons/tt-a1i-archify.png | stars: 108441 | updated: 2026-12-12 | tags: architecture-diagram, developer-tools, system-design, agent-skills
   Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-- [Hyperframes](https://github.com/heygen-com/hyperframes) | repo: heygen-com/hyperframes | icon: /icons/heygen-com-hyperframes.png | stars: 98592 | updated: 2026-12-11 | tags: agent-skills, ai, ai-agents, ai-video
-  Write HTML. Render video. Built for agents.
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | repo: punkpeye/awesome-mcp-servers | icon: /icons/punkpeye-awesome-mcp-servers.png | stars: 94498 | updated: 2026-09-07 | tags: ai, mcp
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | repo: punkpeye/awesome-mcp-servers | icon: /icons/punkpeye-awesome-mcp-servers.png | stars: 99086 | updated: 2026-12-12 | tags: ai, mcp
   A collection of MCP servers.
-- [Hello Agents](https://github.com/datawhalechina/hello-agents) | repo: datawhalechina/hello-agents | icon: /icons/datawhalechina-hello-agents.png | stars: 89745 | updated: 2026-12-11 | tags: agent, llm, rag, tutorial
-  📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
-- [MCP Servers](https://github.com/modelcontextprotocol/servers) | repo: modelcontextprotocol/servers | icon: /icons/modelcontextprotocol-servers.png | stars: 89675 | updated: 2026-08-19 | tags: agent-framework, workflow, mcp
-  Model Context Protocol Servers
-- [Crawl4AI](https://github.com/unclecode/crawl4ai) | repo: unclecode/crawl4ai | icon: /icons/unclecode-crawl4ai.png | stars: 88855 | updated: 2026-12-11 | tags: ai, ai-agents, crawl4ai-cloud, crawler
-  Open-source web crawler and scraper for LLMs and AI agents: any website into clean, LLM-ready Markdown. Run it yourself, or use Crawl4AI Cloud with one key.
-- [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | repo: cloudflare/security-audit-skill | icon: /icons/cloudflare-security-audit-skill.png | stars: 84535 | updated: 2026-12-11 | tags: agent-framework, mcp, workflow
-  Coding-agent skill for multi-phase security audits with machine-readable findings.
-- [AI Agents For Beginners](https://github.com/microsoft/ai-agents-for-beginners) | repo: microsoft/ai-agents-for-beginners | icon: /icons/microsoft-ai-agents-for-beginners.png | stars: 82810 | updated: 2026-12-11 | tags: agentic-ai, agentic-framework, agentic-rag, ai-agents
-  18 Lessons to Get Started Building AI Agents
-- [Rtk](https://github.com/rtk-ai/rtk) | repo: rtk-ai/rtk | icon: /icons/rtk-ai-rtk.png | stars: 81945 | updated: 2026-09-29 | tags: agentic-coding, ai-coding, claude-code, cli
-  CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
-- [Headroom](https://github.com/headroomlabs-ai/headroom) | repo: headroomlabs-ai/headroom | icon: /icons/headroomlabs-ai-headroom.png | stars: 81901 | updated: 2026-12-11 | tags: agent, ai, anthropic, claude-code
-  Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
-- [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) | repo: ComposioHQ/awesome-claude-skills | icon: /icons/composiohq-awesome-claude-skills.png | stars: 81443 | updated: 2026-12-11 | tags: agent-skills, ai-agents, antigravity, automation
-  A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
-- [CodeGraph](https://github.com/colbymchenry/codegraph) | repo: colbymchenry/codegraph | icon: /icons/colbymchenry-codegraph.png | stars: 80052 | updated: 2026-12-11 | tags: agent-infrastructure, workflow, agent-framework
-  Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
-- [Humanizer](https://github.com/blader/humanizer) | repo: blader/humanizer | icon: /icons/blader-humanizer.png | stars: 79430 | updated: 2026-12-11 | tags: agent-skills, ai-humanizer, ai-writing, chatgpt
-  Agent skill that removes signs of AI-generated writing from text
-- [OmniRoute](https://github.com/diegosouzapw/OmniRoute) | repo: diegosouzapw/OmniRoute | icon: /icons/diegosouzapw-omniroute.png | stars: 72856 | updated: 2026-10-04 | tags: a2a, ai-agents, ai-gateway, anthropic
+- [Hyperframes](https://github.com/heygen-com/hyperframes) | repo: heygen-com/hyperframes | icon: /icons/heygen-com-hyperframes.png | stars: 98937 | updated: 2026-12-12 | tags: ai, animation, ffmpeg, gsap
+  Write HTML. Render video. Built for agents.
+- [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | repo: cheaper-inference/OmniRoute | icon: /icons/diegosouzapw-omniroute.png | stars: 93633 | updated: 2026-12-12 | tags: a2a, ai-agents, ai-gateway, anthropic
   Never stop coding. Free MIT AI gateway: one endpoint, 359 providers (150+ free), 1200+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by hundreds of contributors
-- [CLI Anything](https://github.com/HKUDS/CLI-Anything) | repo: HKUDS/CLI-Anything | icon: /icons/hkuds-cli-anything.png | stars: 72667 | updated: 2026-12-11 | tags: agent-infrastructure, workflow, agent-framework
+- [MCP Servers](https://github.com/modelcontextprotocol/servers) | repo: modelcontextprotocol/servers | icon: /icons/modelcontextprotocol-servers.png | stars: 92788 | updated: 2026-12-12 | tags: agent-framework, workflow, mcp
+  Model Context Protocol Servers
+- [Hello Agents](https://github.com/datawhalechina/hello-agents) | repo: datawhalechina/hello-agents | icon: /icons/datawhalechina-hello-agents.png | stars: 89796 | updated: 2026-12-12 | tags: agent, tutorial, llm, rag
+  📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程
+- [Rtk](https://github.com/rtk-ai/rtk) | repo: rtk-ai/rtk | icon: /icons/rtk-ai-rtk.png | stars: 89636 | updated: 2026-12-12 | tags: agentic-coding, ai-coding, anthropic, claude-code
+  CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+- [Crawl4AI](https://github.com/unclecode/crawl4ai) | repo: unclecode/crawl4ai | icon: /icons/unclecode-crawl4ai.png | stars: 88900 | updated: 2026-12-12 | tags: ai, ai-agents, crawler, data-extraction
+  Open-source web crawler and scraper for LLMs and AI agents: any website into clean, LLM-ready Markdown. Run it yourself, or use Crawl4AI Cloud with one key.
+- [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | repo: cloudflare/security-audit-skill | icon: /icons/cloudflare-security-audit-skill.png | stars: 85873 | updated: 2026-12-12 | tags: agent-framework, mcp, workflow
+  Coding-agent skill for multi-phase security audits with machine-readable findings.
+- [AI Agents For Beginners](https://github.com/microsoft/ai-agents-for-beginners) | repo: microsoft/ai-agents-for-beginners | icon: /icons/microsoft-ai-agents-for-beginners.png | stars: 82926 | updated: 2026-12-12 | tags: agentic-ai, agentic-framework, agentic-rag, ai-agents
+  18 Lessons to Get Started Building AI Agents
+- [Headroom](https://github.com/headroomlabs-ai/headroom) | repo: headroomlabs-ai/headroom | icon: /icons/headroomlabs-ai-headroom.png | stars: 81957 | updated: 2026-12-12 | tags: agent, ai, anthropic, compression
+  Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
+- [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) | repo: ComposioHQ/awesome-claude-skills | icon: /icons/composiohq-awesome-claude-skills.png | stars: 81506 | updated: 2026-12-12 | tags: claude, claude-code, agent-skills, ai-agents
+  A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
+- [CodeGraph](https://github.com/colbymchenry/codegraph) | repo: colbymchenry/codegraph | icon: /icons/colbymchenry-codegraph.png | stars: 80095 | updated: 2026-12-12 | tags: agent-infrastructure, workflow, agent-framework
+  Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+- [Humanizer](https://github.com/blader/humanizer) | repo: blader/humanizer | icon: /icons/blader-humanizer.png | stars: 79780 | updated: 2026-12-12 | tags: agent-skills, ai-writing, claude-code, codex
+  Agent skill that removes signs of AI-generated writing from text
+- [CLI Anything](https://github.com/HKUDS/CLI-Anything) | repo: HKUDS/CLI-Anything | icon: /icons/hkuds-cli-anything.png | stars: 72867 | updated: 2026-12-12 | tags: agent-infrastructure, workflow, agent-framework
   "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
 - [Daytona](https://github.com/daytonaio/daytona) | repo: daytonaio/daytona | icon: /icons/daytonaio-daytona.png | stars: 72069 | updated: 2026-08-03 | tags: agentic-workflow, ai, ai-agents, ai-runtime
   Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code
-- [Mem0](https://github.com/mem0ai/mem0) | repo: mem0ai/mem0 | icon: /icons/mem0ai-mem0.png | stars: 70351 | updated: 2026-12-11 | tags: agentic-memory, agentic-memory-system, agents, ai
+- [Mem0](https://github.com/mem0ai/mem0) | repo: mem0ai/mem0 | icon: /icons/mem0ai-mem0.png | stars: 70382 | updated: 2026-12-12 | tags: agentic-memory, agentic-memory-system, agents, ai
   Universal memory layer for AI Agents
-- [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) | repo: shanraisshan/claude-code-best-practice | icon: /icons/shanraisshan-claude-code-best-practice.png | stars: 69824 | updated: 2026-12-11 | tags: agentic-ai, agentic-coding, agentic-engineering, agentic-workflow
+- [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) | repo: shanraisshan/claude-code-best-practice | icon: /icons/shanraisshan-claude-code-best-practice.png | stars: 69835 | updated: 2026-12-12 | tags: agentic-ai, agentic-coding, agentic-engineering, agentic-workflow
   from vibe coding to agentic engineering - practice makes claude perfect
-- [I Have ADHD](https://github.com/ayghri/i-have-adhd) | repo: ayghri/i-have-adhd | icon: /icons/ayghri-i-have-adhd.png | stars: 66040 | updated: 2026-12-11 | tags: adhd, claude-, claude-code-plugin, claude-skills
+- [I Have ADHD](https://github.com/ayghri/i-have-adhd) | repo: ayghri/i-have-adhd | icon: /icons/ayghri-i-have-adhd.png | stars: 66160 | updated: 2026-12-12 | tags: adhd, claude-, claude-code-plugin, claude-skills
   A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+- [Design Skills](https://github.com/emilkowalski/skills) | repo: emilkowalski/skills | icon: /icons/emilkowalski-skills.png | stars: 64869 | updated: 2026-12-12 | tags: agent-skills, animation, claude-code, codex
+  Trending design-engineering skills repository for agent-assisted product and interface work.
 - [Get Shit Done](https://github.com/gsd-build/get-shit-done) | repo: gsd-build/get-shit-done | icon: /icons/gsd-build-get-shit-done.png | stars: 64777 | updated: 2026-08-02 | tags: claude-code, context-engineering, meta-prompting, spec-driven-development
   A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) | repo: Fission-AI/OpenSpec | icon: /icons/fission-ai-openspec.png | stars: 63528 | updated: 2026-08-03 | tags: ai, context-engineering, engineering, planning
   Spec-driven development (SDD) for AI coding assistants.
-- [AI Agent Book](https://github.com/bojieli/ai-agent-book) | repo: bojieli/ai-agent-book | icon: /icons/bojieli-ai-agent-book.png | stars: 61316 | updated: 2026-12-11 | tags: agent, agent-memory, ai-agent, book
+- [AI Agent Book](https://github.com/bojieli/ai-agent-book) | repo: bojieli/ai-agent-book | icon: /icons/bojieli-ai-agent-book.png | stars: 61374 | updated: 2026-12-12 | tags: agent, agent-memory, ai-agent, book
   《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码
-- [Multica](https://github.com/multica-ai/multica) | repo: multica-ai/multica | icon: /icons/multica-ai-multica.png | stars: 60141 | updated: 2026-12-11 | tags: agent-infrastructure, workflow, agent-framework
+- [Multica](https://github.com/multica-ai/multica) | repo: multica-ai/multica | icon: /icons/multica-ai-multica.png | stars: 60215 | updated: 2026-12-12 | tags: agent-infrastructure, workflow, agent-framework
   Make humans and AI agents work as one team — open-source and self-hostable.
-- [Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills) | repo: VoltAgent/awesome-openclaw-skills | icon: /icons/voltagent-awesome-openclaw-skills.png | stars: 52941 | updated: 2026-10-04 | tags: agent-skills, awesome, awesome-list, awesome-lists
+- [Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills) | repo: VoltAgent/awesome-openclaw-skills | icon: /icons/voltagent-awesome-openclaw-skills.png | stars: 54216 | updated: 2026-12-12 | tags: agent-skills, awesome, awesome-list, awesome-lists
   The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞
-- [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) | repo: sickn33/agentic-awesome-skills | icon: /icons/sickn33-agentic-awesome-skills.png | stars: 51339 | updated: 2026-12-11 | tags: agent-skills, agentic-skills, ai-agent-skills, ai-agents
+- [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) | repo: sickn33/agentic-awesome-skills | icon: /icons/sickn33-agentic-awesome-skills.png | stars: 51384 | updated: 2026-12-12 | tags: agent-skills, agentic-skills, ai-agent-skills, ai-agents
   AAS Core is the local, agent-first control plane for complete catalog discovery, agent-owned selection, stack validation, and planning, backed by 2,400+ agentic skills. Includes CLI, local MCP, catalog, plugins, and Workbench.
-- [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) | repo: DeusData/codebase-memory-mcp | icon: /icons/deusdata-codebase-memory-mcp.png | stars: 49916 | updated: 2026-12-11 | tags: aider, ast, claude-code, code-analysis
+- [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) | repo: DeusData/codebase-memory-mcp | icon: /icons/deusdata-codebase-memory-mcp.png | stars: 49942 | updated: 2026-12-12 | tags: aider, ast, claude-code, code-analysis
   High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary, zero dependencies.
 - [LocalAI](https://github.com/mudler/LocalAI) | repo: mudler/LocalAI | icon: /icons/mudler-localai.png | stars: 48727 | updated: 2026-08-29 | tags: agents, ai, api, audio-generation
   LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
-- [iFixAi](https://github.com/ifixai-ai/iFixAi) | repo: ifixai-ai/iFixAi | icon: /icons/ifixai-ai-ifixai.png | stars: 47514 | updated: 2026-12-11 | tags: agent-evaluation, ai, ai-alignment, ai-evaluation
+- [iFixAi](https://github.com/ifixai-ai/iFixAi) | repo: ifixai-ai/iFixAi | icon: /icons/ifixai-ai-ifixai.png | stars: 47507 | updated: 2026-12-12 | tags: agent-evaluation, ai, ai-alignment, ai-evaluation
   Agent evaluation and auditing toolkit that checks whether autonomous agents are doing the intended work.
-- [LangGraph](https://github.com/langchain-ai/langgraph) | repo: langchain-ai/langgraph | icon: /icons/langchain-ai-langgraph.png | stars: 46172 | updated: 2026-12-11 | tags: agents, ai, ai-agents, chatgpt
+- [LangGraph](https://github.com/langchain-ai/langgraph) | repo: langchain-ai/langgraph | icon: /icons/langchain-ai-langgraph.png | stars: 46222 | updated: 2026-12-12 | tags: agents, ai, ai-agents, chatgpt
   Build resilient agents.
-- [Agno](https://github.com/agno-agi/agno) | repo: agno-agi/agno | icon: /icons/agno-agi-agno.png | stars: 43466 | updated: 2026-12-11 | tags: agents, ai, ai-agents, developer-tools
-  Build, run, and manage agent platforms.
-- [Agents](https://github.com/wshobson/agents) | repo: wshobson/agents | icon: /icons/wshobson-agents.png | stars: 43448 | updated: 2026-12-11 | tags: agent-skills, agentic-ai, ai-agents, anthropic
+- [Agents](https://github.com/wshobson/agents) | repo: wshobson/agents | icon: /icons/wshobson-agents.png | stars: 43491 | updated: 2026-12-12 | tags: agent-skills, agentic-ai, ai-agents, anthropic
   Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Google Antigravity, and Pi
-- [Book to Skill](https://github.com/virgiliojr94/book-to-skill) | repo: virgiliojr94/book-to-skill | icon: /icons/virgiliojr94-book-to-skill.png | stars: 40191 | updated: 2026-12-11 | tags: agent-skills, ai-agents, book-to-skill, context-engineering
+- [Agno](https://github.com/agno-agi/agno) | repo: agno-agi/agno | icon: /icons/agno-agi-agno.png | stars: 43471 | updated: 2026-12-12 | tags: agents, ai, ai-agents, developer-tools
+  Build, run, and manage agent platforms.
+- [Skills](https://github.com/vercel-labs/skills) | repo: vercel-labs/skills | icon: /icons/vercel-labs-skills.png | stars: 43316 | updated: 2026-12-12 | tags: agent-framework, workflow, mcp
+  The open agent skills tool - npx skills
+- [Awesome Copilot](https://github.com/github/awesome-copilot) | repo: github/awesome-copilot | icon: /icons/github-awesome-copilot.png | stars: 42061 | updated: 2026-12-12 | tags: agent-skills, agents, ai, awesome
+  Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
+- [Book to Skill](https://github.com/virgiliojr94/book-to-skill) | repo: virgiliojr94/book-to-skill | icon: /icons/virgiliojr94-book-to-skill.png | stars: 40240 | updated: 2026-12-12 | tags: agent-skills, ai-agents, book-to-skill, context-engineering
   Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.
 - [Mindshub](https://github.com/mindsdb/mindshub) | repo: mindsdb/mindshub | icon: /icons/mindsdb-mindshub.png | stars: 39778 | updated: 2026-09-29 | tags: agents, claude, claude-cowork, codex
   The unified workspace where open-source models get things done for you.
-- [Awesome Copilot](https://github.com/github/awesome-copilot) | repo: github/awesome-copilot | icon: /icons/github-awesome-copilot.png | stars: 39686 | updated: 2026-10-04 | tags: agent-skills, agents, ai, awesome
-  Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 - [Novu](https://github.com/novuhq/novu) | repo: novuhq/novu | icon: /icons/novuhq-novu.png | stars: 39680 | updated: 2026-08-28 | tags: agents, communication, email, inbox
   The open-source communication infrastructure for agents and products
 - [Reverse Skill](https://github.com/zhaoxuya520/reverse-skill) | repo: zhaoxuya520/reverse-skill | icon: /icons/zhaoxuya520-reverse-skill.png | stars: 39609 | updated: 2026-10-04 | tags: agent-infrastructure, workflow, agent-framework
   Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 - 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端
-- [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | repo: VoltAgent/awesome-agent-skills | icon: /icons/voltagent-awesome-agent-skills.png | stars: 38004 | updated: 2026-12-11 | tags: agent-skills, ai-agents, awesome-list, claude-code
+- [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | repo: VoltAgent/awesome-agent-skills | icon: /icons/voltagent-awesome-agent-skills.png | stars: 38025 | updated: 2026-12-12 | tags: agent-skills, ai-agents, awesome-list, claude-code
   A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 - [AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub) | repo: patchy631/ai-engineering-hub | icon: /icons/patchy631-ai-engineering-hub.png | stars: 37386 | updated: 2026-09-07 | tags: agents, ai, llms, machine-learning
   In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 - [1Panel](https://github.com/1Panel-dev/1Panel) | repo: 1Panel-dev/1Panel | icon: /icons/1panel-dev-1panel.png | stars: 37099 | updated: 2026-10-04 | tags: agent, deepseek-harness, docker, docker-ui
   🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform.
-- [Cognee](https://github.com/topoteretes/cognee) | repo: topoteretes/cognee | icon: /icons/topoteretes-cognee.png | stars: 33953 | updated: 2026-12-11 | tags: agent-memory, agent-skills, ai, ai-agents
+- [Cognee](https://github.com/topoteretes/cognee) | repo: topoteretes/cognee | icon: /icons/topoteretes-cognee.png | stars: 33968 | updated: 2026-12-12 | tags: agent-memory, agent-skills, ai, ai-agents
   Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory across sessions with a self-hosted knowledge graph engine.
 - [Nacos](https://github.com/alibaba/nacos) | repo: alibaba/nacos | icon: /icons/alibaba-nacos.png | stars: 33419 | updated: 2026-10-03 | tags: a2a-registry, agent, ai-registry, configuration-management
   an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.
-- [Skills](https://github.com/vercel-labs/skills) | repo: vercel-labs/skills | icon: /icons/vercel-labs-skills.png | stars: 33105 | updated: 2026-10-04 | tags: agent-framework, workflow, mcp
-  The open agent skills tool - npx skills
+- [Huashu Design](https://github.com/alchaincyf/huashu-design) | repo: alchaincyf/huashu-design | icon: /icons/alchaincyf-huashu-design.png | stars: 32152 | updated: 2026-12-12 | tags: agent-skills, ai-design, animation, claude-code
+  Huashu Design · HTML-native design skill for Claude Code · Claude Code 里 HTML 原生的设计 skill · 高保真原型 / 幻灯片 / 动画 + 20 设计哲学 + 5 维评审 + MP4 导出 · Agent-agnostic
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) | repo: github/github-mcp-server | icon: /icons/github-github-mcp-server.png | stars: 31575 | updated: 2026-07-20 | tags: github, mcp, mcp-server
   GitHub's official MCP Server
+- [Claude Skills](https://github.com/alirezarezvani/claude-skills) | repo: alirezarezvani/claude-skills | icon: /icons/alirezarezvani-claude-skills.png | stars: 31192 | updated: 2026-12-12 | tags: agent-plugins, agent-skills, agentic-ai, ai-coding-agent
+  345 Claude Code skills & agent skills & plugins (30+ Agents, 70+ custom commands, 330+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
 - [Agent Skills](https://github.com/vercel-labs/agent-skills) | repo: vercel-labs/agent-skills | icon: /icons/vercel-labs-agent-skills.png | stars: 30679 | updated: 2026-09-01 | tags: agent-framework, mcp, workflow
   Vercel's official collection of agent skills
 - [Code Review Graph](https://github.com/tirth8205/code-review-graph) | repo: tirth8205/code-review-graph | icon: /icons/tirth8205-code-review-graph.png | stars: 30641 | updated: 2026-08-21 | tags: ai-coding, claude, claude-code, code-review
@@ -1676,8 +1656,12 @@ Description: Libraries and tools for agent infrastructure.
   A lightweight, powerful framework for multi-agent workflows
 - [Smolagents](https://github.com/huggingface/smolagents) | repo: huggingface/smolagents | icon: /icons/huggingface-smolagents.png | stars: 29571 | updated: 2026-09-29 | tags: agent-framework, workflow, mcp
   🤗 smolagents: a barebones library for agents that think in code.
+- [SkillSpector](https://github.com/NVIDIA/SkillSpector) | repo: NVIDIA/SkillSpector | icon: /icons/nvidia-skillspector.png | stars: 29521 | updated: 2026-12-12 | tags: agent-security, agent-skills, agentic-ai, ai-security
+  Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
 - [Agent Memory](https://github.com/rohitg00/agentmemory) | repo: rohitg00/agentmemory | icon: /icons/rohitg00-agentmemory.png | stars: 29133 | updated: 2026-10-04 | tags: agentmemory, agents, ai, claude
   #1 Persistent memory for AI coding agents based on real-world benchmarks
+- [Planning With Files](https://github.com/OthmanAdi/planning-with-files) | repo: OthmanAdi/planning-with-files | icon: /icons/othmanadi-planning-with-files.png | stars: 28524 | updated: 2026-12-12 | tags: agent-skills, autonomous-agents, claude, claude-code
+  Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.
 - [Mastra](https://github.com/mastra-ai/mastra) | repo: mastra-ai/mastra | icon: /icons/mastra-ai-mastra.png | stars: 28407 | updated: 2026-09-29 | tags: agents, llm, mcp, workflows
   Mastra is the modern TypeScript framework for AI-powered applications and agents.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | repo: microsoft/semantic-kernel | icon: /icons/microsoft-semantic-kernel.png | stars: 28223 | updated: 2026-06-30 | tags: ai, artificial-intelligence, llm, openai
@@ -1688,16 +1672,14 @@ Description: Libraries and tools for agent infrastructure.
   The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
 - [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | repo: TencentCloud/TencentDB-Agent-Memory | icon: /icons/tencentcloud-tencentdb-agent-memory.png | stars: 27446 | updated: 2026-09-29 | tags: agent, ai-agent, llm
   TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.
-- [Planning With Files](https://github.com/OthmanAdi/planning-with-files) | repo: OthmanAdi/planning-with-files | icon: /icons/othmanadi-planning-with-files.png | stars: 27277 | updated: 2026-10-04 | tags: agent-skills, autonomous-agents, claude, claude-code
-  Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.
+- [Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering) | repo: walkinglabs/learn-harness-engineering | icon: /icons/walkinglabs-learn-harness-engineering.png | stars: 27131 | updated: 2026-12-12 | tags: agent, agentic, agentic-ai, ai
+  Harness engineering beginner tutorial, from 0 to 1
 - [Distilly](https://github.com/titanwings/distilly) | repo: titanwings/distilly | icon: /icons/titanwings-distilly.png | stars: 27114 | updated: 2026-12-11 | tags: agent-skills, agentic-ai, ai-agent, ai-agents
   Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.
-- [Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering) | repo: walkinglabs/learn-harness-engineering | icon: /icons/walkinglabs-learn-harness-engineering.png | stars: 27110 | updated: 2026-12-11 | tags: agent, agentic, agentic-ai, ai
-  Harness engineering beginner tutorial, from 0 to 1
-- [XERJ](https://github.com/xerj-org/xerj) | repo: xerj-org/xerj | icon: /icons/xerj-org-xerj.png | stars: 26955 | updated: 2026-12-11 | tags: agent-memory, ai-agents, bm25, claude-code
-  AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
 - [Cua](https://github.com/trycua/cua) | repo: trycua/cua | icon: /icons/trycua-cua.png | stars: 26899 | updated: 2026-09-29 | tags: agent, ai-agent, computer-use-agent, desktop-automation
   Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation.
+- [XERJ](https://github.com/xerj-org/xerj) | repo: xerj-org/xerj | icon: /icons/xerj-org-xerj.png | stars: 26869 | updated: 2026-12-12 | tags: agent-memory, ai-agents, bm25, claude-code
+  AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
 - [GBrain](https://github.com/garrytan/gbrain) | repo: garrytan/gbrain | icon: /icons/garrytan-gbrain.png | stars: 26421 | updated: 2026-07-17 | tags: agent-infrastructure, mcp, workflow
   Garry's Opinionated OpenClaw/Hermes Agent Brain
 - [Vercel AI SDK](https://github.com/vercel/ai) | repo: vercel/ai | icon: /icons/vercel-ai.png | stars: 26324 | updated: 2026-08-21 | tags: anthropic, artificial-intelligence, gemini, generative-ai
@@ -1710,16 +1692,12 @@ Description: Libraries and tools for agent infrastructure.
   Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.
 - [Deep Agents](https://github.com/langchain-ai/deepagents) | repo: langchain-ai/deepagents | icon: /icons/langchain-ai-deepagents.png | stars: 25344 | updated: 2026-06-30 | tags: ai, deepagents, langchain, langgraph
   The batteries-included agent harness.
-- [Claude Skills](https://github.com/alirezarezvani/claude-skills) | repo: alirezarezvani/claude-skills | icon: /icons/alirezarezvani-claude-skills.png | stars: 25320 | updated: 2026-09-01 | tags: agent-plugins, agent-skills, agentic-ai, ai-coding-agent
-  345 Claude Code skills & agent skills & plugins (30+ Agents, 70+ custom commands, 330+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
-- [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents) | repo: NirDiamant/GenAI_Agents | icon: /icons/nirdiamant-genai-agents.png | stars: 25256 | updated: 2026-12-11 | tags: agentic-ai, agents, ai, ai-agents
+- [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents) | repo: NirDiamant/GenAI_Agents | icon: /icons/nirdiamant-genai-agents.png | stars: 25261 | updated: 2026-12-12 | tags: agentic-ai, agents, ai, ai-agents
   50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.
 - [OmniParser](https://github.com/microsoft/OmniParser) | repo: microsoft/OmniParser | icon: /icons/microsoft-omniparser.png | stars: 25176 | updated: 2026-07-20 | tags: gui-agent, computer-use, agent-infrastructure, vision
   Screen parsing tool for pure vision based GUI agents and computer-use workflows.
 - [Buzz](https://github.com/block/buzz) | repo: block/buzz | icon: /icons/block-buzz.png | stars: 24987 | updated: 2026-08-08 | tags: agent-framework, workflow, mcp
   Self-hostable workspace where humans and AI agents share rooms, coordinate patches, reviews, workflows, and signed project events through one relay.
-- [Huashu Design](https://github.com/alchaincyf/huashu-design) | repo: alchaincyf/huashu-design | icon: /icons/alchaincyf-huashu-design.png | stars: 24517 | updated: 2026-09-29 | tags: coding-agent, workflow, agent-framework
-  Huashu Design · HTML-native design skill for Claude Code · Claude Code 里 HTML 原生的设计 skill · 高保真原型 / 幻灯片 / 动画 + 20 设计哲学 + 5 维评审 + MP4 导出 · Agent-agnostic
 - [Promptfoo](https://github.com/promptfoo/promptfoo) | repo: promptfoo/promptfoo | icon: /icons/promptfoo-promptfoo.png | stars: 24419 | updated: 2026-08-21 | tags: ci, ci-cd, cicd, evaluation
   Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.
 - [AGENTS.md](https://github.com/agentsmd/agents.md) | repo: agentsmd/agents.md | icon: /icons/agentsmd-agents-md.png | stars: 23972 | updated: 2026-08-29 | tags: coding-agent, agent-infrastructure, workflow, markdown
@@ -1730,28 +1708,30 @@ Description: Libraries and tools for agent infrastructure.
   Agent Skills for Google products and technologies
 - [Colleague Skill](https://github.com/titanwings/colleague-skill) | repo: titanwings/colleague-skill | icon: /icons/titanwings-colleague-skill.png | stars: 23663 | updated: 2026-08-21 | tags: agent-skills, agentic-ai, ai-agent, ai-persona
   Agent skill package for Codex, Claude Code, Hermes Agent, OpenClaw, and related skill-generator workflows.
+- [Khazix Skills](https://github.com/KKKKhazix/khazix-skills) | repo: KKKKhazix/khazix-skills | icon: /icons/kkkkhazix-khazix-skills.png | stars: 23634 | updated: 2026-12-12 | tags: agent-skills, ai-agents, claude, claude-code
+  数字生命卡兹克开源的 AI Skills 合集 - Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | repo: SuperClaude-Org/SuperClaude_Framework | icon: /icons/superclaude-org-superclaude-framework.png | stars: 23621 | updated: 2026-08-04 | tags: coding-agent, workflow, agent-framework
   A configuration framework that enhances Claude Code with specialized commands, cognitive personas, and development methodologies.
-- [Khazix Skills](https://github.com/KKKKhazix/khazix-skills) | repo: KKKKhazix/khazix-skills | icon: /icons/kkkkhazix-khazix-skills.png | stars: 23345 | updated: 2026-12-11 | tags: agent-skills, ai-agents, claude, claude-code
-  数字生命卡兹克开源的 AI Skills 合集 - Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents
+- [NemoClaw](https://github.com/NVIDIA/NemoClaw) | repo: NVIDIA/NemoClaw | icon: /icons/nvidia-nemoclaw.png | stars: 23196 | updated: 2026-12-12 | tags: ai-agents, deep-agents, hermes, nvidia
+  Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with managed inference
 - [Go Micro](https://github.com/micro/go-micro) | repo: micro/go-micro | icon: /icons/micro-go-micro.png | stars: 23079 | updated: 2026-09-28 | tags: ai-agents, mcp
   A Go agent harness and service framework
 - [Skills](https://github.com/openai/skills) | repo: openai/skills | icon: /icons/openai-skills.png | stars: 23029 | updated: 2026-06-30 | tags: agent-framework, workflow, mcp
   Skills Catalog for Codex
+- [OpenUI](https://github.com/thesysdev/openui) | repo: thesysdev/openui | icon: /icons/thesysdev-openui.png | stars: 22964 | updated: 2026-12-12 | tags: agents, generative-ui, ai, agent
+  A generative UI framework with a streaming language, component-driven prompts, cross-platform renderers, and LangChain and AG-UI integration for interactive agent interfaces.
 - [Agent Skills](https://github.com/agentskills/agentskills) | repo: agentskills/agentskills | icon: /icons/agentskills-agentskills.png | stars: 22925 | updated: 2026-07-12 | tags: agent-skills
   Specification and documentation for Agent Skills
-- [SkillSpector](https://github.com/NVIDIA/SkillSpector) | repo: NVIDIA/SkillSpector | icon: /icons/nvidia-skillspector.png | stars: 22480 | updated: 2026-10-27 | tags: agent-security, agent-skills, agentic-ai, ai-security
-  Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
-- [Design Skills](https://github.com/emilkowalski/skills) | repo: emilkowalski/skills | icon: /icons/emilkowalski-skills.png | stars: 21718 | updated: 2026-07-28 | tags: agent-skills, design, workflow
-  Trending design-engineering skills repository for agent-assisted product and interface work.
+- [AG-UI](https://github.com/ag-ui-protocol/ag-ui) | repo: ag-ui-protocol/ag-ui | icon: /icons/ag-ui-protocol-ag-ui.png | stars: 22858 | updated: 2026-12-12 | tags: ag-ui-protocol, agent-frontend, agent-ui, agentic-workflow
+  AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 - [Google ADK](https://github.com/google/adk-python) | repo: google/adk-python | icon: /icons/google-adk-python.png | stars: 21673 | updated: 2026-09-29 | tags: agent, agentic, agentic-ai, agents
   An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.
-- [NemoClaw](https://github.com/NVIDIA/NemoClaw) | repo: NVIDIA/NemoClaw | icon: /icons/nvidia-nemoclaw.png | stars: 21494 | updated: 2026-06-30 | tags: ai-agents, nvidia, openclaw, openshell
-  Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with managed inference
 - [Univer](https://github.com/dream-num/univer) | repo: dream-num/univer | icon: /icons/dream-num-univer.png | stars: 21414 | updated: 2026-09-29 | tags: board, collaboration, data-table, doc
   Office runtime for AI agents across spreadsheets, documents, slides, canvas, relational tables, and PDFs.
 - [Opik](https://github.com/comet-ml/opik) | repo: comet-ml/opik | icon: /icons/comet-ml-opik.png | stars: 21393 | updated: 2026-08-15 | tags: evaluation, hacktoberfest, hacktoberfest2025, langchain
   Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
+- [SkillOpt](https://github.com/microsoft/SkillOpt) | repo: microsoft/SkillOpt | icon: /icons/microsoft-skillopt.png | stars: 19864 | updated: 2026-12-12 | tags: agent-skills, agentopt, ai-agents, llm-agents
+  SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
 - [DSH SuperAgent Prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | repo: deepseek-ai/dsh-superagent-prototype | icon: /icons/deepseek-ai-dsh-superagent-prototype.png | stars: 19578 | updated: 2026-11-06 | tags: agent-framework, autonomous-agents, workflow
   Towards a more autonomous agent system.
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) | repo: pydantic/pydantic-ai | icon: /icons/pydantic-pydantic-ai.png | stars: 19566 | updated: 2026-08-29 | tags: agent-framework, genai, harness, harness-engineering
@@ -1768,6 +1748,8 @@ Description: Libraries and tools for agent infrastructure.
   Open-source Agent Operating System
 - [Agent Lightning](https://github.com/microsoft/agent-lightning) | repo: microsoft/agent-lightning | icon: /icons/microsoft-agent-lightning.png | stars: 17895 | updated: 2026-08-29 | tags: agent, agentic-ai, llm, mlops
   The absolute trainer to light up AI agents.
+- [Claude Obsidian](https://github.com/AgriciDaniel/claude-obsidian) | repo: AgriciDaniel/claude-obsidian | icon: /icons/agricidaniel-claude-obsidian.png | stars: 17113 | updated: 2026-12-12 | tags: agent-skills, ai-note-taking, ai-second-brain, claude-code
+  Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.
 - [Mcp Toolbox](https://github.com/googleapis/mcp-toolbox) | repo: googleapis/mcp-toolbox | icon: /icons/googleapis-mcp-toolbox.png | stars: 16272 | updated: 2026-08-28 | tags: agent, agents, ai, bigquery
   MCP Toolbox for Databases is an open source MCP server for databases.
 - [Memori](https://github.com/MemoriLabs/Memori) | repo: MemoriLabs/Memori | icon: /icons/memorilabs-memori.png | stars: 16158 | updated: 2026-08-21 | tags: agent, agent-memory, agenticai, ai
@@ -1790,12 +1772,8 @@ Description: Libraries and tools for agent infrastructure.
   OpenShell is the safe, private runtime for autonomous AI agents.
 - [QM](https://github.com/yc-software/qm) | repo: yc-software/qm | icon: /icons/yc-software-qm.png | stars: 14707 | updated: 2026-09-08 | tags: ai, assistant, harness, qm
   Multiplayer agent harness for coordinating AI-assisted work.
-- [AG-UI](https://github.com/ag-ui-protocol/ag-ui) | repo: ag-ui-protocol/ag-ui | icon: /icons/ag-ui-protocol-ag-ui.png | stars: 14538 | updated: 2026-07-04 | tags: ag-ui-protocol, agent-frontend, agent-ui, agentic-workflow
-  AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 - [Skill Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | repo: yusufkaraaslan/Skill_Seekers | icon: /icons/yusufkaraaslan-skill-seekers.png | stars: 14517 | updated: 2026-07-21 | tags: ai-tools, ast-parser, automation, claude-ai
   Tooling that converts documentation, GitHub repositories, and PDFs into Claude AI skills.
-- [Claude Obsidian](https://github.com/AgriciDaniel/claude-obsidian) | repo: AgriciDaniel/claude-obsidian | icon: /icons/agricidaniel-claude-obsidian.png | stars: 14489 | updated: 2026-09-01 | tags: agent-skills, ai-note-taking, ai-second-brain, claude-code
-  Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.
 - [memU](https://github.com/NevaMind-AI/memU) | repo: NevaMind-AI/memU | icon: /icons/nevamind-ai-memu.png | stars: 14309 | updated: 2026-08-14 | tags: agent-memory, claude-skills, harness, loop-engineering
   Personal memory across agents
 - [Casdoor](https://github.com/casdoor/casdoor) | repo: casdoor/casdoor | icon: /icons/casdoor-casdoor.png | stars: 14191 | updated: 2026-08-15 | tags: agent, agentic-ai, agi, ai-gateway
@@ -1834,8 +1812,8 @@ Description: Libraries and tools for agent infrastructure.
   Skills for Design Engineers
 - [Stitch Skills](https://github.com/google-labs-code/stitch-skills) | repo: google-labs-code/stitch-skills | icon: /icons/google-labs-code-stitch-skills.png | stars: 11533 | updated: 2026-11-22 | tags: agent-skills, stitch, mcp
   A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-- [SkillOpt](https://github.com/microsoft/SkillOpt) | repo: microsoft/SkillOpt | icon: /icons/microsoft-skillopt.png | stars: 11290 | updated: 2026-07-02 | tags: agent-skills, self-evolving-agents
-  SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
+- [Drawio Skill](https://github.com/Agents365-ai/drawio-skill) | repo: Agents365-ai/drawio-skill | icon: /icons/agents365-ai-drawio-skill.png | stars: 11251 | updated: 2026-12-12 | tags: agent-skills, architecture, architecture-diagram, asyncapi
+  Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.
 - [learnharness](https://github.com/amosblomqvist/learnharness) | repo: amosblomqvist/learnharness | icon: /icons/amosblomqvist-learnharness.png | stars: 11064 | updated: 2026-11-22 | tags: agent-framework, learning, workflow
   Agent harness for learning difficult things.
 - [Garden Skills](https://github.com/ConardLi/garden-skills) | repo: ConardLi/garden-skills | icon: /icons/conardli-garden-skills.png | stars: 10961 | updated: 2026-08-27 | tags: agent, claude, gpt-image-2, rag
@@ -1852,6 +1830,8 @@ Description: Libraries and tools for agent infrastructure.
   Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost.
 - [Mcp Use](https://github.com/mcp-use/mcp-use) | repo: mcp-use/mcp-use | icon: /icons/mcp-use-mcp-use.png | stars: 10493 | updated: 2026-08-17 | tags: agent-plugins, agentic-framework, ai, apps-sdk
   The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.
+- [Skill](https://github.com/anbeime/skill) | repo: anbeime/skill | icon: /icons/anbeime-skill.png | stars: 10393 | updated: 2026-12-12 | tags: agent-skills, claude-skills, codex, deepseek
+  收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
 - [Voltagent](https://github.com/VoltAgent/voltagent) | repo: VoltAgent/voltagent | icon: /icons/voltagent-voltagent.png | stars: 10371 | updated: 2026-08-17 | tags: agents, ai, ai-agents, ai-agents-framework
   AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework
 - [Inspector](https://github.com/modelcontextprotocol/inspector) | repo: modelcontextprotocol/inspector | icon: /icons/modelcontextprotocol-inspector.png | stars: 10330 | updated: 2026-07-10 | tags: agent-infrastructure, mcp, workflow
@@ -1866,8 +1846,8 @@ Description: Libraries and tools for agent infrastructure.
   https://adongwanai.github.io/AgentGuide / AI Agent开发指南 / LangGraph实战 / 高级RAG / 转行大模型 / 大模型面试 / 算法工程师 / 面试题库 / 强化学习｜数据合成
 - [Trail Code](https://github.com/trailhq/Trail-Code) | repo: trailhq/Trail-Code | icon: /icons/trailhq-trail-code.png | stars: 10001 | updated: 2026-10-14 | tags: ai-agents, claude-code, code-graph, context-engineering
   Turbocharge Claude Code, Cursor, Codex, Gemini & every coding agent: faster, cheaper, with contextual understanding specific to your codebase.
-- [Drawio Skill](https://github.com/Agents365-ai/drawio-skill) | repo: Agents365-ai/drawio-skill | icon: /icons/agents365-ai-drawio-skill.png | stars: 9852 | updated: 2026-10-04 | tags: agent-skills, architecture, architecture-diagram, asyncapi
-  Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.
+- [Autoharness](https://github.com/tigerless-labs/autoharness) | repo: tigerless-labs/autoharness | icon: /icons/tigerless-labs-autoharness.png | stars: 9961 | updated: 2026-12-12 | tags: agent-skills, claude-code, claude-code-plugin, llm-agents
+  Autoharness — a self-learning skill layer for Claude Code — distills skills from your real sessions, updates them as you work, and prunes the ones that stop getting used. No daemon, no benchmark.
 - [FFF](https://github.com/dmtrKovalenko/fff) | repo: dmtrKovalenko/fff | icon: /icons/dmtrkovalenko-fff.png | stars: 9745 | updated: 2026-07-19 | tags: bun, fff, filesearch, fzf
   The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C, Python, Bun and NodeJS
 - [CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | repo: TencentCloud/CubeSandbox | icon: /icons/tencentcloud-cubesandbox.png | stars: 9655 | updated: 2026-07-11 | tags: sandbox, container, agents
@@ -1884,6 +1864,10 @@ Description: Libraries and tools for agent infrastructure.
   Developer Control Plane for your AI Agents
 - [Evolver](https://github.com/EvoMap/evolver) | repo: EvoMap/evolver | icon: /icons/evomap-evolver.png | stars: 9015 | updated: 2026-08-28 | tags: a2a, agent-evolution, agent-framework, agent-protocol
   The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. / evomap.ai
+- [Trail of Bits Skills](https://github.com/trailofbits/skills) | repo: trailofbits/skills | icon: /icons/trailofbits-skills.png | stars: 8782 | updated: 2026-12-12 | tags: agent-skills
+  Claude Code security skills for vulnerability research, audit workflows, triage, and source-grounded security engineering tasks.
+- [Superpowers ZH](https://github.com/jnMetaCode/superpowers-zh) | repo: jnMetaCode/superpowers-zh | icon: /icons/jnmetacode-superpowers-zh.png | stars: 8708 | updated: 2026-12-12 | tags: agent-skills, agentic-coding, ai-coding, chinese
+  🦸 AI 编程超能力 · 中文增强版 — superpowers（116k+ ⭐）完整汉化 + 6 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI 等 16 款 AI 编程工具真正会干活
 - [Open Slide](https://github.com/open-slide/open-slide) | repo: open-slide/open-slide | icon: /icons/open-slide-open-slide.png | stars: 8666 | updated: 2026-10-02 | tags: agent, react, slides
   A slide framework built for agents.
 - [Munder Difflin](https://github.com/HarnessMD/munder-difflin) | repo: HarnessMD/munder-difflin | icon: /icons/harnessmd-munder-difflin.png | stars: 8650 | updated: 2026-10-11 | tags: agent-harness, agent-orchestration, agents, ai-agents
@@ -1908,12 +1892,8 @@ Description: Libraries and tools for agent infrastructure.
   Build autonomous AI agents in Python.
 - [Claude Agent Sdk Python](https://github.com/anthropics/claude-agent-sdk-python) | repo: anthropics/claude-agent-sdk-python | icon: /icons/anthropics-claude-agent-sdk-python.png | stars: 7899 | updated: 2026-08-16 | tags: devtools, cli, agent-framework
   Python SDK for building Claude agents and integrating Claude Agent capabilities into applications.
-- [Superpowers ZH](https://github.com/jnMetaCode/superpowers-zh) | repo: jnMetaCode/superpowers-zh | icon: /icons/jnmetacode-superpowers-zh.png | stars: 7668 | updated: 2026-08-15 | tags: agent-skills, agentic-coding, ai-coding, chinese
-  🦸 AI 编程超能力 · 中文增强版 — superpowers（116k+ ⭐）完整汉化 + 6 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI 等 16 款 AI 编程工具真正会干活
 - [Microsandbox](https://github.com/superradcompany/microsandbox) | repo: superradcompany/microsandbox | icon: /icons/superradcompany-microsandbox.png | stars: 7595 | updated: 2026-08-18 | tags: agents, docker, golang, linux
   🧱 easy fast local-first microVM runtime and library
-- [Skill](https://github.com/anbeime/skill) | repo: anbeime/skill | icon: /icons/anbeime-skill.png | stars: 7528 | updated: 2026-10-04 | tags: agent-skills, claude-skills, codex, deepseek
-  收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
 - [Refly](https://github.com/refly-ai/refly) | repo: refly-ai/refly | icon: /icons/refly-ai-refly.png | stars: 7467 | updated: 2026-07-28 | tags: agent, agent-skills, automation, claude
   Open-source agent skills builder for defining reusable workflow skills across Claude Code, Cursor, Codex, and related coding agents.
 - [Interface Skills](https://github.com/jakubkrehel/skills) | repo: jakubkrehel/skills | icon: /icons/jakubkrehel-skills.png | stars: 7446 | updated: 2026-10-04 | tags: agent-skills, ui, accessibility, workflow
@@ -1924,8 +1904,10 @@ Description: Libraries and tools for agent infrastructure.
   A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。
 - [Manifest](https://github.com/mnfst/manifest) | repo: mnfst/manifest | icon: /icons/mnfst-manifest.png | stars: 7344 | updated: 2026-07-31 | tags: ai, ai-, ai-sdk, anthropic
   Connect Your Agents And Harnesses With Any Provider 🦚
-- [Autoharness](https://github.com/tigerless-labs/autoharness) | repo: tigerless-labs/autoharness | icon: /icons/tigerless-labs-autoharness.png | stars: 7223 | updated: 2026-10-02 | tags: agent-skills, claude-code, claude-code-plugin, llm-agents
-  Autoharness — a self-learning skill layer for Claude Code — distills skills from your real sessions, updates them as you work, and prunes the ones that stop getting used. No daemon, no benchmark.
+- [Internet Court Skill](https://github.com/internet-court/internet-court-skill) | repo: internet-court/internet-court-skill | icon: /icons/internet-court-internet-court-skill.png | stars: 7288 | updated: 2026-12-12 | tags: a2a, adjudication, agent-payments, agent-skills
+  Agent-commerce skill for natural-language mandates, delegated permissions, x402 payments, escrow, and dispute resolution across agent-to-agent workflows.
+- [Darwin Skill](https://github.com/alchaincyf/darwin-skill) | repo: alchaincyf/darwin-skill | icon: /icons/alchaincyf-darwin-skill.png | stars: 7272 | updated: 2026-12-12 | tags: agent-skills, ai-agents, autoresearch, claude-code
+  Autonomous skill optimization system for Claude Code that evaluates, improves, tests, and keeps or rolls back skill changes.
 - [Agent Skills](https://github.com/tech-leads-club/agent-skills) | repo: tech-leads-club/agent-skills | icon: /icons/tech-leads-club-agent-skills.png | stars: 7030 | updated: 2026-10-04 | tags: agent, ai, antigravity, claude-code
   The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence.
 - [DSH Routing Suite](https://github.com/yjh051108/dsh-routing-suite) | repo: yjh051108/dsh-routing-suite | icon: /icons/yjh051108-dsh-routing-suite.png | stars: 7021 | updated: 2026-09-01 | tags: ai-agents, deepseek-harness, dsh-plugin, agent-routing
@@ -1944,6 +1926,8 @@ Description: Libraries and tools for agent infrastructure.
   한국인을 위한 스킬 모음집 - 에이전트를 한국인으로
 - [Claude Video](https://github.com/bradautomates/claude-video) | repo: bradautomates/claude-video | icon: /icons/bradautomates-claude-video.png | stars: 6825 | updated: 2026-07-10 | tags: agent-infrastructure, mcp, workflow
   Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
+- [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | repo: 0x0funky/agent-sprite-forge | icon: /icons/0x0funky-agent-sprite-forge.png | stars: 6754 | updated: 2026-12-12 | tags: agent-skills, antigravity, claude-code, codex
+  Agent Skill for generating sprite sheets, transparent PNG frames, tile maps, and animated GIFs from prompts.
 - [OpenSpace](https://github.com/HKUDS/OpenSpace) | repo: HKUDS/OpenSpace | icon: /icons/hkuds-openspace.png | stars: 6753 | updated: 2026-07-17 | tags: agent-infrastructure, mcp, workflow
   "OpenSpace: The Quality-First Skill Hub for AI Agents" -- https://open-space.cloud/
 - [Sandcastle](https://github.com/mattpocock/sandcastle) | repo: mattpocock/sandcastle | icon: /icons/mattpocock-sandcastle.png | stars: 6616 | updated: 2026-07-04 | tags: agent-framework, workflow, mcp
@@ -1954,10 +1938,10 @@ Description: Libraries and tools for agent infrastructure.
   The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.
 - [MengTo Skills](https://github.com/MengTo/Skills) | repo: MengTo/Skills | icon: /icons/mengto-skills.png | stars: 6599 | updated: 2026-10-04 | tags: agent-infrastructure, mcp, workflow
   Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
-- [Trail of Bits Skills](https://github.com/trailofbits/skills) | repo: trailofbits/skills | icon: /icons/trailofbits-skills.png | stars: 6591 | updated: 2026-08-15 | tags: agent-skills
-  Claude Code security skills for vulnerability research, audit workflows, triage, and source-grounded security engineering tasks.
 - [Agent Scripts](https://github.com/steipete/agent-scripts) | repo: steipete/agent-scripts | icon: /icons/steipete-agent-scripts.png | stars: 6590 | updated: 2026-09-01 | tags: ai-agents, agent-scripts, workflow
   Shared automation scripts and helper routines for agent-driven development workflows.
+- [.NET Skills](https://github.com/dotnet/skills) | repo: dotnet/skills | icon: /icons/dotnet-skills.png | stars: 6551 | updated: 2026-12-12 | tags: agent-skills
+  Repository for skills to assist AI coding agents with .NET and C#
 - [Agent Starter Pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) | repo: GoogleCloudPlatform/agent-starter-pack | icon: /icons/googlecloudplatform-agent-starter-pack.png | stars: 6528 | updated: 2026-07-26 | tags: agents, gcp, llmops, templates
   Production-ready templates for shipping AI agents on Google Cloud with CI/CD, evaluation, observability, and deployment scaffolding.
 - [Gc Minimal Zine Poster](https://github.com/LiamGvchi/gc-minimal-zine-poster) | repo: LiamGvchi/gc-minimal-zine-poster | icon: /icons/liamgvchi-gc-minimal-zine-poster.png | stars: 6496 | updated: 2026-08-21 | tags: coding-agent, workflow, agent-framework
@@ -1978,6 +1962,8 @@ Description: Libraries and tools for agent infrastructure.
   A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.
 - [Hermes Workspace](https://github.com/outsourc-e/hermes-workspace) | repo: outsourc-e/hermes-workspace | icon: /icons/outsourc-e-hermes-workspace.png | stars: 6169 | updated: 2026-07-19 | tags: agent-ui, ai-workspace, hackathon, hermes-agent
   Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector.
+- [Weave Router](https://github.com/weave-os/router) | repo: weave-os/router | icon: /icons/weave-os-router.png | stars: 6152 | updated: 2026-12-12 | tags: agentic-coding, ai-gateway, anthropic, claude-code
+  Low-latency model router for agentic systems, routing prompts across models to reduce cost and latency.
 - [Mission Control](https://github.com/builderz-labs/mission-control) | repo: builderz-labs/mission-control | icon: /icons/builderz-labs-mission-control.png | stars: 6042 | updated: 2026-08-20 | tags: agent-observability, agent-operations, agent-orchestration, ai-agents
   Self-hosted AI agent orchestration platform: dispatch tasks, run multi-agent workflows, monitor spend, and govern operations from one mission control dashboard.
 - [TrueForge](https://github.com/truefoundry/trueforge) | repo: truefoundry/trueforge | icon: /icons/truefoundry-trueforge.png | stars: 6015 | updated: 2026-09-29 | tags: agent, agentic-ai, agents, harness
@@ -1988,8 +1974,6 @@ Description: Libraries and tools for agent infrastructure.
   MCP server for mobile automation and scraping across iOS, Android, simulators, and real devices.
 - [Semble](https://github.com/MinishLab/semble) | repo: MinishLab/semble | icon: /icons/minishlab-semble.png | stars: 5880 | updated: 2026-08-15 | tags: agents, code-search, embeddings, mcp
   Fast and Accurate Code Search for Agents. Uses ~98% fewer tokens than grep+read
-- [Weave Router](https://github.com/weave-os/router) | repo: weave-os/router | icon: /icons/weave-os-router.png | stars: 5875 | updated: 2026-12-11 | tags: agentic-coding, ai-gateway, anthropic, claude-code
-  Low-latency model router for agentic systems, routing prompts across models to reduce cost and latency.
 - [Gemini Notebook MCP CLI](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | repo: jacob-bd/gemini-notebook-mcp-cli | icon: /icons/jacob-bd-gemini-notebook-mcp-cli.png | stars: 5853 | updated: 2026-08-14 | tags: mcp, agent-skills, cli, workflow
   CLI and MCP server that exposes Gemini Notebook programmatic access to agent workflows and reusable AI agent skills.
 - [Agent Sandbox](https://github.com/agent-infra/sandbox) | repo: agent-infra/sandbox | icon: /icons/agent-infra-sandbox.png | stars: 5833 | updated: 2026-09-03 | tags: agent, all-in-one, browser, filesystem
@@ -2032,8 +2016,6 @@ Description: Libraries and tools for agent infrastructure.
   Personal cloud operating system for always-on agents, local AI, model serving, and self-hosted automation.
 - [Raven](https://github.com/EverMind-AI/Raven) | repo: EverMind-AI/Raven | icon: /icons/evermind-ai-raven.png | stars: 5148 | updated: 2026-10-04 | tags: ai, ai-agents, anthropic, chatgpt
   The Harness of Harnesses • built for RSI: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.
-- [Darwin Skill](https://github.com/alchaincyf/darwin-skill) | repo: alchaincyf/darwin-skill | icon: /icons/alchaincyf-darwin-skill.png | stars: 5139 | updated: 2026-07-28 | tags: agent-skills, claude-code, workflow
-  Autonomous skill optimization system for Claude Code that evaluates, improves, tests, and keeps or rolls back skill changes.
 - [Kiln](https://github.com/Kiln-AI/Kiln) | repo: Kiln-AI/Kiln | icon: /icons/kiln-ai-kiln.png | stars: 5006 | updated: 2026-08-01 | tags: ai, chain-of-thought, collaboration, dataset-generation
   Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more.
 - [Apify MCP Server](https://github.com/apify/apify-mcp-server) | repo: apify/apify-mcp-server | icon: /icons/apify-apify-mcp-server.png | stars: 4946 | updated: 2026-08-26 | tags: agents, ai, mcp, mcp-server
@@ -2056,8 +2038,6 @@ Description: Libraries and tools for agent infrastructure.
   Form framework tuned for coding agents, covering generated form structure, validation, workflows, and React/Vue integration.
 - [Anysearch Skill](https://github.com/anysearch-ai/anysearch-skill) | repo: anysearch-ai/anysearch-skill | icon: /icons/anysearch-ai-anysearch-skill.png | stars: 4698 | updated: 2026-07-23 | tags: anysearch, hermes, openclaw, qclaw
   Unified real-time search engine skill for AI agents.
-- [.NET Skills](https://github.com/dotnet/skills) | repo: dotnet/skills | icon: /icons/dotnet-skills.png | stars: 4681 | updated: 2026-07-20 | tags: agent-skills
-  Repository for skills to assist AI coding agents with .NET and C#
 - [Awesome Persona Distill Skills](https://github.com/xixu-me/awesome-persona-distill-skills) | repo: xixu-me/awesome-persona-distill-skills | icon: /icons/xixu-me-awesome-persona-distill-skills.png | stars: 4644 | updated: 2026-08-08 | tags: agent-skills, awesome, awesome-list, persona-distill
   Curated Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives.
 - [Latitude LLM](https://github.com/latitude-dev/latitude-llm) | repo: latitude-dev/latitude-llm | icon: /icons/latitude-dev-latitude-llm.png | stars: 4637 | updated: 2026-09-13 | tags: agent-monitoring, agent-observability, ai-error-monitor, ai-monitoring
@@ -2082,8 +2062,6 @@ Description: Libraries and tools for agent infrastructure.
   A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.
 - [GPT Image2 Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | repo: wuyoscar/GPT-Image2-Skill | icon: /icons/wuyoscar-gpt-image2-skill.png | stars: 4217 | updated: 2026-08-08 | tags: agent-skills, ai-image-prompts, claude-code-skill, cli
   GPT Image 2 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation and editing.
-- [Internet Court Skill](https://github.com/internet-court/internet-court-skill) | repo: internet-court/internet-court-skill | icon: /icons/internet-court-internet-court-skill.png | stars: 4205 | updated: 2026-08-20 | tags: agent-payments, agent-skills, agentic-commerce, ai-agents
-  Agent-commerce skill for natural-language mandates, delegated permissions, x402 payments, escrow, and dispute resolution across agent-to-agent workflows.
 - [TeamAI CLI](https://github.com/Tencent/teamai-cli) | repo: Tencent/teamai-cli | icon: /icons/tencent-teamai-cli.png | stars: 4186 | updated: 2026-09-12 | tags: agent-infrastructure, mcp, skills, team-workflow
   CLI for sharing team skills, rules, MCP setup, hooks, and knowledge across Claude Code, Codex, Cursor, OpenCode, and other agents.
 - [MCP Context Forge](https://github.com/IBM/mcp-context-forge) | repo: IBM/mcp-context-forge | icon: /icons/ibm-mcp-context-forge.png | stars: 4167 | updated: 2026-07-31 | tags: agents, ai, api-gateway, asyncio
@@ -2128,8 +2106,6 @@ Description: Libraries and tools for agent infrastructure.
   Persistent markdown memory layer for Claude Code and other CLI agents, with semantic search, self-rewriting notes, and scheduled maintenance agents.
 - [Pipeshub AI](https://github.com/pipeshub-ai/pipeshub-ai) | repo: pipeshub-ai/pipeshub-ai | icon: /icons/pipeshub-ai-pipeshub-ai.png | stars: 3685 | updated: 2026-08-25 | tags: agent, agents, ai, drive
   PipesHub is an open-source fully extensible AI context layer that unifies your business data for explainable enterprise search and agentic workflow automation.
-- [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | repo: 0x0funky/agent-sprite-forge | icon: /icons/0x0funky-agent-sprite-forge.png | stars: 3667 | updated: 2026-08-08 | tags: agent-skills, codex, pixel-art, sprite-generator
-  Agent Skill for generating sprite sheets, transparent PNG frames, tile maps, and animated GIFs from prompts.
 - [SimpleMem](https://github.com/aiming-lab/SimpleMem) | repo: aiming-lab/SimpleMem | icon: /icons/aiming-lab-simplemem.png | stars: 3662 | updated: 2026-07-28 | tags: agent, audio, compression, knowledge-graph
   Efficient lifelong memory layer for LLM agents across text and multimodal retrieval workflows.
 - [Qiushi Skill](https://github.com/HughYau/qiushi-skill) | repo: HughYau/qiushi-skill | icon: /icons/hughyau-qiushi-skill.png | stars: 3614 | updated: 2026-07-23 | tags: ai-agents, methodology, skills, workflow
@@ -2162,7 +2138,7 @@ Description: Libraries and tools for agent infrastructure.
   Sandbox any AI agent in seconds - zero setup, zero latency.
 - [Laminar](https://github.com/lmnr-ai/lmnr) | repo: lmnr-ai/lmnr | icon: /icons/lmnr-ai-lmnr.png | stars: 3369 | updated: 2026-10-10 | tags: agent-observability, agents, ai, ai-observability
   Laminar - open-source observability platform purpose-built for AI agents. YC S24.
-- [Inference Optimisation Skill](https://github.com/sybil-solutions/inference-optimisation-skill) | repo: sybil-solutions/inference-optimisation-skill | icon: /icons/sybil-solutions-inference-optimisation-skill.png | stars: 3352 | updated: 2026-12-11 | tags: agent-skill, benchmarking, claude-code, inference
+- [Inference Optimisation Skill](https://github.com/sybil-solutions/inference-optimisation-skill) | repo: sybil-solutions/inference-optimisation-skill | icon: /icons/sybil-solutions-inference-optimisation-skill.png | stars: 3363 | updated: 2026-12-12 | tags: agent-skill, benchmarking, claude-code, inference
   Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization
 - [Notfair Plugin](https://github.com/nowork-studio/notfair-plugin) | repo: nowork-studio/notfair-plugin | icon: /icons/nowork-studio-notfair-plugin.png | stars: 3345 | updated: 2026-08-12 | tags: agents, claude-code-plugin, claude-skills, geo
   Open-source SEO, GEO, and marketing skills for AI agents.
@@ -2200,14 +2176,14 @@ Description: Libraries and tools for agent infrastructure.
   A framework for building agent-native applications.
 - [Executor](https://github.com/UsefulSoftwareCo/executor) | repo: UsefulSoftwareCo/executor | icon: /icons/usefulsoftwareco-executor.png | stars: 3071 | updated: 2026-08-18 | tags: agent-infrastructure, mcp, workflow
   The missing integration layer for AI agents. Let them call any OpenAPI / MCP / GraphQL / custom js functions in secure environment.
+- [ibelick Skills](https://github.com/ibelick/skills) | repo: ibelick/skills | icon: /icons/ibelick-skills.png | stars: 3069 | updated: 2026-12-12 | tags: skills
+  Installable agent skills for interface design, accessibility, motion, software photography, product films, and visual exploration.
 - [Skills Manager](https://github.com/xingkongliang/skills-manager) | repo: xingkongliang/skills-manager | icon: /icons/xingkongliang-skills-manager.png | stars: 3055 | updated: 2026-07-15 | tags: agent-infrastructure, mcp, workflow
   A lightweight desktop app to manage, sync, and organize AI agent skills across 15+ coding tools — Cursor, Claude Code, Codex, Copilot, and more.
 - [MemMachine](https://github.com/MemMachine/MemMachine) | repo: MemMachine/MemMachine | icon: /icons/memmachine-memmachine.png | stars: 3053 | updated: 2026-10-04 | tags: agent, agentic-ai, agents, agents-sdk
   Universal memory layer for AI Agents. It provides scalable, extensible, and interoperable memory storage and retrieval to streamline AI agent state management for next-generation autonomous systems.
 - [Playwright Skill](https://github.com/lackeyjb/playwright-skill) | repo: lackeyjb/playwright-skill | icon: /icons/lackeyjb-playwright-skill.png | stars: 3019 | updated: 2026-08-12 | tags: agent-skills, ai-agents, automations, coding-agents
   General-purpose Playwright automation for coding agents
-- [ibelick Skills](https://github.com/ibelick/skills) | repo: ibelick/skills | icon: /icons/ibelick-skills.png | stars: 3014 | updated: 2026-12-11 | tags: skills
-  Installable agent skills for interface design, accessibility, motion, software photography, product films, and visual exploration.
 - [FailproofAI](https://github.com/FailproofAI/failproofai) | repo: FailproofAI/failproofai | icon: /icons/failproofai-failproofai.png | stars: 3011 | updated: 2026-09-13 | tags: agent-failure, agent-harness, agent-observability, agent-reliability
   Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement. 40 built-in policies, a local dashboard, no account required with a generous free cloud plan
 - [Kite](https://github.com/kite-org/kite) | repo: kite-org/kite | icon: /icons/kite-org-kite.png | stars: 3008 | updated: 2026-08-15 | tags: ai-agent, cloud-native, dashboard, helm-manager
@@ -2499,37 +2475,37 @@ Description: Libraries and tools for agent infrastructure.
 
 Description: Developer tools, CLIs and productivity helpers.
 
-- [ECC](https://github.com/affaan-m/ECC) | repo: affaan-m/ECC | icon: /icons/affaan-m-ecc.png | stars: 321129 | updated: 2026-12-11 | tags: ai-agents, anthropic, claude, claude-code
+- [ECC](https://github.com/affaan-m/ECC) | repo: affaan-m/ECC | icon: /icons/affaan-m-ecc.png | stars: 321583 | updated: 2026-12-12 | tags: ai-agents, anthropic, claude, claude-code
   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [CC Switch](https://github.com/farion1231/cc-switch) | repo: farion1231/cc-switch | icon: /icons/farion1231-cc-switch.png | stars: 160517 | updated: 2026-12-11 | tags: ai-tools, claude-code, codex, deepseek-harness
+- [CC Switch](https://github.com/farion1231/cc-switch) | repo: farion1231/cc-switch | icon: /icons/farion1231-cc-switch.png | stars: 160692 | updated: 2026-12-12 | tags: ai-tools, claude-code, desktop-app, open-source
   A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent. Only official website: ccswitch.io
-- [Open Design](https://github.com/nexu-io/open-design) | repo: nexu-io/open-design | icon: /icons/nexu-io-open-design.png | stars: 111921 | updated: 2026-12-11 | tags: agent-skills, ai-design, byok, claude-code-for-design
+- [Open Design](https://github.com/nexu-io/open-design) | repo: nexu-io/open-design | icon: /icons/nexu-io-open-design.png | stars: 112021 | updated: 2026-12-12 | tags: ai-design, byok, design-systems, claude-design
   🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / DeepSeek Harness / OpenCode & 20+ CLIs via BYOK.
-- [Warp](https://github.com/warpdotdev/warp) | repo: warpdotdev/warp | icon: /icons/warpdotdev-warp.png | stars: 66294 | updated: 2026-12-11 | tags: bash, linux, macos, rust
+- [Warp](https://github.com/warpdotdev/warp) | repo: warpdotdev/warp | icon: /icons/warpdotdev-warp.png | stars: 66304 | updated: 2026-12-12 | tags: bash, linux, macos, rust
   Warp is an agentic development environment, born out of the terminal.
-- [Herdr](https://github.com/herdrdev/herdr) | repo: herdrdev/herdr | icon: /icons/herdrdev-herdr.png | stars: 55192 | updated: 2026-12-11 | tags: agent, agent-orchestration, ai, ai-agents
+- [Herdr](https://github.com/herdrdev/herdr) | repo: herdrdev/herdr | icon: /icons/herdrdev-herdr.png | stars: 55254 | updated: 2026-12-12 | tags: agent, agent-orchestration, ai, ai-agents
   the runtime your coding agents live on
 - [LiteLLM](https://github.com/BerriAI/litellm) | repo: BerriAI/litellm | icon: /icons/berriai-litellm.png | stars: 52061 | updated: 2026-06-30 | tags: ai-gateway, anthropic, azure-openai, bedrock
   Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM]
-- [Magpie](https://github.com/yetone/magpie) | repo: yetone/magpie | icon: /icons/yetone-magpie.png | stars: 47849 | updated: 2026-12-11 | tags: ai-agents, chatgpt, claude, claude-code
+- [Magpie](https://github.com/yetone/magpie) | repo: yetone/magpie | icon: /icons/yetone-magpie.png | stars: 48055 | updated: 2026-12-12 | tags: ai-agents, chatgpt, claude, claude-code
   Menu-bar model router for running Codex, Claude Code, Gemini CLI, and related agent tools through one interface.
-- [Claude Code Templates](https://github.com/davila7/claude-code-templates) | repo: davila7/claude-code-templates | icon: /icons/davila7-claude-code-templates.png | stars: 34963 | updated: 2026-12-11 | tags: agent-skills, ai-agents, anthropic, anthropic-claude
+- [Claude Code Templates](https://github.com/davila7/claude-code-templates) | repo: davila7/claude-code-templates | icon: /icons/davila7-claude-code-templates.png | stars: 34968 | updated: 2026-12-12 | tags: agent-skills, ai-agents, anthropic, anthropic-claude
   CLI tool for configuring and monitoring Claude Code
-- [9router](https://github.com/decolua/9router) | repo: decolua/9router | icon: /icons/decolua-9router.png | stars: 33372 | updated: 2026-12-11 | tags: ai-agents, ai-gateway, anthropic, chatgpt
+- [9router](https://github.com/decolua/9router) | repo: decolua/9router | icon: /icons/decolua-9router.png | stars: 33383 | updated: 2026-12-12 | tags: ai-agents, ai-gateway, anthropic, chatgpt
   Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
 - [CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | repo: BigPizzaV3/CodexPlusPlus | icon: /icons/bigpizzav3-codexplusplus.png | stars: 31660 | updated: 2026-09-29 | tags: devtools, cli, agent-framework
   An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex变得更好用更舒服
 - [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | repo: iOfficeAI/OfficeCLI | icon: /icons/iofficeai-officecli.png | stars: 31549 | updated: 2026-10-04 | tags: agent, ai, claude-code, cli
   OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.
-- [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) | repo: BloopAI/vibe-kanban | icon: /icons/bloopai-vibe-kanban.png | stars: 28976 | updated: 2026-12-11 | tags: agent, ai-agents, kanban, management
+- [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) | repo: BloopAI/vibe-kanban | icon: /icons/bloopai-vibe-kanban.png | stars: 28981 | updated: 2026-12-12 | tags: agent, ai-agents, kanban, management
   Kanban workspace for coordinating Claude Code, Codex, and other coding-agent tasks.
-- [Agent Desktop](https://github.com/vercel-labs/agent-desktop) | repo: vercel-labs/agent-desktop | icon: /icons/vercel-labs-agent-desktop.png | stars: 28809 | updated: 2026-12-11 | tags: accessibility, accessibility-api, ai-agents, automation
+- [Agent Desktop](https://github.com/vercel-labs/agent-desktop) | repo: vercel-labs/agent-desktop | icon: /icons/vercel-labs-agent-desktop.png | stars: 28853 | updated: 2026-12-12 | tags: accessibility, accessibility-api, ai-agents, automation
   Computer use CLI for AI agents.
 - [N8n Mcp](https://github.com/czlonkowski/n8n-mcp) | repo: czlonkowski/n8n-mcp | icon: /icons/czlonkowski-n8n-mcp.png | stars: 23036 | updated: 2026-10-04 | tags: mcp, mcp-server, n8n, workflows
   A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you
 - [CodexBar](https://github.com/steipete/CodexBar) | repo: steipete/CodexBar | icon: /icons/steipete-codexbar.png | stars: 20404 | updated: 2026-08-21 | tags: ai, claude-code, codex, swift
   Show usage stats for OpenAI Codex and Claude Code, without having to login.
-- [Sculta](https://github.com/wrong-nebula/sculta) | repo: wrong-nebula/sculta | icon: /icons/wrong-nebula-forma.png | stars: 18070 | updated: 2026-12-11 | tags: 3d, 3mf, ai-agents, cad
+- [Sculta](https://github.com/wrong-nebula/sculta) | repo: wrong-nebula/sculta | icon: /icons/wrong-nebula-forma.png | stars: 18875 | updated: 2026-12-12 | tags: 3d, 3mf, ai-agents, cad
   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 - [CLI](https://github.com/larksuite/cli) | repo: larksuite/cli | icon: /icons/larksuite-cli.png | stars: 17538 | updated: 2026-10-04 | tags: devtools, cli, agent-framework
   The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.
@@ -2543,10 +2519,14 @@ Description: Developer tools, CLIs and productivity helpers.
   Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.
 - [OpenCodex](https://github.com/lidge-jun/opencodex) | repo: lidge-jun/opencodex | icon: /icons/lidge-jun-opencodex.png | stars: 11537 | updated: 2026-08-21 | tags: ai-gateway, ai-tools, anthropic, chatgpt
   Universal provider proxy for OpenAI Codex and Claude Code, letting agent CLIs use Claude, Gemini, Grok, DeepSeek, Ollama, and other models.
+- [Anti Slop](https://github.com/miqdadbadjuber/anti-slop) | repo: miqdadbadjuber/anti-slop | icon: /icons/miqdadbadjuber-anti-slop.png | stars: 11279 | updated: 2026-12-12 | tags: accessibility, agent-skills, ai-agents, ai-coding-agent
+  Rules and reusable agent skills that help AI coding agents reject generic UI, copy, and code output.
 - [IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp) | repo: mrexodia/ida-pro-mcp | icon: /icons/mrexodia-ida-pro-mcp.png | stars: 10569 | updated: 2026-07-21 | tags: ai, aiagent, binary-analysis, ida-plugin
   MCP bridge that lets AI assistants inspect and operate IDA Pro reverse-engineering sessions.
 - [Copilot SDK](https://github.com/github/copilot-sdk) | repo: github/copilot-sdk | icon: /icons/github-copilot-sdk.png | stars: 10526 | updated: 2026-09-29 | tags: devtools, cli, agent-framework
   Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
+- [Gentle AI](https://github.com/Gentleman-Programming/gentle-ai) | repo: Gentleman-Programming/gentle-ai | icon: /icons/gentleman-programming-gentle-ai.png | stars: 9951 | updated: 2026-12-12 | tags: agent-skills, ai-agents, ai-coding, claude-code
+  Open-source configuration toolkit for coding agents, persistent memory, skills, MCP servers, personas, and bounded review workflows.
 - [Codeburn](https://github.com/getagentseal/codeburn) | repo: getagentseal/codeburn | icon: /icons/getagentseal-codeburn.png | stars: 9570 | updated: 2026-08-21 | tags: ai-coding, claude-code, cli, codex
   Local tool for tracking AI coding token usage and cost across Claude Code, Codex, Gemini, and related agents.
 - [Fireworks Tech Graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | repo: yizhiyanhua-ai/fireworks-tech-graph | icon: /icons/yizhiyanhua-ai-fireworks-tech-graph.png | stars: 9468 | updated: 2026-07-28 | tags: agent-workflows, ai, claude-code, developer-tools
@@ -2563,7 +2543,7 @@ Description: Developer tools, CLIs and productivity helpers.
   Local-first Claude Design alternative for turning prompts into prototypes, slides, and PDFs with coding agents.
 - [React Grab](https://github.com/aidenybai/react-grab) | repo: aidenybai/react-grab | icon: /icons/aidenybai-react-grab.png | stars: 7412 | updated: 2026-07-13 | tags: ai, coding, react, react-grab
   React tool for copying UI elements into agent-driven coding workflows.
-- [fast-anything](https://github.com/EL4CTEO/fast-anything) | repo: EL4CTEO/fast-anything | icon: /icons/el4cteo-fast-anything.png | stars: 7254 | updated: 2026-12-11 | tags: agent-skills, ai-agents, claude-code, claude-code-plugin
+- [fast-anything](https://github.com/EL4CTEO/fast-anything) | repo: EL4CTEO/fast-anything | icon: /icons/el4cteo-fast-anything.png | stars: 7326 | updated: 2026-12-12 | tags: agent-skills, ai-agents, claude-code, claude-code-plugin
   Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 - [Grok2api](https://github.com/chenyme/grok2api) | repo: chenyme/grok2api | icon: /icons/chenyme-grok2api.png | stars: 7146 | updated: 2026-08-07 | tags: grok, grok-build, grok-console, grok-imagine
   Multi-account API gateway for Grok Build, Grok Web, and Grok Console.
@@ -2573,9 +2553,7 @@ Description: Developer tools, CLIs and productivity helpers.
   AI-driven git push gate that runs coding-agent validation pipelines in isolated worktrees, applies safe fixes, and opens clean PRs only after checks pass.
 - [Worktrunk](https://github.com/max-sixty/worktrunk) | repo: max-sixty/worktrunk | icon: /icons/max-sixty-worktrunk.png | stars: 6561 | updated: 2026-08-21 | tags: agents, claude-code, codex, developer-tools
   Git worktree CLI built for running parallel AI agent workflows.
-- [Gentle AI](https://github.com/Gentleman-Programming/gentle-ai) | repo: Gentleman-Programming/gentle-ai | icon: /icons/gentleman-programming-gentle-ai.png | stars: 6422 | updated: 2026-09-08 | tags: agent-skills, ai-agents, ai-coding, claude-code
-  Open-source configuration toolkit for coding agents, persistent memory, skills, MCP servers, personas, and bounded review workflows.
-- [Agy Powertools](https://github.com/WhiteBr1ck/agy-powertools) | repo: WhiteBr1ck/agy-powertools | icon: /icons/whitebr1ck-agy-powertools.png | stars: 6046 | updated: 2026-12-11 | tags: antigravity, antigravity-plugin, codex, telemetry
+- [Agy Powertools](https://github.com/WhiteBr1ck/agy-powertools) | repo: WhiteBr1ck/agy-powertools | icon: /icons/whitebr1ck-agy-powertools.png | stars: 6232 | updated: 2026-12-12 | tags: antigravity, antigravity-plugin, codex, telemetry
   A local Antigravity extension with context and usage monitoring, session controls, and MCP-based delegation to coding subagents.
 - [Clawd On Desk](https://github.com/rullerzhou-afk/clawd-on-desk) | repo: rullerzhou-afk/clawd-on-desk | icon: /icons/rullerzhou-afk-clawd-on-desk.png | stars: 5990 | updated: 2026-08-21 | tags: claude-code, codex, copilot, cursor
   A pixel desktop pet that watches Claude Code, Codex, Cursor & other AI coding agents — so you don't have to.
@@ -2585,10 +2563,10 @@ Description: Developer tools, CLIs and productivity helpers.
   The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
 - [JetBrains CC GUI](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) | repo: zhukunpenglinyutong/jetbrains-cc-gui | icon: /icons/zhukunpenglinyutong-jetbrains-cc-gui.png | stars: 5506 | updated: 2026-08-21 | tags: jetbrains, claude-code, codex, gui
   JetBrains plugin that gives Claude Code and Codex users a GUI surface inside JetBrains IDE workflows.
+- [agy-fast](https://github.com/INK-Q/agy-fast) | repo: INK-Q/agy-fast | icon: /icons/ink-q-agy-fast.png | stars: 5488 | updated: 2026-12-12 | tags: antigravity, developer-tools, mcp, performance
+  An MCP accelerator plugin for Antigravity that batches tool work, manages tool output, and integrates with CLI, desktop, and IDE workflows.
 - [NotebookLM MCP CLI](https://github.com/jacob-bd/notebooklm-mcp-cli) | repo: jacob-bd/notebooklm-mcp-cli | icon: /icons/jacob-bd-notebooklm-mcp-cli.png | stars: 5419 | updated: 2026-07-12 | tags: mcp, agent-framework, workflow
   Programmatic access to Google NotebookLM — via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.
-- [agy-fast](https://github.com/INK-Q/agy-fast) | repo: INK-Q/agy-fast | icon: /icons/ink-q-agy-fast.png | stars: 5387 | updated: 2026-12-11 | tags: antigravity, coding-agent, mcp, context-optimization
-  An MCP accelerator plugin for Antigravity that batches tool work, manages tool output, and integrates with CLI, desktop, and IDE workflows.
 - [Cc Wf Studio](https://github.com/breaking-brake/cc-wf-studio) | repo: breaking-brake/cc-wf-studio | icon: /icons/breaking-brake-cc-wf-studio.png | stars: 5312 | updated: 2026-07-01 | tags: agent-skills, claude-code, mcp-tools, slash-commands
   CC Workflow Studio
 - [Kode CLI](https://github.com/shareAI-lab/Kode-CLI) | repo: shareAI-lab/Kode-CLI | icon: /icons/shareai-lab-kode-cli.png | stars: 5212 | updated: 2026-08-14 | tags: cli, workflow, coding-agent
@@ -2621,12 +2599,10 @@ Description: Developer tools, CLIs and productivity helpers.
   The Destructive Command Guard (dcg) is for blocking dangerous git and shell commands from being executed by agents.
 - [CC Switch CLI](https://github.com/SaladDay/cc-switch-cli) | repo: SaladDay/cc-switch-cli | icon: /icons/saladday-cc-switch-cli.png | stars: 4427 | updated: 2026-07-28 | tags: coding-agent, cli, devtools
   Cross-platform CLI assistant for working with Claude Code, Codex, Gemini CLI, and related agent tools.
-- [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | repo: pierridotite/mobile-agent-testers | icon: /icons/pierridotite-mobile-agent-testers.png | stars: 4336 | updated: 2026-12-11 | tags: ai-agents, android-emulator, claude-code, github-actions
+- [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | repo: pierridotite/mobile-agent-testers | icon: /icons/pierridotite-mobile-agent-testers.png | stars: 4379 | updated: 2026-12-12 | tags: accessibility-testing, ai-agents, ai-testing, android
   20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs
 - [Desktop CC GUI](https://github.com/zhukunpenglinyutong/desktop-cc-gui) | repo: zhukunpenglinyutong/desktop-cc-gui | icon: /icons/zhukunpenglinyutong-desktop-cc-gui.png | stars: 4167 | updated: 2026-09-07 | tags: ai-coding, claude-code, codex, deepseek-harness
   Open-source desktop client that brings command-line AI coding runtimes such as Claude Code, Codex CLI, Gemini CLI, and OpenCode into one graphical interface.
-- [Anti Slop](https://github.com/miqdadbadjuber/anti-slop) | repo: miqdadbadjuber/anti-slop | icon: /icons/miqdadbadjuber-anti-slop.png | stars: 4004 | updated: 2026-09-29 | tags: accessibility, agent-skills, ai-agents, ai-coding-agent
-  Rules and reusable agent skills that help AI coding agents reject generic UI, copy, and code output.
 - [Codex X](https://github.com/yynxxxxx/Codex-X) | repo: yynxxxxx/Codex-X | icon: /icons/yynxxxxx-codex-x.png | stars: 3996 | updated: 2026-09-29 | tags: codex, mcp, skills, developer-tools
   Visual desktop and CLI management tool for OpenAI Codex sessions, providers, prompts, skills, MCP, and config.
 - [Opencode Dynamic Context Pruning](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) | repo: Opencode-DCP/opencode-dynamic-context-pruning | icon: /icons/opencode-dcp-opencode-dynamic-context-pruning.png | stars: 3992 | updated: 2026-08-16 | tags: coding-agent, workflow, agent-framework
@@ -2679,14 +2655,14 @@ Description: Developer tools, CLIs and productivity helpers.
   DSH 官方公众号收录的 TUI 补位插件：Claude Code 风，鲸鱼顶栏/实时状态/流式思考/双击 Esc 回滚/上下文进度+TPS。npm 一键装。 DSH official WeChat featured TUI plugin — Claude Code style: whale bar, live status, streaming thoughts, double-Esc rollback, context bar + TPS. npm one-click.
 - [ORG2](https://github.com/org2AI/ORG2) | repo: org2AI/ORG2 | icon: /icons/org2ai-org2.png | stars: 2649 | updated: 2026-09-08 | tags: ai-coding-assistant, coding-agents, ide, local-first
   System of record for how agents build software, with a built-in Rust harness and support for 20+ CLIs.
+- [Zword](https://github.com/sai2fast/zword) | repo: sai2fast/zword | icon: /icons/sai2fast-zword.png | stars: 2609 | updated: 2026-12-12 | tags: mcp, reverse-engineering, cli
+  A Rust reverse-engineering CLI and MCP server that lets AI agents inspect binaries, decompile functions, follow references, and retrieve evidence linked to the original bytes.
+- [clipy](https://github.com/clipy-recorder/clipy) | repo: clipy-recorder/clipy | icon: /icons/clipy-recorder-clipy.png | stars: 2595 | updated: 2026-12-12 | tags: agent-readable, ai-agents, ai-screen-recorder, arec
+  An AI-native screen recorder for people and AI agents.
 - [Jevgrep](https://github.com/dzhng/jevgrep) | repo: dzhng/jevgrep | icon: /icons/dzhng-jevgrep.png | stars: 2554 | updated: 2026-10-11 | tags: ai-sdk, claude-code, cli, code-search
   Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context.
-- [clipy](https://github.com/clipy-recorder/clipy) | repo: clipy-recorder/clipy | icon: /icons/clipy-recorder-clipy.png | stars: 2498 | updated: 2026-12-11 | tags: agent-readable, ai-agents, arec, claude-code
-  An AI-native screen recorder for people and AI agents.
 - [Claude Tap](https://github.com/liaohch3/claude-tap) | repo: liaohch3/claude-tap | icon: /icons/liaohch3-claude-tap.png | stars: 2482 | updated: 2026-07-14 | tags: agent-debugging, agent-observability, ai-agents, ai-tools
   Local trace viewer for inspecting coding-agent API traffic.
-- [Zword](https://github.com/sai2fast/zword) | repo: sai2fast/zword | icon: /icons/sai2fast-zword.png | stars: 2423 | updated: 2026-12-11 | tags: mcp, reverse-engineering, cli
-  A Rust reverse-engineering CLI and MCP server that lets AI agents inspect binaries, decompile functions, follow references, and retrieve evidence linked to the original bytes.
 - [Zeron](https://github.com/zeronsh/zeron) | repo: zeronsh/zeron | icon: /icons/zeronsh-zeron.png | stars: 2404 | updated: 2026-09-29 | tags: claude-code, codex, coding-agent, developer-tools
   A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
 - [Codex Router](https://github.com/duolahypercho/codex-router) | repo: duolahypercho/codex-router | icon: /icons/duolahypercho-codex-router.png | stars: 2343 | updated: 2026-08-16 | tags: codex, deepseek, kimi, litellm
@@ -2701,7 +2677,7 @@ Description: Developer tools, CLIs and productivity helpers.
   AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。
 - [JCodeMunch MCP](https://github.com/jgravelle/jcodemunch-mcp) | repo: jgravelle/jcodemunch-mcp | icon: /icons/jgravelle-jcodemunch-mcp.png | stars: 2028 | updated: 2026-07-16 | tags: ai-coding, ai-tools, ast, claude
   Cut AI token costs 95%+ on code exploration. The leading MCP server for precise, symbol-level GitHub code retrieval via tree-sitter AST. Works with Claude Code, Cursor & any MCP client. 313B+ tokens saved.
-- [fastsh](https://github.com/QwinkleTee/fastsh) | repo: QwinkleTee/fastsh | icon: /icons/qwinkletee-fastsh.png | stars: 1952 | updated: 2026-12-11 | tags: mcp, coding-agent, windows
+- [fastsh](https://github.com/QwinkleTee/fastsh) | repo: QwinkleTee/fastsh | icon: /icons/qwinkletee-fastsh.png | stars: 2025 | updated: 2026-12-12 | tags: mcp, coding-agent, windows
   A standalone Windows command runner and MCP server for coding agents, with persistent execution, built-in developer commands, and web content distillation.
 - [Nodeterm](https://github.com/eneskirca/nodeterm) | repo: eneskirca/nodeterm | icon: /icons/eneskirca-nodeterm.png | stars: 1917 | updated: 2026-09-29 | tags: agent-orchestration, ai-agents, claude-code, codex
   Node-based terminal manager for AI coding agents — tmux-backed terminals and parallel agent sessions as draggable nodes on an infinite pan/zoom canvas. macOS, Linux, and a browser Server Edition.
@@ -2749,7 +2725,7 @@ Description: Developer tools, CLIs and productivity helpers.
   Review AI coding agents' plans, diffs and running apps in the browser. Local-first, works with any agent.
 - [Codex Action](https://github.com/openai/codex-action) | repo: openai/codex-action | icon: /icons/openai-codex-action.png | stars: 1193 | updated: 2026-08-15 | tags: coding-agent, workflow, agent-framework
   GitHub Action for running Codex automation inside repository workflows.
-- [safe-anything](https://github.com/erkamyaman/safe-anything) | repo: erkamyaman/safe-anything | icon: /icons/erkamyaman-safe-anything.png | stars: 1125 | updated: 2026-12-11 | tags: ai-agents, claude-code, cli, codex
+- [safe-anything](https://github.com/erkamyaman/safe-anything) | repo: erkamyaman/safe-anything | icon: /icons/erkamyaman-safe-anything.png | stars: 1139 | updated: 2026-12-12 | tags: ai-agents, claude-code, claude-code-plugin, codex
   A security reviewer for code and AI agents.
 - [Skills Hub](https://github.com/qufei1993/skills-hub) | repo: qufei1993/skills-hub | icon: /icons/qufei1993-skills-hub.png | stars: 1125 | updated: 2026-07-16 | tags: devtools, cli, coding-agent
   A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI coding tools’ global skills directories — “Install once, sync everywhere”.
@@ -2780,34 +2756,36 @@ Description: Developer tools, CLIs and productivity helpers.
 - [Agent Deck](https://github.com/asheshgoplani/agent-deck) | repo: asheshgoplani/agent-deck | icon: /icons/asheshgoplani-agent-deck.png | stars: 396 | updated: 2026-06-30 | tags: ai-agent, ai-agents, ai-coding-assistant, aider
   Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.
 
-### Vertical Agents | 172 projects
+### Vertical Agents | 173 projects
 
 Description: Domain-specific agents for real-world verticals.
 
-- [TradingAgents](https://github.com/TauricResearch/TradingAgents) | repo: TauricResearch/TradingAgents | icon: /icons/tauricresearch-tradingagents.png | stars: 126069 | updated: 2026-12-11 | tags: agent, finance, llm, multiagent
+- [TradingAgents](https://github.com/TauricResearch/TradingAgents) | repo: TauricResearch/TradingAgents | icon: /icons/tauricresearch-tradingagents.png | stars: 126139 | updated: 2026-12-12 | tags: agent, finance, llm, multiagent
   TradingAgents: Multi-Agents LLM Financial Trading Framework
-- [Worldmonitor](https://github.com/koala73/worldmonitor) | repo: koala73/worldmonitor | icon: /icons/koala73-worldmonitor.png | stars: 92683 | updated: 2026-12-11 | tags: agent, ai, dashboard, gemini-cli-extension
+- [Worldmonitor](https://github.com/koala73/worldmonitor) | repo: koala73/worldmonitor | icon: /icons/koala73-worldmonitor.png | stars: 93237 | updated: 2026-12-12 | tags: ai, dashboard, geopolitics, monitoring
   Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | repo: OpenMontageInc/OpenMontage | icon: /icons/calesthio-openmontage.png | stars: 87131 | updated: 2026-12-12 | tags: agent, agentic-ai, ai, claude
+  World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) | repo: cathrynlavery/diagram-design | icon: /icons/cathrynlavery-diagram-design.png | stars: 81654 | updated: 2026-12-12 | tags: agent-skills, claude-code, codex, data-visualization
+  Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 42 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 - [OpenBB](https://github.com/OpenBB-finance/OpenBB) | repo: OpenBB-finance/OpenBB | icon: /icons/openbb-finance-openbb.png | stars: 73609 | updated: 2026-09-29 | tags: ai, crypto, derivatives, economics
   Open Data Platform for analysts, quants and AI agents.
+- [Marketingskills](https://github.com/coreyhaines31/marketingskills) | repo: coreyhaines31/marketingskills | icon: /icons/coreyhaines31-marketingskills.png | stars: 65895 | updated: 2026-12-12 | tags: agent-skills, ai-agents, ai-seo, claude
+  Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 - [Daily Stock Analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | repo: ZhuLinsen/daily_stock_analysis | icon: /icons/zhulinsen-daily-stock-analysis.png | stars: 65781 | updated: 2026-09-29 | tags: ai-agent, llm
   LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
-- [Marketingskills](https://github.com/coreyhaines31/marketingskills) | repo: coreyhaines31/marketingskills | icon: /icons/coreyhaines31-marketingskills.png | stars: 65743 | updated: 2026-12-11 | tags: agent-skills, ai-agents, ai-seo, claude
-  Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-- [OpenMontage](https://github.com/calesthio/OpenMontage) | repo: calesthio/OpenMontage | icon: /icons/calesthio-openmontage.png | stars: 62958 | updated: 2026-10-04 | tags: agent, agentic-ai, ai, claude
-  World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
 - [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) | repo: virattt/ai-hedge-fund | icon: /icons/virattt-ai-hedge-fund.png | stars: 61651 | updated: 2026-07-10 | tags: agent-skills, workflow, vertical-agent
   Multi-agent investment research and trading simulation team.
 - [Ppt Master](https://github.com/hugohe3/ppt-master) | repo: hugohe3/ppt-master | icon: /icons/hugohe3-ppt-master.png | stars: 56887 | updated: 2026-09-29 | tags: ai-agent, aippt, office, powerpoint
   AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He
 - [AI Job Search](https://github.com/MadsLorentzen/ai-job-search) | repo: MadsLorentzen/ai-job-search | icon: /icons/madslorentzen-ai-job-search.png | stars: 44933 | updated: 2026-10-04 | tags: ai, ai-agents, career, claude-code
   The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design) | repo: cathrynlavery/diagram-design | icon: /icons/cathrynlavery-diagram-design.png | stars: 43303 | updated: 2026-10-04 | tags: agent-skills, claude-code, codex, data-visualization
-  Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 42 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 - [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | repo: Donchitos/Claude-Code-Game-Studios | icon: /icons/donchitos-claude-code-game-studios.png | stars: 42909 | updated: 2026-12-11 | tags: ai-agents, ai-assisted-development, anthropic, claude
   Claude Code game-development studio with specialized agents, workflow skills, and production-style coordination.
-- [500 AI Agents Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | repo: ashishpatel26/500-AI-Agents-Projects | icon: /icons/ashishpatel26-500-ai-agents-projects.png | stars: 41273 | updated: 2026-12-11 | tags: ai-agents, genai
+- [500 AI Agents Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | repo: ashishpatel26/500-AI-Agents-Projects | icon: /icons/ashishpatel26-500-ai-agents-projects.png | stars: 41287 | updated: 2026-12-12 | tags: ai-agents, genai
   The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.
+- [ARTEX Community](https://github.com/BaaRai/ARTEX) | repo: BaaRai/ARTEX | icon: /icons/baarai-artex.png | stars: 38595 | updated: 2026-12-12 | tags: rea, ai, ai-agents, autonomous-agents
+  A self-hosted multi-agent penetration-testing platform with planner and worker agents, linked exploration graphs, captured traffic evidence, and scope and approval controls; an AGPL-3.0 community continuation of ARTEX.
 - [Financial Services](https://github.com/anthropics/financial-services) | repo: anthropics/financial-services | icon: /icons/anthropics-financial-services.png | stars: 38515 | updated: 2026-10-02 | tags: finance, agent, plugins, workflow
   Reference agents, skills, and data connectors for financial-services workflows, packaged for Claude Cowork plugins and Managed Agent deployment.
 - [Vibe Trading](https://github.com/HKUDS/Vibe-Trading) | repo: HKUDS/Vibe-Trading | icon: /icons/hkuds-vibe-trading.png | stars: 34601 | updated: 2026-10-04 | tags: ai-agent, algorithmic-trading, backtesting, fintech
@@ -2820,13 +2798,13 @@ Description: Domain-specific agents for real-world verticals.
   Open-source AI browser agent for web automation: a web browsing agent and computer-use agent in plain English. Browser MCP for Claude Code and Gemini CLI.
 - [MCP For Blender](https://github.com/ahujasid/mcp-for-blender) | repo: ahujasid/mcp-for-blender | icon: /icons/ahujasid-mcp-for-blender.png | stars: 29647 | updated: 2026-09-29 | tags: 3d-modeling, blender, blender-addon, blender-mcp
   Blender MCP plugin that lets LLM agents control 3D scenes, assets, and modeling workflows.
-- [Text To CAD](https://github.com/earthtojake/text-to-cad) | repo: earthtojake/text-to-cad | icon: /icons/earthtojake-text-to-cad.png | stars: 28504 | updated: 2026-12-11 | tags: agents, ai-agents, cad, mechanical-engineering
+- [Text To CAD](https://github.com/earthtojake/text-to-cad) | repo: earthtojake/text-to-cad | icon: /icons/earthtojake-text-to-cad.png | stars: 28581 | updated: 2026-12-12 | tags: agents, ai-agents, cad, mechanical-engineering
   Give your agent CAD superpowers.
 - [Dexter](https://github.com/virattt/dexter) | repo: virattt/dexter | icon: /icons/virattt-dexter.png | stars: 27642 | updated: 2026-10-04 | tags: vertical-agent, workflow, ai-agent
   An autonomous agent for deep financial research
-- [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | repo: Vincentwei1021/video-shotcraft | icon: /icons/vincentwei1021-video-shotcraft.png | stars: 26462 | updated: 2026-12-11 | tags: agent-skills, ai-agents, ai-video, claude-code
+- [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | repo: Vincentwei1021/video-shotcraft | icon: /icons/vincentwei1021-video-shotcraft.png | stars: 26631 | updated: 2026-12-12 | tags: agent-skills, ai-agents, ai-video, claude-code
   AI video agent skill for Claude Code and Codex, with Remotion templates, shot recipes, and product-video workflows.
-- [Pascal Editor](https://github.com/pascalorg/editor) | repo: pascalorg/editor | icon: /icons/pascalorg-editor.png | stars: 26152 | updated: 2026-12-11 | tags: 3d, 3d-scanning, aec, agent-skills
+- [Pascal Editor](https://github.com/pascalorg/editor) | repo: pascalorg/editor | icon: /icons/pascalorg-editor.png | stars: 26171 | updated: 2026-12-12 | tags: 3d, 3d-scanning, aec, agent-skills
   Open-source 3D architectural editor with local CLI, MCP tools, and workflows for AI-assisted design.
 - [Hallmark](https://github.com/Nutlope/hallmark) | repo: Nutlope/hallmark | icon: /icons/nutlope-hallmark.png | stars: 25336 | updated: 2026-08-17 | tags: vertical-agent, workflow, automation
   Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
@@ -2836,6 +2814,8 @@ Description: Domain-specific agents for real-world verticals.
   MCP integration that lets Claude and other LLM clients inspect and control Blender scenes.
 - [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | repo: zarazhangrui/frontend-slides | icon: /icons/zarazhangrui-frontend-slides.png | stars: 23979 | updated: 2026-06-30 | tags: ai-slides, anthropic, claude, claude-code
   Create beautiful slides on the web using a coding agent's frontend skills
+- [Img2ThreeJS](https://github.com/img2threejs/img2threejs) | repo: img2threejs/img2threejs | icon: /icons/img2threejs-img2threejs.png | stars: 23130 | updated: 2026-12-12 | tags: 3d, ai-agents, claude-code, computer-graphics
+  Image-to-Three.js workflow for coding agents that rebuilds reference objects as procedural, animation-ready 3D code.
 - [Meetily](https://github.com/Zackriya-Solutions/meetily) | repo: Zackriya-Solutions/meetily | icon: /icons/zackriya-solutions-meetily.png | stars: 22292 | updated: 2026-07-10 | tags: ai, ai-meeting-assistant, llm, local-ai
   Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (Meetly Ai - https://meetily.ai) is the #1 Self-hosted, Open-source Ai meeting note taker for macOS & Windows.
 - [AI Trader](https://github.com/HKUDS/AI-Trader) | repo: HKUDS/AI-Trader | icon: /icons/hkuds-ai-trader.png | stars: 20270 | updated: 2026-06-30 | tags: vertical-agent, workflow, ai-agent
@@ -2848,6 +2828,8 @@ Description: Domain-specific agents for real-world verticals.
   Financial reinforcement learning framework with DRL trading agents and multi-agent learning workflows.
 - [Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | repo: elementalsouls/Claude-BugHunter | icon: /icons/elementalsouls-claude-bughunter.png | stars: 15553 | updated: 2026-11-21 | tags: ai-security, anthropic, application-security, bug-bounty
   A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+- [OpenCreator](https://github.com/krillinai/OpenCreator) | repo: krillinai/OpenCreator | icon: /icons/krillinai-opencreator.png | stars: 15054 | updated: 2026-12-12 | tags: agent-skills, codex-cli, deskop-app, dubbing
+  AI creator workspace for video, image, voice, avatar, translation, and editing agents powered by Codex.
 - [Xiaohongshu MCP](https://github.com/xpzouying/xiaohongshu-mcp) | repo: xpzouying/xiaohongshu-mcp | icon: /icons/xpzouying-xiaohongshu-mcp.png | stars: 14859 | updated: 2026-07-26 | tags: mcp, xiaohongshu, social-media, workflow
   MCP server for xiaohongshu.com workflows, exposing social-media actions and context to AI agents through the Model Context Protocol.
 - [PentestGPT](https://github.com/GreyDGL/PentestGPT) | repo: GreyDGL/PentestGPT | icon: /icons/greydgl-pentestgpt.png | stars: 14369 | updated: 2026-07-21 | tags: large-language-models, llm, penetration-testing, python
@@ -2856,26 +2838,26 @@ Description: Domain-specific agents for real-world verticals.
   Build your own AI SRE agents. The open source toolkit for the AI era.
 - [Waoowaoo](https://github.com/waooAI/waoowaoo) | repo: waooAI/waoowaoo | icon: /icons/waooai-waoowaoo.png | stars: 13860 | updated: 2026-08-29 | tags: ai-agent, ai-agents, automation, film-production
   首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.
-- [OpenCreator](https://github.com/krillinai/OpenCreator) | repo: krillinai/OpenCreator | icon: /icons/krillinai-opencreator.png | stars: 12515 | updated: 2026-09-29 | tags: agent-skills, codex-cli, deskop-app, dubbing
-  AI creator workspace for video, image, voice, avatar, translation, and editing agents powered by Codex.
-- [Img2ThreeJS](https://github.com/img2threejs/img2threejs) | repo: img2threejs/img2threejs | icon: /icons/img2threejs-img2threejs.png | stars: 12453 | updated: 2026-08-21 | tags: 3d, ai-agents, claude-code, computer-graphics
-  Image-to-Three.js workflow for coding agents that rebuilds reference objects as procedural, animation-ready 3D code.
 - [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | repo: OpenByteInc/QuantDinger | icon: /icons/openbyteinc-quantdinger.png | stars: 12297 | updated: 2026-09-29 | tags: agent, backtesting, mcp-server
   AI quantitative trading platform with multi-agent research, backtesting, live trading, market data, and strategy workflows.
+- [Claude Ads](https://github.com/AgriciDaniel/claude-ads) | repo: AgriciDaniel/claude-ads | icon: /icons/agricidaniel-claude-ads.png | stars: 11728 | updated: 2026-12-12 | tags: agent-skills, ai, ai-marketing, claude-code
+  Claude Code skill for paid-media operations across major ad platforms, with source-grounded audits, scoring, and gated account changes.
 - [KrillinAI](https://github.com/krillinai/KrillinAI) | repo: krillinai/KrillinAI | icon: /icons/krillinai-krillinai.png | stars: 11254 | updated: 2026-08-23 | tags: dubbing, localization, tts, video-transcription
   AI video translation & dubbing tool for humans and AI Agents, powered by LLMs. Full pipeline: download, transcribe, translate, TTS dub, reformat, cover generation. 100+ languages, optimized for YouTube, TikTok, Bilibili, Douyin, and more.AI视频翻译配音工具，面向人类与AI Agent，100+语言全链路，CLI分阶段调用，适配抖音、小红书、哔哩哔哩、视频号、TikTok、YouTube
+- [Decepticon](https://github.com/BitterSecurity/Decepticon) | repo: BitterSecurity/Decepticon | icon: /icons/bittersecurity-decepticon.png | stars: 11170 | updated: 2026-12-12 | tags: agent, ai, cybersecurity, hacking
+  Autonomous Hacking Agent for Red Team
 - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) | repo: 0x4m4/hexstrike-ai | icon: /icons/0x4m4-hexstrike-ai.png | stars: 11007 | updated: 2026-08-15 | tags: 0x4m4, ai, ai-agents, ai-cybersecurity
   MCP agent bridge that lets AI assistants autonomously run cybersecurity tools for pentesting, vulnerability discovery, and security research.
 - [ValueCell](https://github.com/ValueCell-ai/valuecell) | repo: ValueCell-ai/valuecell | icon: /icons/valuecell-ai-valuecell.png | stars: 11003 | updated: 2026-08-24 | tags: agentic-ai, agents, ai, assitant
   ValueCell is a community-driven, multi-agent platform for financial applications.
-- [Decepticon](https://github.com/BitterSecurity/Decepticon) | repo: BitterSecurity/Decepticon | icon: /icons/bittersecurity-decepticon.png | stars: 10878 | updated: 2026-12-11 | tags: agent, ai, cybersecurity, hacking
-  Autonomous Hacking Agent for Red Team
 - [Palmier Pro](https://github.com/palmier-io/palmier-pro) | repo: palmier-io/palmier-pro | icon: /icons/palmier-io-palmier-pro.png | stars: 10836 | updated: 2026-07-20 | tags: ai-video, claude, macos, mcp
   Open source macOS video editor with MCP integration for Claude, Codex, Cursor, and in-app agents.
 - [Presenton](https://github.com/presenton/presenton) | repo: presenton/presenton | icon: /icons/presenton-presenton.png | stars: 9899 | updated: 2026-08-29 | tags: ai-agent, ai-presentation, api, gamma
   Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)
 - [QuantDinger](https://github.com/brokermr810/QuantDinger) | repo: brokermr810/QuantDinger | icon: /icons/brokermr810-quantdinger.png | stars: 9492 | updated: 2026-07-12 | tags: agent, ai, alpaca, backtesting
   AI quantitative trading platform for crypto, stocks, and forex with backtesting, live trading, market data, and multi-agent research.vibe-trading ,trading-agents,ai-trader,ai-trading
+- [Oh Story ClaudeCode](https://github.com/zenstory-ai/oh-story-claudecode) | repo: zenstory-ai/oh-story-claudecode | icon: /icons/zenstory-ai-oh-story-claudecode.png | stars: 9360 | updated: 2026-12-12 | tags: agent-skills, ai-agent, ai-novel-writing, ai-writing
+  Claude Code / Codex / OpenCode agent skills for writing Chinese web novels (网文): 扫榜、拆文、写作、去AI味、封面全流程，长篇短篇都支持 - 13 skills for novel writing and long-form fiction with file-based continuity tracking. MIT.
 - [Geo SEO Claude](https://github.com/zubair-trabzada/geo-seo-claude) | repo: zubair-trabzada/geo-seo-claude | icon: /icons/zubair-trabzada-geo-seo-claude.png | stars: 9353 | updated: 2026-08-15 | tags: agent-skills, claude-code, seo, workflow
   Claude Code skill for GEO and SEO audits with crawler analysis, citability scoring, schema guidance, and reports.
 - [Inkos](https://github.com/Narcooo/inkos) | repo: Narcooo/inkos | icon: /icons/narcooo-inkos.png | stars: 9332 | updated: 2026-08-29 | tags: ai, ai-agent, ai-game, ai-writing
@@ -2888,24 +2870,26 @@ Description: Domain-specific agents for real-world verticals.
   Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
 - [Xiaobei](https://github.com/TeamWiseFlow/xiaobei) | repo: TeamWiseFlow/xiaobei | icon: /icons/teamwiseflow-xiaobei.png | stars: 8573 | updated: 2026-09-28 | tags: multi-agent, multi-agent-systems
   为OPC/中小微企业量身打造的自媒体获客智能体
+- [Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill) | repo: ningzimu/codex-ppt-skill | icon: /icons/ningzimu-codex-ppt-skill.png | stars: 8508 | updated: 2026-12-12 | tags: agent-skills, ai-ppt, claude-code, codex
+  Presentation-generation skill for Codex and other skill-compatible agents.
 - [Comp AI CRM](https://github.com/trycompai/crm) | repo: trycompai/crm | icon: /icons/trycompai-crm.png | stars: 8128 | updated: 2026-08-11 | tags: vertical-agent, crm, workflow, ai-agent
   Open-source CRM shaped around agentic workflows, so AI agents can operate customer and revenue processes.
 - [Vision Agents](https://github.com/GetStream/Vision-Agents) | repo: GetStream/Vision-Agents | icon: /icons/getstream-vision-agents.png | stars: 7960 | updated: 2026-07-03 | tags: agentic-ai, agents, ai, ai-agents
   Open Vision Agents by Stream. Build voice and vision agents quickly with any model or video provider. Uses Stream's edge network for ultra-low latency.
-- [Claude Ads](https://github.com/AgriciDaniel/claude-ads) | repo: AgriciDaniel/claude-ads | icon: /icons/agricidaniel-claude-ads.png | stars: 7931 | updated: 2026-08-10 | tags: agent-skills, ai, ai-marketing, claude-code
-  Claude Code skill for paid-media operations across major ad platforms, with source-grounded audits, scoring, and gated account changes.
 - [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | repo: AI4Finance-Foundation/FinRobot | icon: /icons/ai4finance-foundation-finrobot.png | stars: 7760 | updated: 2026-08-10 | tags: aiagent, chatgpt, finance, fingpt
   Financial AI agent platform for market analysis, research automation, portfolio workflows, and investment applications.
+- [Godogen](https://github.com/htdt/godogen) | repo: htdt/godogen | icon: /icons/htdt-godogen.png | stars: 7648 | updated: 2026-12-12 | tags: agent-skills, antigravity, babylonjs, bevy
+  Autonomous game-development workflow for Godot, Bevy, and Babylon.js, driven by Claude Code and Codex agents.
 - [Seomachine](https://github.com/TheCraigHewitt/seomachine) | repo: TheCraigHewitt/seomachine | icon: /icons/thecraighewitt-seomachine.png | stars: 7350 | updated: 2026-08-15 | tags: agent-skills, claude-code, seo, workflow
   Specialized Claude Code workspace for researching, writing, analyzing, and optimizing long-form SEO content.
 - [Open Slide](https://github.com/1weiho/open-slide) | repo: 1weiho/open-slide | icon: /icons/1weiho-open-slide.png | stars: 7335 | updated: 2026-09-01 | tags: agent, react, slides
   Slide framework built for agents, giving presentation-generation workflows a structured React-based output target.
 - [Patent Disclosure Skill](https://github.com/handsomestWei/patent-disclosure-skill) | repo: handsomestWei/patent-disclosure-skill | icon: /icons/handsomestwei-patent-disclosure-skill.png | stars: 7311 | updated: 2026-09-04 | tags: chinese, disclosure, obsidian, patent
   中国专利.skill：专利点挖掘与交底书（发明/实用/外观）编写，通俗解读专利，嗅探政策动向，辅助审查答复。
-- [Oh Story ClaudeCode](https://github.com/zenstory-ai/oh-story-claudecode) | repo: zenstory-ai/oh-story-claudecode | icon: /icons/zenstory-ai-oh-story-claudecode.png | stars: 7252 | updated: 2026-10-04 | tags: agent-skills, ai-agent, ai-novel-writing, ai-writing
-  Claude Code / Codex / OpenCode agent skills for writing Chinese web novels (网文): 扫榜、拆文、写作、去AI味、封面全流程，长篇短篇都支持 - 13 skills for novel writing and long-form fiction with file-based continuity tracking. MIT.
 - [Product Manager Skills](https://github.com/deanpeters/Product-Manager-Skills) | repo: deanpeters/Product-Manager-Skills | icon: /icons/deanpeters-product-manager-skills.png | stars: 6570 | updated: 2026-08-21 | tags: ai-agents, ai-product-management, claude-skills, pm-frameworks
   Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
+- [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) | repo: sergebulaev/linkedin-skills | icon: /icons/sergebulaev-linkedin-skills.png | stars: 6552 | updated: 2026-12-12 | tags: agent-skill, agent-skills, ai-agents, ai-content
+  Claude Code and Codex skills for LinkedIn posts, comments, feed analysis, and publishing workflows.
 - [Webnovel Writer](https://github.com/lingfengQAQ/webnovel-writer) | repo: lingfengQAQ/webnovel-writer | icon: /icons/lingfengqaq-webnovel-writer.png | stars: 6477 | updated: 2026-08-15 | tags: writing-agent, claude-code, workflow
   Claude Code based long-form fiction writing workspace with memory and continuity support for large serial projects.
 - [Deepsec](https://github.com/vercel-labs/deepsec) | repo: vercel-labs/deepsec | icon: /icons/vercel-labs-deepsec.png | stars: 6024 | updated: 2026-07-20 | tags: vertical-agent, workflow, ai-agent
@@ -2922,8 +2906,6 @@ Description: Domain-specific agents for real-world verticals.
   Autonomous hedge-fund agent platform using swarm intelligence for market analysis, risk management, and trade execution.
 - [CyberStrikeAI](https://github.com/Ed1s0nZ/CyberStrikeAI) | repo: Ed1s0nZ/CyberStrikeAI | icon: /icons/ed1s0nz-cyberstrikeai.png | stars: 5454 | updated: 2026-08-01 | tags: ai, ai-agents, ai-cybersecurity, ai-hacking
   The system of action for AI-native cybersecurity—where intent becomes governed execution, evidence becomes operational memory, and every operation improves the next.
-- [Godogen](https://github.com/htdt/godogen) | repo: htdt/godogen | icon: /icons/htdt-godogen.png | stars: 5027 | updated: 2026-07-26 | tags: game-dev, claude-code, codex, autonomous
-  Autonomous game-development workflow for Godot, Bevy, and Babylon.js, driven by Claude Code and Codex agents.
 - [Oh Story ClaudeCode](https://github.com/worldwonderer/oh-story-claudecode) | repo: worldwonderer/oh-story-claudecode | icon: /icons/worldwonderer-oh-story-claudecode.png | stars: 4927 | updated: 2026-08-03 | tags: ai-agent, ai-writing, chinese-novel, claude-code
   网文/小说写作 skill 包，覆盖长篇与短篇网络小说的扫榜、拆文、写作、去AI味、封面图全流程 / An all-in-one skill pack for long- and short-form web fiction.
 - [PPTAgent](https://github.com/icip-cas/PPTAgent) | repo: icip-cas/PPTAgent | icon: /icons/icip-cas-pptagent.png | stars: 4923 | updated: 2026-08-17 | tags: agent, agentic-ai, llm, mcp
@@ -2936,10 +2918,10 @@ Description: Domain-specific agents for real-world verticals.
   Autonomous Hacking Agent for Red Team
 - [TradingView MCP](https://github.com/tradesdontlie/tradingview-mcp) | repo: tradesdontlie/tradingview-mcp | icon: /icons/tradesdontlie-tradingview-mcp.png | stars: 4490 | updated: 2026-07-20 | tags: finance, mcp, workflow, vertical-agent
   MCP bridge for AI-assisted TradingView chart analysis and local workflow automation.
+- [Papercraft](https://github.com/xikhar/papercraft) | repo: xikhar/papercraft | icon: /icons/xikhar-papercraft.png | stars: 4469 | updated: 2026-12-12 | tags: agent-skills, gamedev, animation
+  An agent skill with rendering tools for building pop-up papercraft games, interactive scenes, websites, and videos.
 - [Marketing Skills](https://github.com/irinabuht12-oss/marketing-skills) | repo: irinabuht12-oss/marketing-skills | icon: /icons/irinabuht12-oss-marketing-skills.png | stars: 4406 | updated: 2026-10-13 | tags: ai-visibility, claude-code, claude-desktop, claude-marketing-skills
   Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
-- [Papercraft](https://github.com/xikhar/papercraft) | repo: xikhar/papercraft | icon: /icons/xikhar-papercraft.png | stars: 4394 | updated: 2026-12-11 | tags: agent-skills, gamedev, animation
-  An agent skill with rendering tools for building pop-up papercraft games, interactive scenes, websites, and videos.
 - [Claude Bug Bounty](https://github.com/shuvonsec/claude-bug-bounty) | repo: shuvonsec/claude-bug-bounty | icon: /icons/shuvonsec-claude-bug-bounty.png | stars: 4067 | updated: 2026-07-28 | tags: ai-security, bug-bounty, bugcrowd, claude-ai
   Claude Code powered bug bounty workflow for reconnaissance, vulnerability checks, autonomous hunting, and report generation.
 - [Generative Media Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) | repo: SamurAIGPT/Generative-Media-Skills | icon: /icons/samuraigpt-generative-media-skills.png | stars: 4054 | updated: 2026-08-15 | tags: agent-skills, agent-tools, ai-agents, ai-video
@@ -2952,8 +2934,6 @@ Description: Domain-specific agents for real-world verticals.
   Agentic AIGC video engine that turns scripts into finished films, ads, product videos, and interactive content pipelines.
 - [Unity MCP](https://github.com/IvanMurzak/Unity-MCP) | repo: IvanMurzak/Unity-MCP | icon: /icons/ivanmurzak-unity-mcp.png | stars: 3607 | updated: 2026-07-20 | tags: ai, ai-integration, anthropic, claude
   AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.
-- [Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill) | repo: ningzimu/codex-ppt-skill | icon: /icons/ningzimu-codex-ppt-skill.png | stars: 3598 | updated: 2026-07-14 | tags: agent-skills, ai-ppt, claude-code, codex
-  Presentation-generation skill for Codex and other skill-compatible agents.
 - [TradingView MCP](https://github.com/atilaahmettaner/tradingview-mcp) | repo: atilaahmettaner/tradingview-mcp | icon: /icons/atilaahmettaner-tradingview-mcp.png | stars: 3558 | updated: 2026-07-17 | tags: claude-desktop, cryptocurrency, futures, market-data
   TradingView MCP server — real-time market data, technical analysis, screeners & backtesting for Claude, ChatGPT, Cursor & any MCP client. Stocks, crypto, forex & futures across global exchanges. Hosted or self-host.
 - [Tick Stock Panel](https://github.com/shy3130/tick-stock-panel) | repo: shy3130/tick-stock-panel | icon: /icons/shy3130-tick-stock-panel.png | stars: 3535 | updated: 2026-08-23 | tags: a-stock, ai-agent, aigc, backtesting
@@ -2994,18 +2974,20 @@ Description: Domain-specific agents for real-world verticals.
   Self-hosted A-share stock selection, monitoring, backtesting, and LLM-driven strategy workspace.
 - [TradingAgents A-stock](https://github.com/simonlin1212/TradingAgents-astock) | repo: simonlin1212/TradingAgents-astock | icon: /icons/simonlin1212-tradingagents-astock.png | stars: 2838 | updated: 2026-08-15 | tags: a-share, ai-agent, china-stocks, claude
   A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。
+- [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio) | repo: Misakago/langcore-live2d-studio | icon: /icons/misakago-langcore-live2d-studio.png | stars: 2813 | updated: 2026-12-12 | tags: 2d-animation, agent-skills, ai-agent, anime
+  A browser-based Live2D studio with a reusable agent skill for character decomposition, rigging, local face tracking, and deployment. Source code is AGPL-3.0; bundled artwork has a separate noncommercial license.
 - [VulnClaw](https://github.com/Netw0rkNoob/VulnClaw) | repo: Netw0rkNoob/VulnClaw | icon: /icons/netw0rknoob-vulnclaw.png | stars: 2778 | updated: 2026-08-14 | tags: ai, ai-agent, ai-tools, ctf
   AI security agent that chains MCP tools and penetration-testing skills from reconnaissance through reporting.
 - [CTF Skills](https://github.com/ljagiello/ctf-skills) | repo: ljagiello/ctf-skills | icon: /icons/ljagiello-ctf-skills.png | stars: 2713 | updated: 2026-07-10 | tags: agent-skills, claude-code, claude-code-skills, codex
   Agent skills for CTF workflows across web, pwn, crypto, reversing, forensics, and OSINT.
+- [Pixelcore](https://github.com/xikhar/pixelcore) | repo: xikhar/pixelcore | icon: /icons/xikhar-pixelcore.png | stars: 2655 | updated: 2026-12-12 | tags: agent-skills, pixel-art, animation
+  An agent skill with a WebGL2 engine and capture tools for creating lit pixel-art games, animations, films, and interfaces.
 - [Youtube Automation Agent](https://github.com/darkzOGx/youtube-automation-agent) | repo: darkzOGx/youtube-automation-agent | icon: /icons/darkzogx-youtube-automation-agent.png | stars: 2630 | updated: 2026-08-26 | tags: ai-agents, ai-powered, automation, content-automation
   🎬 Fully automated YouTube channel management with AI agents. Creates, optimizes & publishes videos 24/7. Works with FREE Gemini API or OpenAI. No coding required!
 - [QuantMind](https://github.com/LLMQuant/quant-mind) | repo: LLMQuant/quant-mind | icon: /icons/llmquant-quant-mind.png | stars: 2552 | updated: 2026-08-14 | tags: agent, context-engineering, data, harness-engineering
   QuantMind is an agent-native knowledge extraction and retrieval framework for quantitative finance.
 - [Vexa](https://github.com/Vexa-ai/vexa) | repo: Vexa-ai/vexa | icon: /icons/vexa-ai-vexa.png | stars: 2547 | updated: 2026-07-16 | tags: google-meet, meeting-assistant, meeting-minutes, meeting-notes
   Open-source meeting transcription API for Google Meet, Microsoft Teams & Zoom. Auto-join bots, real-time WebSocket transcripts, MCP server for AI agents. Self-host or use hosted SaaS.
-- [Pixelcore](https://github.com/xikhar/pixelcore) | repo: xikhar/pixelcore | icon: /icons/xikhar-pixelcore.png | stars: 2511 | updated: 2026-12-11 | tags: agent-skills, pixel-art, animation
-  An agent skill with a WebGL2 engine and capture tools for creating lit pixel-art games, animations, films, and interfaces.
 - [AiSOC](https://github.com/beenuar/AiSOC) | repo: beenuar/AiSOC | icon: /icons/beenuar-aisoc.png | stars: 2488 | updated: 2026-08-18 | tags: agentic-ai, ai-security, alert-triage, clickhouse
   Open-source AI-powered Security Operations Center — alert fusion, purple-team drills, agent-assisted triage, MITRE ATT&CK investigation. MIT-licensed, self-hostable.
 - [AI Novel Writing Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) | repo: ExplosiveCoderflome/AI-Novel-Writing-Assistant | icon: /icons/explosivecoderflome-ai-novel-writing-assistant.png | stars: 2478 | updated: 2026-08-15 | tags: agent-workflow, ai, creative-writing, long-form-fiction
@@ -3014,8 +2996,6 @@ Description: Domain-specific agents for real-world verticals.
   Agentic Email Automation Tool: Describe your product. Define your target market. The AI finds the leads for you.
 - [Kunlun-M](https://github.com/LoRexxar/Kunlun-M) | repo: LoRexxar/Kunlun-M | icon: /icons/lorexxar-kunlun-m.png | stars: 2401 | updated: 2026-08-04 | tags: code-analysis, security, coding-agent, workflow
   Static code analysis platform with AST-based scanning and one-click AI agent integration for security review workflows.
-- [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio) | repo: Misakago/langcore-live2d-studio | icon: /icons/misakago-langcore-live2d-studio.png | stars: 2391 | updated: 2026-12-11 | tags: 2d-animation, agent-skills, ai-agent, anime
-  A browser-based Live2D studio with a reusable agent skill for character decomposition, rigging, local face tracking, and deployment. Source code is AGPL-3.0; bundled artwork has a separate noncommercial license.
 - [Drama Skills](https://github.com/zenstory-ai/drama-skills) | repo: zenstory-ai/drama-skills | icon: /icons/zenstory-ai-drama-skills.png | stars: 2385 | updated: 2026-09-29 | tags: agent-skills, ai-short-drama, ai-video, aigc
   Short-drama creation skills for Claude Code and Codex, covering scripts, character assets, storyboards, and review.
 - [Aaron Marketing Skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | repo: aaron-he-zhu/aaron-marketing-skills | icon: /icons/aaron-he-zhu-aaron-marketing-skills.png | stars: 2382 | updated: 2026-07-14 | tags: agent-skills, brand-messaging, brand-narrative, claude-code
@@ -3026,7 +3006,7 @@ Description: Domain-specific agents for real-world verticals.
   Agent skill for auditing and rewriting text to remove AI-writing patterns.
 - [Three.js Game Skills](https://github.com/majidmanzarpour/threejs-game-skills) | repo: majidmanzarpour/threejs-game-skills | icon: /icons/majidmanzarpour-threejs-game-skills.png | stars: 2309 | updated: 2026-09-29 | tags: vertical-agent, workflow, ai
   Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
-- [Sprite Stacking](https://github.com/danielwh2/sprite-stacking) | repo: danielwh2/sprite-stacking | icon: /icons/danielwh2-sprite-stacking.png | stars: 2258 | updated: 2026-12-11 | tags: agent-skills, claude-code, codex, cursor
+- [Sprite Stacking](https://github.com/danielwh2/sprite-stacking) | repo: danielwh2/sprite-stacking | icon: /icons/danielwh2-sprite-stacking.png | stars: 2304 | updated: 2026-12-12 | tags: agent-skills, claude-code, codex, cursor
   An agent skill and Python slicer that turn four pixel-art views into rotatable sprite stacks with an interactive viewer.
 - [Pentest AI Agents](https://github.com/0xSteph/pentest-ai-agents) | repo: 0xSteph/pentest-ai-agents | icon: /icons/0xsteph-pentest-ai-agents.png | stars: 2137 | updated: 2026-08-20 | tags: ai-agents, ai-security, claude-code, pentest
   Claude Code subagents for authorized penetration testing workflows, including recon, exploit research, detections, audit checks, and reporting.
@@ -3036,7 +3016,7 @@ Description: Domain-specific agents for real-world verticals.
   Agent skill that turns Markdown into paste-ready styled WeChat article HTML.
 - [Cairn](https://github.com/oritera/Cairn) | repo: oritera/Cairn | icon: /icons/oritera-cairn.png | stars: 2106 | updated: 2026-07-28 | tags: ai, ai-agent, ai-cybersecurity, ai-hacker
   AI state-space search engine first validated on autonomous penetration testing and security automation tasks.
-- [Lumine 2](https://github.com/LumineResearch/Lumine2) | repo: LumineResearch/Lumine2 | icon: /icons/lumineresearch-lumine2.png | stars: 2026 | updated: 2026-12-11 | tags: game-agent, vision-language-model, computer-use
+- [Lumine 2](https://github.com/LumineResearch/Lumine2) | repo: LumineResearch/Lumine2 | icon: /icons/lumineresearch-lumine2.png | stars: 2079 | updated: 2026-12-12 | tags: game-agent, vision-language-model, computer-use
   An open-source generalist game agent with screen observations, keyboard and mouse actions, adaptive reasoning, and client/server software for local or remote inference.
 - [Cultivation World Simulator](https://github.com/4thfever/cultivation-world-simulator) | repo: 4thfever/cultivation-world-simulator | icon: /icons/4thfever-cultivation-world-simulator.png | stars: 2021 | updated: 2026-08-14 | tags: agentic-workflow, ai, ai-agents, ai-native
   Open-source AI-agent workflow simulator for a dynamic text world with autonomous agents and procedural generation.
@@ -3072,13 +3052,15 @@ Description: Domain-specific agents for real-world verticals.
   Kimi Slides skill that lets AI agents generate editable PPTD/PPTX decks with a local browser editing workflow.
 - [LangAlpha](https://github.com/ginlix-ai/LangAlpha) | repo: ginlix-ai/LangAlpha | icon: /icons/ginlix-ai-langalpha.png | stars: 1557 | updated: 2026-07-17 | tags: agent, investment, langchain, langraph
   Claude Code for Investing
+- [Open Artifacts](https://github.com/openartifactsai/open-artifacts) | repo: openartifactsai/open-artifacts | icon: /icons/openartifactsai-open-artifacts.png | stars: 1516 | updated: 2026-12-10 | tags: agent-skills, ai-agents, artifacts, claude-artifacts
+  A local, agent-agnostic artifact workspace for creating, editing, commenting on, and exporting documents, slides, sheets, and designs.
 - [Director](https://github.com/video-db/Director) | repo: video-db/Director | icon: /icons/video-db-director.png | stars: 1515 | updated: 2026-08-19 | tags: agent, agent-framework, ai-agents, framework
   AI video agents framework for next-gen video interactions and workflows.
 - [Video Podcast Maker](https://github.com/Agents365-ai/video-podcast-maker) | repo: Agents365-ai/video-podcast-maker | icon: /icons/agents365-ai-video-podcast-maker.png | stars: 1451 | updated: 2026-07-17 | tags: agent-skill, ai-video, bilibili, claude-code
   Topic → 4K narrated video for coding agents. v4.0: all TTS via the ttsCN engine component (11 platforms incl. MiniMax voice clone, native word-level subtitle sync), manifest-based Asset Engine, Remotion composition, cost-gated AI generation
 - [Mediary Scout](https://github.com/fancydirty/mediary-scout) | repo: fancydirty/mediary-scout | icon: /icons/fancydirty-mediary-scout.png | stars: 1437 | updated: 2026-09-29 | tags: ai-agent, docker, media-automation, self-hosted
   Agent-driven media-library automation for cloud drives and self-hosted media workflows.
-- [Meshmuse](https://github.com/liebridunin1973/meshmuse) | repo: liebridunin1973/meshmuse | icon: /icons/liebridunin1973-meshmuse.png | stars: 1432 | updated: 2026-12-11 | tags: ai-assistant, blender, mcp, scene-generation
+- [Meshmuse](https://github.com/liebridunin1973/meshmuse) | repo: liebridunin1973/meshmuse | icon: /icons/liebridunin1973-meshmuse.png | stars: 1435 | updated: 2026-12-12 | tags: 3d-modeling, ai-3d, ai-assistant, automation
   A Blender assistant and MCP bridge that lets local or cloud models inspect scenes and create objects, materials, and lights with checkpoints before changes.
 - [OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) | repo: OpenOSINT/OpenOSINT | icon: /icons/openosint-openosint.png | stars: 1418 | updated: 2026-08-18 | tags: ai-agent, anthropic, claude, cli
   AI-powered OSINT agent with interactive REPL, MCP server, and CLI. 19 tools. Works with Claude, GPT-4, or local models. For authorized security research only.
@@ -3090,7 +3072,7 @@ Description: Domain-specific agents for real-world verticals.
   Burp Suite extension that adds built-in MCP tooling, AI-assisted analysis, privacy controls, passive and active scanning and more
 - [STE80 Humanizer](https://github.com/Dodaios/ste80-humanizer) | repo: Dodaios/ste80-humanizer | icon: /icons/dodaios-ste80-humanizer.png | stars: 1364 | updated: 2026-12-07 | tags: agent-skills, ai-writing, simplified-technical-english, claude-code
   An agent skill that removes common AI writing patterns and simplifies prose using a two-pass technical English workflow.
-- [antialgorithm](https://github.com/mankidev/antialgorithm) | repo: mankidev/antialgorithm | icon: /icons/mankidev-antialgorithm.png | stars: 1346 | updated: 2026-12-11 | tags: agent-skills, claude-code, claude-code-plugin, claude-skills
+- [antialgorithm](https://github.com/mankidev/antialgorithm) | repo: mankidev/antialgorithm | icon: /icons/mankidev-antialgorithm.png | stars: 1357 | updated: 2026-12-12 | tags: agent-skills, claude-code, claude-code-plugin, claude-skills
   An agent skill with seed generation and SVG checks that helps coding agents explore less conventional names, ideas, posters, and UI.
 - [LuaN1aoAgent](https://github.com/SanMuzZzZz/LuaN1aoAgent) | repo: SanMuzZzZz/LuaN1aoAgent | icon: /icons/sanmuzzzzz-luan1aoagent.png | stars: 1320 | updated: 2026-09-29 | tags: agents, ai-agents, ai-security-tool, autonomous-agents
   Autonomous AI penetration-testing agent driven by graph-based reasoning and plan-execute-reflect workflows.
@@ -3098,9 +3080,7 @@ Description: Domain-specific agents for real-world verticals.
   "VideoAgent: All-in-One Agentic Framework for Video Understanding, Editing, and Remaking"
 - [KiCad Happy](https://github.com/aklofas/kicad-happy) | repo: aklofas/kicad-happy | icon: /icons/aklofas-kicad-happy.png | stars: 1308 | updated: 2026-09-29 | tags: ai-skills, claude-code, codex, openai-codex
   AI coding agent skills for KiCad electronics design. Works with Claude Code and OpenAI Codex. Analyze schematics, review PCB layouts, EMC pre-compliance, SPICE simulation, download datasheets, source components, and prep boards for fabrication.
-- [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) | repo: sergebulaev/linkedin-skills | icon: /icons/sergebulaev-linkedin-skills.png | stars: 1291 | updated: 2026-09-08 | tags: agent-skill, agent-skills, ai-agents, ai-content
-  Claude Code and Codex skills for LinkedIn posts, comments, feed analysis, and publishing workflows.
-- [OpenAEO](https://github.com/wespreadjam/openaeo) | repo: wespreadjam/openaeo | icon: /icons/wespreadjam-openaeo.png | stars: 1266 | updated: 2026-12-11 | tags: agent-skills, marketing, workflow
+- [OpenAEO](https://github.com/wespreadjam/openaeo) | repo: wespreadjam/openaeo | icon: /icons/wespreadjam-openaeo.png | stars: 1292 | updated: 2026-12-12 | tags: agent-skills, marketing, workflow
   A coding-agent skill for auditing how AI answer engines recommend products, checking cited evidence and site accessibility, and producing a ranked list of improvements.
 - [AutoCVE](https://github.com/larlarua/AutoCVE) | repo: larlarua/AutoCVE | icon: /icons/larlarua-autocve.png | stars: 1243 | updated: 2026-08-01 | tags: agent, ai-security, code-audit, cve
   Agent-driven automated CVE discovery platform for source code auditing, vulnerability verification, and report generation.
@@ -3110,8 +3090,6 @@ Description: Domain-specific agents for real-world verticals.
   An English-language ARTEX distribution with autonomous specialist agents, browser tools, an HTTP Repeater, and a source-built deployment workflow.
 - [Intelligent Audit System](https://github.com/Ricky-7-Yan/intelligent-audit-system) | repo: Ricky-7-Yan/intelligent-audit-system | icon: /icons/ricky-7-yan-intelligent-audit-system.png | stars: 1167 | updated: 2026-08-12 | tags: agent-evaluation, agent-runtime, agentic-rag, ai-agent
   AuditPilot: auditable enterprise AI agents for evidence-grounded workflows, governed tools, evaluation harnesses, human review, and remediation delivery.
-- [Open Artifacts](https://github.com/openartifactsai/open-artifacts) | repo: openartifactsai/open-artifacts | icon: /icons/openartifactsai-open-artifacts.png | stars: 1167 | updated: 2026-12-08 | tags: agent-skills, ai-agents, artifacts, claude-artifacts
-  A local, agent-agnostic artifact workspace for creating, editing, commenting on, and exporting documents, slides, sheets, and designs.
 - [OPC Skills](https://github.com/ReScienceLab/opc-skills) | repo: ReScienceLab/opc-skills | icon: /icons/resciencelab-opc-skills.png | stars: 1161 | updated: 2026-07-16 | tags: agent-skills, ai-tools, claude-code, geo
   Agent Skills for Solopreneurs
 - [Xalgorix](https://github.com/xalgorix/xalgorix) | repo: xalgorix/xalgorix | icon: /icons/xalgorix-xalgorix.png | stars: 1141 | updated: 2026-09-29 | tags: ai-agent, ai-security, automation, autonomous-pentesting
